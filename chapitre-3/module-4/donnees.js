@@ -2296,7 +2296,7 @@ window.C3DATA = {
    ],
    "explanations": [
     "Le taux d’envois urgents redescend de 9 % à 1 %.",
-    "Le bail ou contrat représente le plus gros écart absolu mais son taux est stable.",
+    "L’assurance présente le plus gros écart en euros. Son taux reste stable à 2 %.",
     "Le taux de saisie progresse de 2 % à 12 % ; le journal peut vérifier la fréquence des doubles saisies.",
     "Le temps disponible et la hiérarchie des signaux justifient un ordre de priorité."
    ],
