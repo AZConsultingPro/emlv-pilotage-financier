@@ -201,7 +201,7 @@
     const rel = g.related.map(name => glossary.findIndex(x => x.term === name)).filter(i => i >= 0).map(i => ctl('term', html(glossary[i].term), 'data-id="' + i + '"')).join('');
     openModal('Lexique · Diapositives ' + g.slides, g.term, '<p>'
       + html(g.definition)
-      + '</p><div class="method"><strong>Unité et variables</strong>'
+      + '</p>' + '<emlv-scene cle="c3-' + cfg.number + '/' + l.id + '"></emlv-scene>' + '<div class="method"><strong>Unité et variables</strong>'
       + html(g.unit)
       + '</div><h3>Exemple</h3><p>'
       + html(g.example)
@@ -236,6 +236,7 @@
         + html(t.headers[j] + ', ' + v) + '"', 'cellbtn') : html(v)) + '</' + tag + '>';
     }).join('') + '</tr>').join('') + '</tbody></table></div></figure>';
   }
+  window.EMLVLexique = terms;
   function lesson(l, only = false) {
     const n = lessons.indexOf(l) + 1,
       next = lessons[n];
@@ -243,7 +244,7 @@
     return '<article class="lesson" id="section-' + l.id
       + '"><div class="lesson-head"><span class="eyebrow">Leçon ' + n + ' sur ' + lessons.length + ' · ' + l.objectif + '</span><h2>'
       + html(l.title)
-      + '</h2><span class="meta-tag">Séquence ' + (n <= cfg.split ? '1' : '2') + ' · Diapositives '
+      + '</h2>' + '<emlv-formule cle="c3-' + cfg.number + '/' + l.id + '"></emlv-formule>' + '<span class="meta-tag">Séquence ' + (n <= cfg.split ? '1' : '2') + ' · Diapositives '
       + html(l.slides)
       + '</span></div><h3>Votre mission</h3><p class="lens">'
       + terms(l.mission)
@@ -256,8 +257,8 @@
     })
       + '<p class="readback">'
       + terms(l.locate)
-      + '</p><div class="method"><strong>Méthode de calcul</strong>' + formulas + '<p>'
-      + terms(l.variables)
+      + '</p>' + '<emlv-scene cle="c3-' + cfg.number + '/' + l.id + '"></emlv-scene>' + '<div class="method"><strong>Méthode de calcul</strong>' + formulas + '<p>'
+      + '<emlv-ecritures cle="c3-' + cfg.number + '/' + l.id + '"></emlv-ecritures>' + terms(l.variables)
       + '</p></div><h3>À la calculatrice</h3><ol class="steps">'
       + l.steps.map(s => '<li>'
       + terms(s) + '</li>').join('') + '</ol>' + (cfg.number === 1 && l.id === 'levier' ? visual.chart(false) : '')
@@ -829,7 +830,7 @@
     if (a === 'formula') {
       openModal('Méthode · Diapositives ' + l.slides, lessonName(l.id), '<p class="formula">'
         + html(l.formula) + '</p><p>'
-        + terms(l.variables)
+        + '<emlv-ecritures cle="c3-' + cfg.number + '/' + l.id + '"></emlv-ecritures>' + terms(l.variables)
         + '</p><div class="callout">'
         + terms(l.limit) + '</div>'
         + ctl('linked-course', 'Lire le passage du cours', 'data-lesson="' + l.id + '"'), b, dlg.open);
