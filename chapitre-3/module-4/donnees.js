@@ -899,7 +899,9 @@ window.C3DATA = {
     "unit": "%",
     "answer": 5,
     "precision": 0,
-    "solution": "1 200 ÷ 24 000 × 100 = +5 %."
+    "solution": "1 200 ÷ 24 000 × 100 = +5 %.",
+    "formula": "Écart relatif de coût = (Coût réel − Coût de référence) ÷ Coût de référence × 100.",
+    "reading": "Le dénominateur est le coût de référence. Le pourcentage indique la taille du dépassement ou de l’économie."
    },
    "points": 1,
    "pick": [
@@ -912,7 +914,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 12,
    "format": "Unité attendue : %. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart relatif de coût = (Coût réel − Coût de référence) ÷ Coût de référence × 100.",
+   "reading": "Le dénominateur est le coût de référence. Le pourcentage indique la taille du dépassement ou de l’économie."
   },
   {
    "id": "p-tri-choix",
@@ -961,7 +965,9 @@ window.C3DATA = {
     "unit": "%",
     "answer": 9,
     "precision": 0,
-    "solution": "360 ÷ 4 000 × 100 = 9 %."
+    "solution": "360 ÷ 4 000 × 100 = 9 %.",
+    "formula": "Écart relatif de coût = (Coût réel − Coût de référence) ÷ Coût de référence × 100.",
+    "reading": "Le dénominateur est le coût de référence. Le pourcentage indique la taille du dépassement ou de l’économie."
    },
    "points": 1,
    "type": "single",
@@ -1031,7 +1037,9 @@ window.C3DATA = {
     "unit": "€/unité",
     "answer": 12,
     "precision": 0,
-    "solution": "0,4 × 30 = 12 €/kit."
+    "solution": "0,4 × 30 = 12 €/kit.",
+    "formula": "Coût standard de main-d’œuvre par unité = Durée standard par unité × Taux horaire standard.",
+    "reading": "Ce montant concerne une unité produite. Le coût total dépend du nombre d’unités."
    },
    "points": 1,
    "pick": [
@@ -1044,7 +1052,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 12,
    "format": "Unité attendue : €/unité. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Coût standard de main-d’œuvre par unité = Durée standard par unité × Taux horaire standard.",
+   "reading": "Ce montant concerne une unité produite. Le coût total dépend du nombre d’unités."
   },
   {
    "id": "p-fiche",
@@ -1094,7 +1104,9 @@ window.C3DATA = {
     "unit": "€/unité",
     "answer": 20,
     "precision": 0,
-    "solution": "2 × 4 + 0,5 × 18 + 3 = 20 €/étui."
+    "solution": "2 × 4 + 0,5 × 18 + 3 = 20 €/étui.",
+    "formula": "Coût standard unitaire = Somme des coûts standard de matière, de travail et de frais applicables à une unité.",
+    "reading": "Ramenez chaque ligne en euros par article ou par prestation avant l’addition."
    },
    "points": 1,
    "type": "number",
@@ -1102,7 +1114,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 29,
    "format": "Unité attendue : €/unité. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Coût standard unitaire = Somme des coûts standard de matière, de travail et de frais applicables à une unité.",
+   "reading": "Ramenez chaque ligne en euros par article ou par prestation avant l’addition."
   },
   {
    "id": "p-bois-prix",
@@ -1151,7 +1165,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -64,
     "precision": 0,
-    "solution": "(2,10 − 2,30) × 320 = −64 € F."
+    "solution": "(2,10 − 2,30) × 320 = −64 € F.",
+    "formula": "Écart de prix matière = (Prix réel − Prix standard) × Quantité réelle.",
+    "reading": "On isole le tarif en gardant la quantité achetée ou consommée constante selon les données du cas."
    },
    "points": 1,
    "pick": [
@@ -1164,7 +1180,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 1250,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de prix matière = (Prix réel − Prix standard) × Quantité réelle.",
+   "reading": "On isole le tarif en gardant la quantité achetée ou consommée constante selon les données du cas."
   },
   {
    "id": "p-bois-quantite",
@@ -1213,7 +1231,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -120,
     "precision": 0,
-    "solution": "QS = 1 200 m. (1 180 − 1 200) × 6 = −120 € F."
+    "solution": "QS = 1 200 m. (1 180 − 1 200) × 6 = −120 € F.",
+    "formula": "Écart de quantité matière = (Quantité réelle − Quantité standard autorisée pour la production réelle) × Prix standard.",
+    "reading": "L’écart mesure le coût du supplément ou de l’économie de matière, au prix de référence."
    },
    "points": 1,
    "type": "number",
@@ -1221,7 +1241,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 1500,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de quantité matière = (Quantité réelle − Quantité standard autorisée pour la production réelle) × Prix standard.",
+   "reading": "L’écart mesure le coût du supplément ou de l’économie de matière, au prix de référence."
   },
   {
    "id": "p-chaise-taux",
@@ -1270,7 +1292,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 320,
     "precision": 0,
-    "solution": "(21 − 20) × 320 = +320 € D."
+    "solution": "(21 − 20) × 320 = +320 € D.",
+    "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
+    "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
    },
    "points": 1,
    "pick": [
@@ -1283,7 +1307,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -580,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
+   "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
   },
   {
    "id": "p-chaise-rendement",
@@ -1332,7 +1358,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 300,
     "precision": 0,
-    "solution": "(240 − 450 × 0,5) × 20 = +300 € D."
+    "solution": "(240 − 450 × 0,5) × 20 = +300 € D.",
+    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+    "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
    },
    "points": 1,
    "type": "number",
@@ -1340,7 +1368,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 320,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+   "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
   },
   {
    "id": "p-frais-depense",
@@ -1385,7 +1415,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 60,
     "precision": 0,
-    "solution": "1 660 − (400 × 4) = +60 € D."
+    "solution": "1 660 − (400 × 4) = +60 € D.",
+    "formula": "Écart de dépense des frais variables = Frais variables réels − Heures réelles × Taux variable standard.",
+    "reading": "Les deux montants sont comparés sur les mêmes heures réelles."
    },
    "points": 1,
    "pick": [
@@ -1398,7 +1430,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 0,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de dépense des frais variables = Frais variables réels − Heures réelles × Taux variable standard.",
+   "reading": "Les deux montants sont comparés sur les mêmes heures réelles."
   },
   {
    "id": "p-frais-rendement",
@@ -1443,7 +1477,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -90,
     "precision": 0,
-    "solution": "(620 − 650) × 3 = −90 € F."
+    "solution": "(620 − 650) × 3 = −90 € F.",
+    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+    "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
    },
    "points": 1,
    "type": "number",
@@ -1451,7 +1487,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 50,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+   "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
   },
   {
    "id": "p-fixes-budget",
@@ -1496,7 +1534,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -100,
     "precision": 0,
-    "solution": "30 900 − 31 000 = −100 € F."
+    "solution": "30 900 − 31 000 = −100 € F.",
+    "formula": "Écart de dépense des frais fixes = Frais fixes réels − Budget fixe.",
+    "reading": "Il mesure le respect du budget de dépenses. L’utilisation de la capacité se calcule séparément."
    },
    "points": 1,
    "pick": [
@@ -1509,7 +1549,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 800,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de dépense des frais fixes = Frais fixes réels − Budget fixe.",
+   "reading": "Il mesure le respect du budget de dépenses. L’utilisation de la capacité se calcule séparément."
   },
   {
    "id": "p-fixes-volume",
@@ -1554,7 +1596,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -1000,
     "precision": 0,
-    "solution": "Le taux vaut 20 €/h. 14 000 − 750 × 20 = −1 000 € F."
+    "solution": "Le taux vaut 20 €/h. 14 000 − 750 × 20 = −1 000 € F.",
+    "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
+    "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
    },
    "points": 1,
    "type": "number",
@@ -1562,7 +1606,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 960,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
+   "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
   },
   {
    "id": "p-prix-vente",
@@ -1607,7 +1653,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 400,
     "precision": 0,
-    "solution": "(52 − 50) × 200 = +400 € F."
+    "solution": "(52 − 50) × 200 = +400 € F.",
+    "formula": "Effet prix sur la marge = (Prix de vente réel − Prix de vente prévu) × Quantité réellement vendue.",
+    "reading": "Une baisse de prix réduit la marge sur toutes les ventes réalisées, à coût variable inchangé."
    },
    "points": 1,
    "pick": [
@@ -1620,7 +1668,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -6400,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Effet prix sur la marge = (Prix de vente réel − Prix de vente prévu) × Quantité réellement vendue.",
+   "reading": "Une baisse de prix réduit la marge sur toutes les ventes réalisées, à coût variable inchangé."
   },
   {
    "id": "p-volume-marge",
@@ -1665,7 +1715,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -140,
     "precision": 0,
-    "solution": "(480 − 500) × 7 = −140 € D."
+    "solution": "(480 − 500) × 7 = −140 € D.",
+    "formula": "Effet volume sur la marge = (Volume réel − Volume prévu) × Marge unitaire standard.",
+    "reading": "La contribution de chaque vente supplémentaire est sa marge unitaire."
    },
    "points": 1,
    "type": "number",
@@ -1673,7 +1725,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 5600,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Effet volume sur la marge = (Volume réel − Volume prévu) × Marge unitaire standard.",
+   "reading": "La contribution de chaque vente supplémentaire est sa marge unitaire."
   },
   {
    "id": "p-pieces",
@@ -1718,7 +1772,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 150,
     "precision": 0,
-    "solution": "−320 + 470 = +150 € D."
+    "solution": "−320 + 470 = +150 € D.",
+    "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
+    "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
    },
    "points": 1,
    "pick": [
@@ -1789,7 +1845,9 @@ window.C3DATA = {
     "unit": "points",
     "answer": 2,
     "precision": 0,
-    "solution": "A = 6 %, B = 4 %. La différence est de 2 points."
+    "solution": "Lot A : 120 ÷ 2 000 × 100 = 6 %. Lot B : 80 ÷ 2 000 × 100 = 4 %. Le taux du lot A dépasse celui du lot B de 6 − 4 = 2 points.",
+    "formula": "Écart de taux de rebut en points = Taux du lot A − Taux du lot B. Taux de rebut = Masse de rebut ÷ Masse consommée × 100.",
+    "reading": "La différence entre deux taux s’exprime en points de pourcentage."
    },
    "points": 1,
    "type": "single",
@@ -1852,7 +1910,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -126,
     "precision": 0,
-    "solution": "(1,94 − 2) × 2 100 = −126 € F."
+    "solution": "(1,94 − 2) × 2 100 = −126 € F.",
+    "formula": "Écart de prix matière = (Prix réel − Prix standard) × Quantité réelle.",
+    "reading": "On isole le tarif en gardant la quantité achetée ou consommée constante selon les données du cas."
    },
    "points": 1,
    "type": "number",
@@ -1860,7 +1920,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 515,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de prix matière = (Prix réel − Prix standard) × Quantité réelle.",
+   "reading": "On isole le tarif en gardant la quantité achetée ou consommée constante selon les données du cas."
   },
   {
    "id": "t-pine-quantite",
@@ -1903,7 +1965,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 12,
     "precision": 0,
-    "solution": "(83 − 800 × 0,10) × 4 = +12 € D."
+    "solution": "(83 − 800 × 0,10) × 4 = +12 € D.",
+    "formula": "Écart de quantité matière = (Quantité réelle − Quantité standard autorisée pour la production réelle) × Prix standard.",
+    "reading": "L’écart mesure le coût du supplément ou de l’économie de matière, au prix de référence."
    },
    "points": 1,
    "type": "number",
@@ -1911,7 +1975,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 450,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de quantité matière = (Quantité réelle − Quantité standard autorisée pour la production réelle) × Prix standard.",
+   "reading": "L’écart mesure le coût du supplément ou de l’économie de matière, au prix de référence."
   },
   {
    "id": "t-pine-taux",
@@ -1954,7 +2020,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 270,
     "precision": 0,
-    "solution": "(22 − 20) × 135 = +270 € D."
+    "solution": "(22 − 20) × 135 = +270 € D.",
+    "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
+    "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
    },
    "points": 1,
    "type": "number",
@@ -1962,7 +2030,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -525,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
+   "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
   },
   {
    "id": "t-pine-heures",
@@ -2005,7 +2075,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -180,
     "precision": 0,
-    "solution": "(440 − 900 × 0,5) × 18 = −180 € F."
+    "solution": "(440 − 900 × 0,5) × 18 = −180 € F.",
+    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+    "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
    },
    "points": 1,
    "type": "number",
@@ -2013,7 +2085,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 750,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+   "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
   },
   {
    "id": "t-pine-enquete",
@@ -2056,7 +2130,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -80,
     "precision": 0,
-    "solution": "+160 − 240 = −80 € F."
+    "solution": "+160 − 240 = −80 € F.",
+    "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
+    "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
    },
    "points": 1,
    "type": "multiple",
@@ -2122,7 +2198,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -100,
     "precision": 0,
-    "solution": "1 100 − 300 × 4 = −100 € F."
+    "solution": "1 100 − 300 × 4 = −100 € F.",
+    "formula": "Écart global des frais variables = Frais variables réels − Heures standard autorisées × Taux variable standard.",
+    "reading": "L’écart global réunit la dépense et le rendement."
    },
    "points": 1,
    "type": "number",
@@ -2130,7 +2208,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 760,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart global des frais variables = Frais variables réels − Heures standard autorisées × Taux variable standard.",
+   "reading": "L’écart global réunit la dépense et le rendement."
   },
   {
    "id": "t-vitra-global",
@@ -2175,7 +2255,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -250,
     "precision": 0,
-    "solution": "Taux = 15 €/h ; 12 050 − (820 × 15) = −250 € F."
+    "solution": "Taux = 15 €/h ; 12 050 − (820 × 15) = −250 € F.",
+    "formula": "Écart global des frais fixes = Frais fixes réels − Heures standard autorisées × Taux d’imputation.",
+    "reading": "Additionnez l’écart de dépense et l’écart de volume en conservant leurs signes."
    },
    "points": 1,
    "type": "number",
@@ -2183,7 +2265,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -1500,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart global des frais fixes = Frais fixes réels − Heures standard autorisées × Taux d’imputation.",
+   "reading": "Additionnez l’écart de dépense et l’écart de volume en conservant leurs signes."
   },
   {
    "id": "t-rive-ventes",
@@ -2228,7 +2312,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -450,
     "precision": 0,
-    "solution": "+750 − 1 200 = −450 € D."
+    "solution": "+750 − 1 200 = −450 € D.",
+    "formula": "Variation de marge à coût variable unitaire constant = Effet prix + Effet volume. Effet prix = Variation de prix × Ventes réelles. Effet volume = Variation de volume × Marge unitaire standard.",
+    "reading": "Une hausse de volume peut compenser une baisse de prix. Le solde est favorable s’il augmente la marge."
    },
    "points": 1,
    "type": "number",
@@ -2236,7 +2322,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 8000,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Variation de marge à coût variable unitaire constant = Effet prix + Effet volume. Effet prix = Variation de prix × Ventes réelles. Effet volume = Variation de volume × Marge unitaire standard.",
+   "reading": "Une hausse de volume peut compenser une baisse de prix. Le solde est favorable s’il augmente la marge."
   },
   {
    "id": "t-iris-priorite",
@@ -2281,7 +2369,9 @@ window.C3DATA = {
     "unit": "%",
     "answer": 5,
     "precision": 0,
-    "solution": "400 ÷ 8 000 × 100 = 5 %."
+    "solution": "400 ÷ 8 000 × 100 = 5 %.",
+    "formula": "Écart relatif de coût = (Coût réel − Coût de référence) ÷ Coût de référence × 100.",
+    "reading": "Le dénominateur est le coût de référence. Le pourcentage indique la taille du dépassement ou de l’économie."
    },
    "points": 1,
    "type": "single",
@@ -2346,7 +2436,9 @@ window.C3DATA = {
     "unit": "€/unité",
     "answer": 15,
     "precision": 0,
-    "solution": "0,5 × 24 + 3 = 15 €/intervention."
+    "solution": "0,5 × 24 + 3 = 15 €/intervention.",
+    "formula": "Coût standard unitaire = Somme des coûts standard de matière, de travail et de frais applicables à une unité.",
+    "reading": "Ramenez chaque ligne en euros par article ou par prestation avant l’addition."
    },
    "points": 1,
    "type": "number",
@@ -2354,7 +2446,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 17,
    "format": "Unité attendue : €/unité. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Coût standard unitaire = Somme des coûts standard de matière, de travail et de frais applicables à une unité.",
+   "reading": "Ramenez chaque ligne en euros par article ou par prestation avant l’addition."
   },
   {
    "id": "q-seve-std",
@@ -2395,7 +2489,9 @@ window.C3DATA = {
     "unit": "€/unité",
     "answer": 18,
     "precision": 0,
-    "solution": "2,5 × 4 + 0,5 × 16 = 18 €/article."
+    "solution": "2,5 × 4 + 0,5 × 16 = 18 €/article.",
+    "formula": "Coût standard unitaire = Somme des coûts standard de matière, de travail et de frais applicables à une unité.",
+    "reading": "Ramenez chaque ligne en euros par article ou par prestation avant l’addition."
    },
    "points": 1,
    "type": "number",
@@ -2403,7 +2499,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 16,
    "format": "Unité attendue : €/unité. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Coût standard unitaire = Somme des coûts standard de matière, de travail et de frais applicables à une unité.",
+   "reading": "Ramenez chaque ligne en euros par article ou par prestation avant l’addition."
   },
   {
    "id": "q-aster-mat",
@@ -2444,7 +2542,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -20,
     "precision": 0,
-    "solution": "95 × 4 − 100 × 4 = −20 € F."
+    "solution": "95 × 4 − 100 × 4 = −20 € F.",
+    "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
+    "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
    },
    "points": 1,
    "type": "number",
@@ -2452,7 +2552,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 32,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
+   "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
   },
   {
    "id": "q-saphir-taux",
@@ -2489,7 +2591,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 150,
     "precision": 0,
-    "solution": "(19 − 18) × 150 = +150 € D."
+    "solution": "(19 − 18) × 150 = +150 € D.",
+    "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
+    "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
    },
    "points": 1,
    "type": "number",
@@ -2497,7 +2601,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -840,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
+   "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
   },
   {
    "id": "q-lilas",
@@ -2535,22 +2641,24 @@ window.C3DATA = {
     "Établissez une colonne heures réelles et une colonne heures autorisées.",
     "Calculez le coût standard de chacune et comparez la première à la dépense réelle."
    ],
-   "solution": "Les 200 € de dépassement total proviennent du rendement. La dépense par heure réelle correspond au taux standard.",
+   "solution": "Dépense sur heures réelles : 4 200 − 2 100 × 2 = 0 €. Rendement : (2 100 − 2 000) × 2 = +200 €. Le standard du volume réalisé est 2 000 × 2 = 4 000 €. Les 200 € de surcoût proviennent des 100 heures supplémentaires.",
    "micro": {
     "prompt": "Un poste utilise 700 h au lieu des 730 h autorisées. À 5 €/h standard, quel effet signé de rendement apparaît ?",
     "type": "number",
     "unit": "€",
     "answer": -150,
     "precision": 0,
-    "solution": "(700 − 730) × 5 = −150 € F."
+    "solution": "(700 − 730) × 5 = −150 € F.",
+    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+    "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
    },
    "points": 1,
    "type": "multiple",
    "options": [
-    "L’écart sur dépenses est de 200 € D.",
-    "Les heures supplémentaires créent 200 € D de rendement.",
-    "Les dépenses sont conformes au budget de l’ensemble des heures réelles.",
-    "Le coût total au standard du volume réalisé est 4 200 €."
+    "Dépenses réelles − Coût des heures autorisées → 4 200 − 2 000 × 2 = +200 €, attribués à la dépense.",
+    "(Heures réelles − Heures autorisées) × Taux standard → (2 100 − 2 000) × 2 = +200 € de rendement défavorable.",
+    "Dépenses réelles − Coût des heures réelles au standard → 4 200 − 2 100 × 2 = 0 € d’écart de dépense.",
+    "Heures réelles × Taux standard → 2 100 × 2 = 4 200 €, attribués au standard du volume réalisé."
    ],
    "answer": [
     1,
@@ -2563,7 +2671,9 @@ window.C3DATA = {
     "Le budget autorisé pour la production est 2 000 × 2 = 4 000 €."
    ],
    "unit": "",
-   "bareme": "1 point(s) pour la sélection exacte, 0 sinon."
+   "bareme": "1 point(s) pour la sélection exacte, 0 sinon.",
+   "formula": "Écart global des frais variables = Frais variables réels − Heures standard autorisées × Taux variable standard.",
+   "reading": "L’écart global réunit la dépense et le rendement."
   },
   {
    "id": "q-pollen-capacite",
@@ -2612,7 +2722,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -200,
     "precision": 0,
-    "solution": "(600 − 620) × 10 = −200 € F."
+    "solution": "(600 − 620) × 10 = −200 € F.",
+    "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
+    "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
    },
    "points": 1,
    "type": "number",
@@ -2620,7 +2732,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 2000,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
+   "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
   },
   {
    "id": "q-cedre",
@@ -2665,7 +2779,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -800,
     "precision": 0,
-    "solution": "−50 × 16 = −800 € D."
+    "solution": "−50 × 16 = −800 € D.",
+    "formula": "Effet volume sur la marge = (Volume réel − Volume prévu) × Marge unitaire standard.",
+    "reading": "La contribution de chaque vente supplémentaire est sa marge unitaire."
    },
    "points": 1,
    "type": "number",
@@ -2673,7 +2789,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 4000,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "1 point(s) pour une réponse exacte."
+   "bareme": "1 point(s) pour une réponse exacte.",
+   "formula": "Effet volume sur la marge = (Volume réel − Volume prévu) × Marge unitaire standard.",
+   "reading": "La contribution de chaque vente supplémentaire est sa marge unitaire."
   },
   {
    "id": "d-noroit-mat",
@@ -2728,7 +2846,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 40,
     "precision": 0,
-    "solution": "420 × 6 − 400 × 6,20 = 2 520 − 2 480 = +40 € D."
+    "solution": "420 × 6 − 400 × 6,20 = 2 520 − 2 480 = +40 € D.",
+    "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
+    "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
    },
    "points": 4,
    "type": "number",
@@ -2736,7 +2856,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 80,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "4 point(s) pour une réponse exacte."
+   "bareme": "4 point(s) pour une réponse exacte.",
+   "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
+   "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
   },
   {
    "id": "d-noroit-rend",
@@ -2791,7 +2913,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": 60,
     "precision": 0,
-    "solution": "(35 − 32) × 20 = +60 € D."
+    "solution": "(35 − 32) × 20 = +60 € D.",
+    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+    "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
    },
    "points": 4,
    "type": "number",
@@ -2799,7 +2923,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 400,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "4 point(s) pour une réponse exacte."
+   "bareme": "4 point(s) pour une réponse exacte.",
+   "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
+   "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
   },
   {
    "id": "d-noroit-dep",
@@ -2854,7 +2980,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -10,
     "precision": 0,
-    "solution": "1 090 − 220 × 5 = −10 € F."
+    "solution": "1 090 − 220 × 5 = −10 € F.",
+    "formula": "Écart de dépense des frais variables = Frais variables réels − Heures réelles × Taux variable standard.",
+    "reading": "Les deux montants sont comparés sur les mêmes heures réelles."
    },
    "points": 4,
    "type": "number",
@@ -2862,7 +2990,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 80,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "4 point(s) pour une réponse exacte."
+   "bareme": "4 point(s) pour une réponse exacte.",
+   "formula": "Écart de dépense des frais variables = Frais variables réels − Heures réelles × Taux variable standard.",
+   "reading": "Les deux montants sont comparés sur les mêmes heures réelles."
   },
   {
    "id": "d-noroit-volume",
@@ -2917,7 +3047,9 @@ window.C3DATA = {
     "unit": "€",
     "answer": -2000,
     "precision": 0,
-    "solution": "60 000 − 3 100 × 20 = −2 000 € F."
+    "solution": "60 000 − 3 100 × 20 = −2 000 € F.",
+    "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
+    "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
    },
    "points": 4,
    "type": "number",
@@ -2925,7 +3057,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 1000,
    "format": "Unité attendue : €. Valeur entière.",
-   "bareme": "4 point(s) pour une réponse exacte."
+   "bareme": "4 point(s) pour une réponse exacte.",
+   "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
+   "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
   },
   {
    "id": "d-noroit-avis",
@@ -2980,15 +3114,17 @@ window.C3DATA = {
     "unit": "€",
     "answer": -1100,
     "precision": 0,
-    "solution": "Prix = −2 × 1 050 = −2 100 € D ; volume = +50 × 20 = +1 000 € F ; total −1 100 € D."
+    "solution": "Prix = −2 × 1 050 = −2 100 € D ; volume = +50 × 20 = +1 000 € F ; total −1 100 € D.",
+    "formula": "Variation de marge à coût variable unitaire constant = Effet prix + Effet volume. Effet prix = Variation de prix × Ventes réelles. Effet volume = Variation de volume × Marge unitaire standard.",
+    "reading": "Une hausse de volume peut compenser une baisse de prix. Le solde est favorable s’il augmente la marge."
    },
    "points": 4,
    "type": "multiple",
    "options": [
-    "Le prix et le volume des ventes produisent ensemble un gain de marge de 1 600 €.",
-    "Les 50 ventes supplémentaires créent 1 250 € F sur la marge au standard ; leur origine demande vérification.",
-    "La baisse de prix coûte 1 900 € D sur les 950 ventes ; les factures détaillées peuvent confirmer les remises pratiquées.",
-    "Le dépassement d’heures de montage prouve que les équipes ont causé la baisse du prix moyen."
+    "Gain de volume au prix de vente + Effet prix → 50 × 70 + (68 − 70) × 950 = +1 600 €, présentés comme une hausse de marge.",
+    "Variation du volume × Marge unitaire prévue → (950 − 900) × 25 = +1 250 € de marge, dont la cause doit être vérifiée.",
+    "Variation de prix × Volume vendu → (68 − 70) × 950 = −1 900 € de marge. Les factures peuvent confirmer les remises.",
+    "Heures réelles − Heures autorisées → 520 − 1 000 × 0,5 = +20 h : ce dépassement prouverait la cause de la baisse de prix."
    ],
    "answer": [
     1,
@@ -3001,7 +3137,9 @@ window.C3DATA = {
     "Aucun lien de cause à effet entre ces lignes n’est établi."
    ],
    "unit": "",
-   "bareme": "4 point(s) pour la sélection exacte, 0 sinon."
+   "bareme": "4 point(s) pour la sélection exacte, 0 sinon.",
+   "formula": "Variation de marge à coût variable unitaire constant = Effet prix + Effet volume. Effet prix = Variation de prix × Ventes réelles. Effet volume = Variation de volume × Marge unitaire standard.",
+   "reading": "Une hausse de volume peut compenser une baisse de prix. Le solde est favorable s’il augmente la marge."
   }
  ]
 };

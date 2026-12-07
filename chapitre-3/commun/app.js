@@ -398,13 +398,20 @@
     return '<fieldset><legend>'
       + html(format(q)) + '</legend>'
       + q.options.map((o, i) => '<label class="choice"><input type="' + (q.type === 'single' ? 'radio' : 'checkbox') + '" name="' + key + '" value="' + i + '"' + attrs + ' ' + (draft.includes(i) ? 'checked' : '') + '><span>'
-      + html(o) + '</span></label>').join('') + '</fieldset>';
+      + optionText(o) + '</span></label>').join('') + '</fieldset>';
+  }
+  function optionText(text) {
+    return text.split(' → ').map(html).join('<br>');
+  }
+  function worked(q) {
+    if (!q.formula) return '<p>' + terms(q.solution) + '</p>';
+    return '<p><strong>' + terms(q.formula) + '</strong></p><p>' + terms(q.solution)
+      + '</p><p>' + terms(q.reading) + '</p>';
   }
   function explain(q) {
-    return '<p>'
-      + terms(q.solution) + '</p>' + (q.options ? '<details><summary>Comprendre les quatre propositions</summary><ol>'
+    return worked(q) + (q.options ? '<details><summary>Comprendre les quatre propositions</summary><ol>'
       + q.options.map((o, i) => '<li><b>'
-      + html(o) + '</b> · ' + (q.answer.includes(i) ? 'Réponse attendue. ' : '')
+      + optionText(o) + '</b> · ' + (q.answer.includes(i) ? 'Réponse attendue. ' : '')
       + terms(q.explanations[i]) + '</li>').join('') + '</ol></details>' : '');
   }
   function lessonLink(id, qid) {
@@ -412,8 +419,7 @@
   }
   function answersFeedback(q, r) {
     if (won(r)) return '<div class="feed good" role="status"><h3>' + statusNames[r.status] + '</h3>'
-      + explain(q) + (r.status === 'remediated' ? '<p><b>Micro-transfert.</b> '
-      + terms(q.micro.solution) + '</p>' : '')
+      + explain(q) + (r.status === 'remediated' ? '<h4>Micro-transfert</h4>' + worked(q.micro) : '')
       + '<p class="small">1 point d’entraînement enregistré.</p></div>';
     if (r.status === 'solution') return '<div class="feed"><h3>Solution consultée</h3>'
       + explain(q)
@@ -421,12 +427,12 @@
       + terms(q.micro.prompt) + '</p>'
       + answerFields(q.micro, q.id, r.microDraft, true)
       + '<p class="srmsg" role="status" id="micro-msg"></p>'
-      + ctl('check-micro', 'Vérifier le micro-transfert', 'data-q="' + q.id + '"', 'primary') + (r.microAttempts ? '<p class="note">Revoyez le calcul corrigé puis appliquez la même démarche aux nouvelles données.</p>' : '') + '</div>';
+      + ctl('check-micro', 'Vérifier le micro-transfert', 'data-q="' + q.id + '"', 'primary') + (r.microAttempts ? '<div class="note"><strong>Correction du micro-transfert</strong>' + worked(q.micro) + '</div>' : '') + '</div>';
     if (r.attempts) {
       let extra = '';
       if (q.type === 'single' && Array.isArray(r.draft) && r.draft.length && r.attempts === 1 && !q.answer.includes(r.draft[0])) extra = '<p>'
         + terms(q.explanations[r.draft[0]]) + '</p>';
-      return '<div class="feed" role="status"><b>Indice ' + r.attempts + ' sur 2</b>' + extra + '<p>' + terms(q.hints[r.attempts - 1]) + '</p></div>';
+      return '<div class="feed" role="status"><b>Indice ' + r.attempts + ' sur 2</b>' + extra + '<p>' + terms(q.hints[r.attempts - 1]) + '</p>' + (q.formula ? '<h3>Correction du calcul</h3>' + explain(q) : '') + '</div>';
     }
     return '';
   }

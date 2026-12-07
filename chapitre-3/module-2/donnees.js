@@ -978,7 +978,9 @@ window.C3DATA = {
     "answer": 600,
     "unit": "h",
     "precision": 0,
-    "solution": "300 × 2 = 600 h."
+    "solution": "300 × 2 = 600 h.",
+    "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+    "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
    },
    "points": 1,
    "type": "single",
@@ -1044,7 +1046,9 @@ window.C3DATA = {
     "answer": 36,
     "unit": "h",
     "precision": 0,
-    "solution": "18 × 2 = 36 h."
+    "solution": "18 × 2 = 36 h.",
+    "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+    "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
    },
    "points": 1,
    "type": "number",
@@ -1052,7 +1056,9 @@ window.C3DATA = {
    "answer": 360,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : h."
+   "format": "Saisissez un nombre entier. Unité attendue : h.",
+   "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+   "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
   },
   {
    "id": "p-ventes-trimestre",
@@ -1097,7 +1103,9 @@ window.C3DATA = {
     "answer": 11200,
     "unit": "€",
     "precision": 0,
-    "solution": "400 × 28 = 11 200 €."
+    "solution": "400 × 28 = 11 200 €.",
+    "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
+    "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
    },
    "points": 1,
    "type": "number",
@@ -1110,7 +1118,9 @@ window.C3DATA = {
     1,
     2
    ],
-   "pickPrompt": "Sélectionnez le prix de vente d’une paire au T2."
+   "pickPrompt": "Sélectionnez le prix de vente d’une paire au T2.",
+   "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
+   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
   },
   {
    "id": "p-ventes-cumul",
@@ -1155,7 +1165,9 @@ window.C3DATA = {
     "answer": 5800,
     "unit": "€",
     "precision": 0,
-    "solution": "100 × 18 + 200 × 20 = 5 800 €."
+    "solution": "100 × 18 + 200 × 20 = 5 800 €.",
+    "formula": "Chiffre d’affaires cumulé = Somme des quantités vendues de chaque période multipliées par leur prix respectif.",
+    "reading": "Associez à chaque période son propre tarif avant de faire la somme."
    },
    "points": 1,
    "type": "number",
@@ -1163,7 +1175,9 @@ window.C3DATA = {
    "answer": 81000,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Chiffre d’affaires cumulé = Somme des quantités vendues de chaque période multipliées par leur prix respectif.",
+   "reading": "Associez à chaque période son propre tarif avant de faire la somme."
   },
   {
    "id": "p-prod-fabriquer",
@@ -1208,7 +1222,9 @@ window.C3DATA = {
     "answer": 190,
     "unit": "unités",
     "precision": 0,
-    "solution": "200 + 30 − 40 = 190 unités."
+    "solution": "200 + 30 − 40 = 190 unités.",
+    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+    "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
    },
    "points": 1,
    "type": "number",
@@ -1221,7 +1237,9 @@ window.C3DATA = {
     1,
     1
    ],
-   "pickPrompt": "Sélectionnez la quantité de gourdes à conserver à la clôture du T1."
+   "pickPrompt": "Sélectionnez la quantité de gourdes à conserver à la clôture du T1.",
+   "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
   },
   {
    "id": "p-prod-report",
@@ -1266,7 +1284,9 @@ window.C3DATA = {
     "answer": 540,
     "unit": "unités",
     "precision": 0,
-    "solution": "500 + 120 − 80 = 540 unités."
+    "solution": "500 + 120 − 80 = 540 unités.",
+    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+    "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
    },
    "points": 1,
    "type": "number",
@@ -1274,7 +1294,9 @@ window.C3DATA = {
    "answer": 2550,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : unités."
+   "format": "Saisissez un nombre entier. Unité attendue : unités.",
+   "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
   },
   {
    "id": "p-achats-quantite",
@@ -1313,7 +1335,9 @@ window.C3DATA = {
     "answer": 460,
     "unit": "m",
     "precision": 0,
-    "solution": "500 + 80 − 120 = 460 m."
+    "solution": "500 + 80 − 120 = 460 m.",
+    "formula": "Quantité à acheter = Consommation prévue + Stock final souhaité − Stock initial de matière.",
+    "reading": "La consommation dépend de la production. Le stock déjà disponible réduit les achats."
    },
    "points": 1,
    "type": "number",
@@ -1326,7 +1350,9 @@ window.C3DATA = {
     0,
     3
    ],
-   "pickPrompt": "Sélectionnez la consommation de tissu par sac."
+   "pickPrompt": "Sélectionnez la consommation de tissu par sac.",
+   "formula": "Quantité à acheter = Consommation prévue + Stock final souhaité − Stock initial de matière.",
+   "reading": "La consommation dépend de la production. Le stock déjà disponible réduit les achats."
   },
   {
    "id": "p-achats-euros",
@@ -1365,7 +1391,9 @@ window.C3DATA = {
     "answer": 2600,
     "unit": "€",
     "precision": 0,
-    "solution": "650 × 4 = 2 600 €."
+    "solution": "650 × 4 = 2 600 €.",
+    "formula": "Budget des achats = Quantité à acheter × Prix d’achat unitaire.",
+    "reading": "Si les achats ne sont pas donnés directement, ajustez la consommation de la variation du stock avant de la valoriser."
    },
    "points": 1,
    "type": "number",
@@ -1373,7 +1401,9 @@ window.C3DATA = {
    "answer": 22500,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget des achats = Quantité à acheter × Prix d’achat unitaire.",
+   "reading": "Si les achats ne sont pas donnés directement, ajustez la consommation de la variation du stock avant de la valoriser."
   },
   {
    "id": "p-rh-heures",
@@ -1422,7 +1452,9 @@ window.C3DATA = {
     "answer": 350,
     "unit": "h",
     "precision": 0,
-    "solution": "700 × 0,5 = 350 h."
+    "solution": "700 × 0,5 = 350 h.",
+    "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+    "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
    },
    "points": 1,
    "type": "number",
@@ -1435,7 +1467,9 @@ window.C3DATA = {
     1,
     1
    ],
-   "pickPrompt": "Sélectionnez le volume qui détermine directement le travail de fabrication."
+   "pickPrompt": "Sélectionnez le volume qui détermine directement le travail de fabrication.",
+   "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+   "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
   },
   {
    "id": "p-rh-total",
@@ -1484,7 +1518,9 @@ window.C3DATA = {
     "answer": 25600,
     "unit": "€",
     "precision": 0,
-    "solution": "900 × 24 + 4 000 = 25 600 €."
+    "solution": "900 × 24 + 4 000 = 25 600 €.",
+    "formula": "Budget de personnel = Heures directes × Coût horaire + Autres charges de personnel prévues.",
+    "reading": "Le tarif s’applique aux heures. Le forfait de la période s’ajoute une seule fois."
    },
    "points": 1,
    "type": "number",
@@ -1492,7 +1528,9 @@ window.C3DATA = {
    "answer": 27000,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget de personnel = Heures directes × Coût horaire + Autres charges de personnel prévues.",
+   "reading": "Le tarif s’applique aux heures. Le forfait de la période s’ajoute une seule fois."
   },
   {
    "id": "p-mark-commission",
@@ -1537,7 +1575,9 @@ window.C3DATA = {
     "answer": 1200,
     "unit": "€",
     "precision": 0,
-    "solution": "300 × 4 = 1 200 €."
+    "solution": "300 × 4 = 1 200 €.",
+    "formula": "Commissions = Nombre d’unités vendues × Commission par vente.",
+    "reading": "Seules les ventes ouvrent droit à la commission du cas."
    },
    "points": 1,
    "type": "number",
@@ -1550,7 +1590,9 @@ window.C3DATA = {
     0,
     1
    ],
-   "pickPrompt": "Sélectionnez la base qui déclenche la commission."
+   "pickPrompt": "Sélectionnez la base qui déclenche la commission.",
+   "formula": "Commissions = Nombre d’unités vendues × Commission par vente.",
+   "reading": "Seules les ventes ouvrent droit à la commission du cas."
   },
   {
    "id": "p-mark-total",
@@ -1595,7 +1637,9 @@ window.C3DATA = {
     "answer": 7200,
     "unit": "€",
     "precision": 0,
-    "solution": "1 100 × 2 + 5 000 = 7 200 €."
+    "solution": "1 100 × 2 + 5 000 = 7 200 €.",
+    "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
+    "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
    },
    "points": 1,
    "type": "number",
@@ -1603,7 +1647,9 @@ window.C3DATA = {
    "answer": 18900,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
+   "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
   },
   {
    "id": "p-frais-usine",
@@ -1652,7 +1698,9 @@ window.C3DATA = {
     "answer": 10000,
     "unit": "€",
     "precision": 0,
-    "solution": "1 500 × 2 + 7 000 = 10 000 €."
+    "solution": "1 500 × 2 + 7 000 = 10 000 €.",
+    "formula": "Frais généraux de production = Heures prévues × Taux variable par heure + Frais fixes de production.",
+    "reading": "Les frais fixes sont ajoutés une fois, quel que soit le nombre d’heures."
    },
    "points": 1,
    "type": "number",
@@ -1665,7 +1713,9 @@ window.C3DATA = {
     0,
     1
    ],
-   "pickPrompt": "Sélectionnez le volume d’utilisation qui détermine les frais variables de production."
+   "pickPrompt": "Sélectionnez le volume d’utilisation qui détermine les frais variables de production.",
+   "formula": "Frais généraux de production = Heures prévues × Taux variable par heure + Frais fixes de production.",
+   "reading": "Les frais fixes sont ajoutés une fois, quel que soit le nombre d’heures."
   },
   {
    "id": "p-frais-decaisse",
@@ -1714,7 +1764,9 @@ window.C3DATA = {
     "answer": 32500,
     "unit": "€",
     "precision": 0,
-    "solution": "40 000 − 7 500 = 32 500 €."
+    "solution": "40 000 − 7 500 = 32 500 €.",
+    "formula": "Charges décaissables = Total des charges − Amortissement inclus et autres charges sans paiement.",
+    "reading": "L’amortissement mesure l’utilisation d’un bien. La date de paiement des autres charges dépend de l’échéancier."
    },
    "points": 1,
    "type": "number",
@@ -1722,7 +1774,9 @@ window.C3DATA = {
    "answer": 22000,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Charges décaissables = Total des charges − Amortissement inclus et autres charges sans paiement.",
+   "reading": "L’amortissement mesure l’utilisation d’un bien. La date de paiement des autres charges dépend de l’échéancier."
   },
   {
    "id": "t-timber-ca",
@@ -1791,7 +1845,9 @@ window.C3DATA = {
     "answer": 5400,
     "unit": "€",
     "precision": 0,
-    "solution": "450 × 12 = 5 400 €."
+    "solution": "450 × 12 = 5 400 €.",
+    "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
+    "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
    },
    "points": 1,
    "type": "number",
@@ -1799,7 +1855,9 @@ window.C3DATA = {
    "answer": 210000,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
+   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
   },
   {
    "id": "t-timber-prod",
@@ -1868,7 +1926,9 @@ window.C3DATA = {
     "answer": 800,
     "unit": "unités",
     "precision": 0,
-    "solution": "750 + 140 − 90 = 800 unités."
+    "solution": "750 + 140 − 90 = 800 unités.",
+    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+    "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
    },
    "points": 1,
    "type": "number",
@@ -1876,7 +1936,9 @@ window.C3DATA = {
    "answer": 2700,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : unités."
+   "format": "Saisissez un nombre entier. Unité attendue : unités.",
+   "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
   },
   {
    "id": "t-timber-metaux",
@@ -1945,7 +2007,9 @@ window.C3DATA = {
     "answer": 6100,
     "unit": "€",
     "precision": 0,
-    "solution": "(1 200 + 100 − 80) × 5 = 6 100 €."
+    "solution": "(1 200 + 100 − 80) × 5 = 6 100 €.",
+    "formula": "Budget des achats = Quantité à acheter × Prix d’achat unitaire.",
+    "reading": "Si les achats ne sont pas donnés directement, ajustez la consommation de la variation du stock avant de la valoriser."
    },
    "points": 1,
    "type": "number",
@@ -1953,7 +2017,9 @@ window.C3DATA = {
    "answer": 33000,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget des achats = Quantité à acheter × Prix d’achat unitaire.",
+   "reading": "Si les achats ne sont pas donnés directement, ajustez la consommation de la variation du stock avant de la valoriser."
   },
   {
    "id": "t-timber-rh",
@@ -2022,7 +2088,9 @@ window.C3DATA = {
     "answer": 17500,
     "unit": "€",
     "precision": 0,
-    "solution": "2 000 × 0,3 × 25 + 2 500 = 17 500 €."
+    "solution": "2 000 × 0,3 × 25 + 2 500 = 17 500 €.",
+    "formula": "Budget de personnel = Heures directes × Coût horaire + Autres charges de personnel prévues.",
+    "reading": "Le tarif s’applique aux heures. Le forfait de la période s’ajoute une seule fois."
    },
    "points": 1,
    "type": "number",
@@ -2030,7 +2098,9 @@ window.C3DATA = {
    "answer": 39600,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget de personnel = Heures directes × Coût horaire + Autres charges de personnel prévues.",
+   "reading": "Le tarif s’applique aux heures. Le forfait de la période s’ajoute une seule fois."
   },
   {
    "id": "t-timber-commercial",
@@ -2099,7 +2169,9 @@ window.C3DATA = {
     "answer": 1500,
     "unit": "€",
     "precision": 0,
-    "solution": "400 × 2 + 700 = 1 500 €."
+    "solution": "400 × 2 + 700 = 1 500 €.",
+    "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
+    "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
    },
    "points": 1,
    "type": "number",
@@ -2107,7 +2179,9 @@ window.C3DATA = {
    "answer": 21250,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
+   "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
   },
   {
    "id": "t-timber-usine",
@@ -2176,7 +2250,9 @@ window.C3DATA = {
     "answer": 6150,
     "unit": "€",
     "precision": 0,
-    "solution": "650 × 3 + 4 200 = 6 150 €."
+    "solution": "650 × 3 + 4 200 = 6 150 €.",
+    "formula": "Frais généraux de production = Heures prévues × Taux variable par heure + Frais fixes de production.",
+    "reading": "Les frais fixes sont ajoutés une fois, quel que soit le nombre d’heures."
    },
    "points": 1,
    "type": "number",
@@ -2184,7 +2260,9 @@ window.C3DATA = {
    "answer": 26944,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Frais généraux de production = Heures prévues × Taux variable par heure + Frais fixes de production.",
+   "reading": "Les frais fixes sont ajoutés une fois, quel que soit le nombre d’heures."
   },
   {
    "id": "t-services",
@@ -2233,7 +2311,9 @@ window.C3DATA = {
     "answer": 150,
     "unit": "h",
     "precision": 0,
-    "solution": "25 × 6 = 150 h."
+    "solution": "25 × 6 = 150 h.",
+    "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+    "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
    },
    "points": 1,
    "type": "multiple",
@@ -2311,7 +2391,9 @@ window.C3DATA = {
     "answer": 640,
     "unit": "unités",
     "precision": 0,
-    "solution": "600 + 40 = 640 unités."
+    "solution": "600 + 40 = 640 unités.",
+    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+    "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
    },
    "points": 1,
    "type": "single",
@@ -2388,7 +2470,9 @@ window.C3DATA = {
     "answer": 875,
     "unit": "unités",
     "precision": 0,
-    "solution": "900 − 25 = 875 unités."
+    "solution": "900 − 25 = 875 unités.",
+    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+    "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
    },
    "points": 1,
    "type": "number",
@@ -2396,7 +2480,9 @@ window.C3DATA = {
    "answer": 820,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : unités."
+   "format": "Saisissez un nombre entier. Unité attendue : unités.",
+   "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
   },
   {
    "id": "q-achat",
@@ -2453,7 +2539,9 @@ window.C3DATA = {
     "answer": 550,
     "unit": "m",
     "precision": 0,
-    "solution": "200 × 3 − 50 = 550 m."
+    "solution": "200 × 3 − 50 = 550 m.",
+    "formula": "Quantité à acheter = Consommation prévue + Stock final souhaité − Stock initial de matière.",
+    "reading": "La consommation dépend de la production. Le stock déjà disponible réduit les achats."
    },
    "points": 1,
    "type": "number",
@@ -2461,7 +2549,9 @@ window.C3DATA = {
    "answer": 1660,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : m."
+   "format": "Saisissez un nombre entier. Unité attendue : m.",
+   "formula": "Quantité à acheter = Consommation prévue + Stock final souhaité − Stock initial de matière.",
+   "reading": "La consommation dépend de la production. Le stock déjà disponible réduit les achats."
   },
   {
    "id": "q-heures",
@@ -2518,7 +2608,9 @@ window.C3DATA = {
     "answer": 40,
     "unit": "h",
     "precision": 0,
-    "solution": "160 × 0,25 = 40 h."
+    "solution": "160 × 0,25 = 40 h.",
+    "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+    "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
    },
    "points": 1,
    "type": "number",
@@ -2526,7 +2618,9 @@ window.C3DATA = {
    "answer": 410,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : h."
+   "format": "Saisissez un nombre entier. Unité attendue : h.",
+   "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
+   "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
   },
   {
    "id": "q-mark",
@@ -2583,7 +2677,9 @@ window.C3DATA = {
     "answer": 750,
     "unit": "€",
     "precision": 0,
-    "solution": "500 × 1,50 = 750 €."
+    "solution": "500 × 1,50 = 750 €.",
+    "formula": "Commissions = Nombre d’unités vendues × Commission par vente.",
+    "reading": "Seules les ventes ouvrent droit à la commission du cas."
    },
    "points": 1,
    "type": "number",
@@ -2591,7 +2687,9 @@ window.C3DATA = {
    "answer": 3200,
    "precision": 0,
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Commissions = Nombre d’unités vendues × Commission par vente.",
+   "reading": "Seules les ventes ouvrent droit à la commission du cas."
   },
   {
    "id": "d-brune-ca",
@@ -2652,7 +2750,9 @@ window.C3DATA = {
     "answer": 44000,
     "unit": "€",
     "precision": 0,
-    "solution": "800 × 55 = 44 000 €."
+    "solution": "800 × 55 = 44 000 €.",
+    "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
+    "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
    },
    "points": 4,
    "type": "number",
@@ -2660,7 +2760,9 @@ window.C3DATA = {
    "answer": 80000,
    "precision": 0,
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
+   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
   },
   {
    "id": "d-brune-prod",
@@ -2721,7 +2823,9 @@ window.C3DATA = {
     "answer": 215,
     "unit": "unités",
     "precision": 0,
-    "solution": "220 + 15 − 20 = 215 produits."
+    "solution": "220 + 15 − 20 = 215 produits.",
+    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+    "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
    },
    "points": 4,
    "type": "number",
@@ -2729,7 +2833,9 @@ window.C3DATA = {
    "answer": 1640,
    "precision": 0,
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : unités."
+   "format": "Saisissez un nombre entier. Unité attendue : unités.",
+   "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
+   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
   },
   {
    "id": "d-brune-achats",
@@ -2790,7 +2896,9 @@ window.C3DATA = {
     "answer": 1860,
     "unit": "€",
     "precision": 0,
-    "solution": "(900 + 30) × 2 = 1 860 €."
+    "solution": "(900 + 30) × 2 = 1 860 €.",
+    "formula": "Budget des achats = Quantité à acheter × Prix d’achat unitaire.",
+    "reading": "Si les achats ne sont pas donnés directement, ajustez la consommation de la variation du stock avant de la valoriser."
    },
    "points": 4,
    "type": "number",
@@ -2798,7 +2906,9 @@ window.C3DATA = {
    "answer": 9810,
    "precision": 0,
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget des achats = Quantité à acheter × Prix d’achat unitaire.",
+   "reading": "Si les achats ne sont pas donnés directement, ajustez la consommation de la variation du stock avant de la valoriser."
   },
   {
    "id": "d-brune-rh",
@@ -2859,7 +2969,9 @@ window.C3DATA = {
     "answer": 11500,
     "unit": "€",
     "precision": 0,
-    "solution": "540 × 20 + 700 = 11 500 €."
+    "solution": "540 × 20 + 700 = 11 500 €.",
+    "formula": "Budget de personnel = Heures directes × Coût horaire + Autres charges de personnel prévues.",
+    "reading": "Le tarif s’applique aux heures. Le forfait de la période s’ajoute une seule fois."
    },
    "points": 4,
    "type": "number",
@@ -2867,7 +2979,9 @@ window.C3DATA = {
    "answer": 17960,
    "precision": 0,
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget de personnel = Heures directes × Coût horaire + Autres charges de personnel prévues.",
+   "reading": "Le tarif s’applique aux heures. Le forfait de la période s’ajoute une seule fois."
   },
   {
    "id": "d-brune-mark",
@@ -2928,7 +3042,9 @@ window.C3DATA = {
     "answer": 6700,
     "unit": "€",
     "precision": 0,
-    "solution": "900 × 3 + 4 000 = 6 700 €."
+    "solution": "900 × 3 + 4 000 = 6 700 €.",
+    "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
+    "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
    },
    "points": 4,
    "type": "number",
@@ -2936,7 +3052,9 @@ window.C3DATA = {
    "answer": 7700,
    "precision": 0,
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
-   "format": "Saisissez un nombre entier. Unité attendue : €."
+   "format": "Saisissez un nombre entier. Unité attendue : €.",
+   "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
+   "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
   }
  ]
 };

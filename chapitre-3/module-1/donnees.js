@@ -1119,7 +1119,9 @@ window.C3DATA = {
     "answer": 150,
     "unit": "€",
     "precision": 0,
-    "solution": "150 + 0,50 × 0 = 150 €. Le forfait reste dû."
+    "solution": "150 + 0,50 × 0 = 150 €. Le forfait reste dû.",
+    "formula": "Coût total = Forfait fixe + Quantité utilisée × Tarif variable unitaire.",
+    "reading": "Le forfait reste dû même si le volume est nul."
    },
    "points": 1,
    "type": "single",
@@ -1184,7 +1186,9 @@ window.C3DATA = {
     "answer": 195,
     "unit": "€",
     "precision": 0,
-    "solution": "75 + 3 × 40 = 195 € dans les conditions du contrat."
+    "solution": "75 + 3 × 40 = 195 € dans les conditions du contrat.",
+    "formula": "Coût total = Forfait fixe + Quantité utilisée × Tarif variable unitaire.",
+    "reading": "Le forfait reste dû même si le volume est nul."
    },
    "points": 1,
    "pick": [
@@ -1197,7 +1201,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 1000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Coût total = Forfait fixe + Quantité utilisée × Tarif variable unitaire.",
+   "reading": "Le forfait reste dû même si le volume est nul."
   },
   {
    "id": "p-extremes-variable",
@@ -1257,7 +1263,9 @@ window.C3DATA = {
     "answer": 6,
     "unit": "€/pièce",
     "precision": 0,
-    "solution": "(2 100 − 1 500) ÷ (200 − 100) = 6 €/pièce. Cette estimation utilise uniquement les deux volumes."
+    "solution": "(2 100 − 1 500) ÷ (200 − 100) = 6 €/pièce. Cette estimation utilise uniquement les deux volumes.",
+    "formula": "Coût variable unitaire = Variation du coût total ÷ Variation du volume.",
+    "reading": "La part fixe commune disparaît par différence. Un coût moyen inclurait le fixe."
    },
    "points": 1,
    "pick": [
@@ -1270,7 +1278,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 8,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€/fournée)."
+   "format": "Réponse à l’unité (€/fournée).",
+   "formula": "Coût variable unitaire = Variation du coût total ÷ Variation du volume.",
+   "reading": "La part fixe commune disparaît par différence. Un coût moyen inclurait le fixe."
   },
   {
    "id": "p-extremes-fixe",
@@ -1330,7 +1340,9 @@ window.C3DATA = {
     "answer": 1200,
     "unit": "€",
     "precision": 0,
-    "solution": "2 800 − 160 × 10 = 1 200 € de forfait mensuel."
+    "solution": "2 800 − 160 × 10 = 1 200 € de forfait mensuel.",
+    "formula": "Part fixe = Coût total − Volume × Coût variable unitaire.",
+    "reading": "Ce montant est le forfait prévu même sans utilisation, dans la zone observée."
    },
    "points": 1,
    "pick": [
@@ -1343,7 +1355,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 1000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Part fixe = Coût total − Volume × Coût variable unitaire.",
+   "reading": "Ce montant est le forfait prévu même sans utilisation, dans la zone observée."
   },
   {
    "id": "p-marge-unitaire",
@@ -1388,7 +1402,9 @@ window.C3DATA = {
     "answer": 36,
     "unit": "€/unité",
     "precision": 0,
-    "solution": "85 − 49 = 36 € de marge par prestation."
+    "solution": "85 − 49 = 36 € de marge par prestation.",
+    "formula": "Marge unitaire sur coût variable = Prix de vente − Coût variable par unité.",
+    "reading": "Chaque vente apporte cette somme pour couvrir les frais fixes, puis dégager un bénéfice."
    },
    "points": 1,
    "pick": [
@@ -1401,7 +1417,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 18,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€/unité)."
+   "format": "Réponse à l’unité (€/unité).",
+   "formula": "Marge unitaire sur coût variable = Prix de vente − Coût variable par unité.",
+   "reading": "Chaque vente apporte cette somme pour couvrir les frais fixes, puis dégager un bénéfice."
   },
   {
    "id": "p-marge-taux",
@@ -1446,7 +1464,9 @@ window.C3DATA = {
     "answer": 45,
     "unit": "%",
     "precision": 0,
-    "solution": "(80 − 44) ÷ 80 × 100 = 45 %."
+    "solution": "(80 − 44) ÷ 80 × 100 = 45 %.",
+    "formula": "Taux de marge sur coût variable = Marge unitaire ÷ Prix de vente × 100.",
+    "reading": "Le taux indique combien d’euros restent disponibles pour 100 € de ventes."
    },
    "points": 1,
    "type": "number",
@@ -1454,7 +1474,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 40,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (%)."
+   "format": "Réponse à l’unité (%).",
+   "formula": "Taux de marge sur coût variable = Marge unitaire ÷ Prix de vente × 100.",
+   "reading": "Le taux indique combien d’euros restent disponibles pour 100 € de ventes."
   },
   {
    "id": "p-marge-resultat",
@@ -1499,7 +1521,9 @@ window.C3DATA = {
     "answer": 1200,
     "unit": "€",
     "precision": 0,
-    "solution": "300 × 12 − 2 400 = 1 200 € de résultat sur la période."
+    "solution": "300 × 12 − 2 400 = 1 200 € de résultat sur la période.",
+    "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+    "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
    },
    "points": 1,
    "type": "number",
@@ -1507,7 +1531,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 12000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+   "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
   },
   {
    "id": "p-seuil-volume",
@@ -1552,7 +1578,9 @@ window.C3DATA = {
     "answer": 3000,
     "unit": "unités",
     "precision": 0,
-    "solution": "36 000 ÷ 12 = 3 000 boîtes. Leur marge totale couvre les 36 000 € fixes."
+    "solution": "36 000 ÷ 12 = 3 000 boîtes. Leur marge totale couvre les 36 000 € fixes.",
+    "formula": "Volume au seuil = Coûts fixes ÷ Marge unitaire sur coût variable.",
+    "reading": "À ce niveau, la marge totale couvre exactement le fixe. Pour des unités indivisibles, arrondir au supérieur si nécessaire."
    },
    "points": 1,
    "pick": [
@@ -1565,7 +1593,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 12000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Volume au seuil = Coûts fixes ÷ Marge unitaire sur coût variable.",
+   "reading": "À ce niveau, la marge totale couvre exactement le fixe. Pour des unités indivisibles, arrondir au supérieur si nécessaire."
   },
   {
    "id": "p-seuil-valeur",
@@ -1610,7 +1640,9 @@ window.C3DATA = {
     "answer": 160000,
     "unit": "€",
     "precision": 0,
-    "solution": "48 000 ÷ 0,30 = 160 000 € de ventes. À ce niveau, 30 % des ventes couvrent le fixe."
+    "solution": "48 000 ÷ 0,30 = 160 000 € de ventes. À ce niveau, 30 % des ventes couvrent le fixe.",
+    "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
+    "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
    },
    "points": 1,
    "type": "number",
@@ -1618,7 +1650,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 480000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
+   "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
   },
   {
    "id": "p-seuil-courbes",
@@ -1668,7 +1702,9 @@ window.C3DATA = {
     "answer": -4000,
     "unit": "€",
     "precision": 0,
-    "solution": "(54 − 58) × 1 000 = −4 000 €. À ce volume, l’entreprise est en perte."
+    "solution": "(54 − 58) × 1 000 = −4 000 €. À ce volume, l’entreprise est en perte.",
+    "formula": "Résultat = (Prix de vente unitaire − Coût total moyen par unité au volume retenu) × Volume.",
+    "reading": "L’écart entre ventes et coûts détermine si l’activité gagne ou perd de l’argent."
    },
    "points": 1,
    "pick": [
@@ -1681,7 +1717,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 0,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Résultat = (Prix de vente unitaire − Coût total moyen par unité au volume retenu) × Volume.",
+   "reading": "L’écart entre ventes et coûts détermine si l’activité gagne ou perd de l’argent."
   },
   {
    "id": "p-cible-volume",
@@ -1726,7 +1764,9 @@ window.C3DATA = {
     "answer": 3500,
     "unit": "unités",
     "precision": 0,
-    "solution": "(60 000 + 10 000) ÷ 20 = 3 500 articles."
+    "solution": "(60 000 + 10 000) ÷ 20 = 3 500 articles.",
+    "formula": "Volume cible = (Coûts fixes + Résultat visé) ÷ Marge par unité.",
+    "reading": "Chaque unité doit contribuer à la fois au financement des frais fixes et au bénéfice visé."
    },
    "points": 1,
    "pick": [
@@ -1739,7 +1779,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 18000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Volume cible = (Coûts fixes + Résultat visé) ÷ Marge par unité.",
+   "reading": "Chaque unité doit contribuer à la fois au financement des frais fixes et au bénéfice visé."
   },
   {
    "id": "p-cible-valeur",
@@ -1784,7 +1826,9 @@ window.C3DATA = {
     "answer": 240000,
     "unit": "€",
     "precision": 0,
-    "solution": "(50 000 + 10 000) ÷ 0,25 = 240 000 € de ventes."
+    "solution": "(50 000 + 10 000) ÷ 0,25 = 240 000 € de ventes.",
+    "formula": "Chiffre d’affaires cible = (Coûts fixes + Résultat visé) ÷ Taux de marge en écriture décimale.",
+    "reading": "Le bénéfice souhaité s’ajoute à la marge à dégager pour couvrir les coûts fixes."
    },
    "points": 1,
    "type": "number",
@@ -1792,7 +1836,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 720000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Chiffre d’affaires cible = (Coûts fixes + Résultat visé) ÷ Taux de marge en écriture décimale.",
+   "reading": "Le bénéfice souhaité s’ajoute à la marge à dégager pour couvrir les coûts fixes."
   },
   {
    "id": "p-securite-unites",
@@ -1829,7 +1875,9 @@ window.C3DATA = {
     "answer": 130,
     "unit": "unités",
     "precision": 0,
-    "solution": "750 − 620 = 130 articles de marge de sécurité."
+    "solution": "750 − 620 = 130 articles de marge de sécurité.",
+    "formula": "Marge de sécurité en unités = Volume actuel − Volume au seuil.",
+    "reading": "Ce nombre d’unités mesure le recul des ventes supportable avant la perte."
    },
    "points": 1,
    "pick": [
@@ -1842,7 +1890,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 4000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Marge de sécurité en unités = Volume actuel − Volume au seuil.",
+   "reading": "Ce nombre d’unités mesure le recul des ventes supportable avant la perte."
   },
   {
    "id": "p-securite-pourcent",
@@ -1879,7 +1929,9 @@ window.C3DATA = {
     "answer": 25,
     "unit": "%",
     "precision": 0,
-    "solution": "(240 000 − 180 000) ÷ 240 000 × 100 = 25 %."
+    "solution": "(240 000 − 180 000) ÷ 240 000 × 100 = 25 %.",
+    "formula": "Marge de sécurité en pourcentage = (Ventes actuelles − Ventes au seuil) ÷ Ventes actuelles × 100.",
+    "reading": "Prenez pour base les ventes actuelles. Les deux valeurs comparées doivent être exprimées dans la même unité."
    },
    "points": 1,
    "type": "number",
@@ -1887,7 +1939,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 40,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (%)."
+   "format": "Réponse à l’unité (%).",
+   "formula": "Marge de sécurité en pourcentage = (Ventes actuelles − Ventes au seuil) ÷ Ventes actuelles × 100.",
+   "reading": "Prenez pour base les ventes actuelles. Les deux valeurs comparées doivent être exprimées dans la même unité."
   },
   {
    "id": "p-securite-euros",
@@ -1924,7 +1978,9 @@ window.C3DATA = {
     "answer": 16000,
     "unit": "€",
     "precision": 0,
-    "solution": "(900 − 700) × 80 = 16 000 € de chiffre d’affaires au-dessus du seuil."
+    "solution": "(900 − 700) × 80 = 16 000 € de chiffre d’affaires au-dessus du seuil.",
+    "formula": "Marge de sécurité en euros = (Volume actuel − Volume au seuil) × Prix de vente.",
+    "reading": "Il s’agit du chiffre d’affaires que l’on peut perdre avant d’atteindre l’équilibre."
    },
    "points": 1,
    "type": "number",
@@ -1932,7 +1988,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 320000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Marge de sécurité en euros = (Volume actuel − Volume au seuil) × Prix de vente.",
+   "reading": "Il s’agit du chiffre d’affaires que l’on peut perdre avant d’atteindre l’équilibre."
   },
   {
    "id": "p-levier-coefficient",
@@ -1969,7 +2027,9 @@ window.C3DATA = {
     "answer": 3,
     "unit": "fois",
     "precision": 0,
-    "solution": "84 000 ÷ 28 000 = 3 fois au volume considéré."
+    "solution": "84 000 ÷ 28 000 = 3 fois au volume considéré.",
+    "formula": "Levier opérationnel = Marge totale sur coût variable ÷ Résultat initial.",
+    "reading": "Ce coefficient indique la variation relative du résultat pour une variation de 1 % des ventes, à prix et coûts inchangés."
    },
    "points": 1,
    "type": "number",
@@ -1977,7 +2037,9 @@ window.C3DATA = {
    "precision": 1,
    "answer": 2.5,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse au dixième (fois)."
+   "format": "Réponse au dixième (fois).",
+   "formula": "Levier opérationnel = Marge totale sur coût variable ÷ Résultat initial.",
+   "reading": "Ce coefficient indique la variation relative du résultat pour une variation de 1 % des ventes, à prix et coûts inchangés."
   },
   {
    "id": "p-levier-hausse",
@@ -2014,7 +2076,9 @@ window.C3DATA = {
     "answer": 45000,
     "unit": "€",
     "precision": 0,
-    "solution": "Le résultat baisse de 2 × 5 % = 10 %. Il devient 50 000 × 0,90 = 45 000 €."
+    "solution": "Le résultat baisse de 2 × 5 % = 10 %. Il devient 50 000 × 0,90 = 45 000 €.",
+    "formula": "Nouveau résultat = Nouveau volume × Marge unitaire − Coûts fixes. On peut aussi multiplier le résultat initial par un plus la variation relative du résultat.",
+    "reading": "Les coûts fixes restent identiques. Une baisse du volume amplifie la baisse du résultat lorsque le levier dépasse un."
    },
    "points": 1,
    "type": "number",
@@ -2022,7 +2086,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 150000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Nouveau résultat = Nouveau volume × Marge unitaire − Coûts fixes. On peut aussi multiplier le résultat initial par un plus la variation relative du résultat.",
+   "reading": "Les coûts fixes restent identiques. Une baisse du volume amplifie la baisse du résultat lorsque le levier dépasse un."
   },
   {
    "id": "p-mix-moyenne",
@@ -2072,7 +2138,9 @@ window.C3DATA = {
     "answer": 8,
     "unit": "€/unité",
     "precision": 0,
-    "solution": "(2 × 9 + 6) ÷ 3 = 8 €/article pour ce mix."
+    "solution": "(2 × 9 + 6) ÷ 3 = 8 €/article pour ce mix.",
+    "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
+    "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
    },
    "points": 1,
    "type": "number",
@@ -2080,7 +2148,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 78,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€/unité)."
+   "format": "Réponse à l’unité (€/unité).",
+   "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
+   "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
   },
   {
    "id": "p-mix-seuil",
@@ -2130,7 +2200,9 @@ window.C3DATA = {
     "answer": 104,
     "unit": "unités",
     "precision": 0,
-    "solution": "Le lot apporte 50 €. 1 270 ÷ 50 = 25,4 lots. Il faut 26 lots, soit 26 × 4 = 104 articles."
+    "solution": "Le lot apporte 50 €. 1 270 ÷ 50 = 25,4 lots. Il faut 26 lots, soit 26 × 4 = 104 articles.",
+    "formula": "Articles nécessaires = Nombre de lots entiers nécessaires × Articles par lot. Lots nécessaires = Coûts fixes ÷ Marge du lot, arrondis à l’entier supérieur.",
+    "reading": "L’arrondi porte sur les lots avant la conversion en articles, pour respecter la composition des ventes."
    },
    "points": 1,
    "pick": [
@@ -2143,7 +2215,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 3000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Articles nécessaires = Nombre de lots entiers nécessaires × Articles par lot. Lots nécessaires = Coûts fixes ÷ Marge du lot, arrondis à l’entier supérieur.",
+   "reading": "L’arrondi porte sur les lots avant la conversion en articles, pour respecter la composition des ventes."
   },
   {
    "id": "p-mix-direction",
@@ -2193,7 +2267,9 @@ window.C3DATA = {
     "answer": 25,
     "unit": "€/unité",
     "precision": 0,
-    "solution": "(10 + 3 × 30) ÷ 4 = 25 €/lampe."
+    "solution": "(10 + 3 × 30) ÷ 4 = 25 €/lampe.",
+    "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
+    "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
    },
    "points": 1,
    "type": "single",
@@ -2268,7 +2344,9 @@ window.C3DATA = {
     "answer": 60000,
     "unit": "€",
     "precision": 0,
-    "solution": "21 000 ÷ 0,35 = 60 000 € de ventes au seuil."
+    "solution": "21 000 ÷ 0,35 = 60 000 € de ventes au seuil.",
+    "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
+    "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
    },
    "points": 1,
    "pick": [
@@ -2281,7 +2359,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 900000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
+   "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
   },
   {
    "id": "t-coast-cible",
@@ -2336,7 +2416,9 @@ window.C3DATA = {
     "answer": 250,
     "unit": "unités",
     "precision": 0,
-    "solution": "(9 000 + 2 250) ÷ 45 = 250 participants."
+    "solution": "(9 000 + 2 250) ÷ 45 = 250 participants.",
+    "formula": "Volume cible = (Coûts fixes + Résultat visé) ÷ Marge par unité.",
+    "reading": "Chaque unité doit contribuer à la fois au financement des frais fixes et au bénéfice visé."
    },
    "points": 1,
    "type": "number",
@@ -2344,7 +2426,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 2400,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Volume cible = (Coûts fixes + Résultat visé) ÷ Marge par unité.",
+   "reading": "Chaque unité doit contribuer à la fois au financement des frais fixes et au bénéfice visé."
   },
   {
    "id": "t-coast-securite",
@@ -2399,7 +2483,9 @@ window.C3DATA = {
     "answer": 25,
     "unit": "%",
     "precision": 0,
-    "solution": "(1 200 − 900) ÷ 1 200 × 100 = 25 %."
+    "solution": "(1 200 − 900) ÷ 1 200 × 100 = 25 %.",
+    "formula": "Marge de sécurité en pourcentage = (Ventes actuelles − Ventes au seuil) ÷ Ventes actuelles × 100.",
+    "reading": "Prenez pour base les ventes actuelles. Les deux valeurs comparées doivent être exprimées dans la même unité."
    },
    "points": 1,
    "type": "number",
@@ -2407,7 +2493,9 @@ window.C3DATA = {
    "precision": 1,
    "answer": 35.7,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse au dixième (%)."
+   "format": "Réponse au dixième (%).",
+   "formula": "Marge de sécurité en pourcentage = (Ventes actuelles − Ventes au seuil) ÷ Ventes actuelles × 100.",
+   "reading": "Prenez pour base les ventes actuelles. Les deux valeurs comparées doivent être exprimées dans la même unité."
   },
   {
    "id": "t-coast-gain",
@@ -2462,7 +2550,9 @@ window.C3DATA = {
     "answer": 2000,
     "unit": "€",
     "precision": 0,
-    "solution": "80 × 100 − 6 000 = 2 000 € de hausse prévisionnelle."
+    "solution": "80 × 100 − 6 000 = 2 000 € de hausse prévisionnelle.",
+    "formula": "Variation du résultat = Ventes supplémentaires en unités × Marge unitaire − Coûts fixes supplémentaires.",
+    "reading": "La dépense additionnelle est couverte par la marge des ventes nouvelles."
    },
    "points": 1,
    "type": "number",
@@ -2470,7 +2560,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 65000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Variation du résultat = Ventes supplémentaires en unités × Marge unitaire − Coûts fixes supplémentaires.",
+   "reading": "La dépense additionnelle est couverte par la marge des ventes nouvelles."
   },
   {
    "id": "t-coast-decision",
@@ -2525,7 +2617,9 @@ window.C3DATA = {
     "answer": 120,
     "unit": "unités",
     "precision": 0,
-    "solution": "9 600 ÷ 80 = 120 ventes pour couvrir exactement le coût engagé."
+    "solution": "9 600 ÷ 80 = 120 ventes pour couvrir exactement le coût engagé.",
+    "formula": "Volume au seuil = Coûts fixes ÷ Marge unitaire sur coût variable.",
+    "reading": "À ce niveau, la marge totale couvre exactement le fixe. Pour des unités indivisibles, arrondir au supérieur si nécessaire."
    },
    "points": 1,
    "type": "single",
@@ -2594,7 +2688,9 @@ window.C3DATA = {
     "answer": 124,
     "unit": "unités",
     "precision": 0,
-    "solution": "970 ÷ 32 = 30,3125 lots. Il faut 31 lots, donc 124 carnets."
+    "solution": "970 ÷ 32 = 30,3125 lots. Il faut 31 lots, donc 124 carnets.",
+    "formula": "Articles nécessaires = Nombre de lots entiers nécessaires × Articles par lot. Lots nécessaires = Coûts fixes ÷ Marge du lot, arrondis à l’entier supérieur.",
+    "reading": "L’arrondi porte sur les lots avant la conversion en articles, pour respecter la composition des ventes."
    },
    "points": 1,
    "type": "number",
@@ -2602,7 +2698,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 303,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Articles nécessaires = Nombre de lots entiers nécessaires × Articles par lot. Lots nécessaires = Coûts fixes ÷ Marge du lot, arrondis à l’entier supérieur.",
+   "reading": "L’arrondi porte sur les lots avant la conversion en articles, pour respecter la composition des ventes."
   },
   {
    "id": "q-cout-classe",
@@ -2655,7 +2753,9 @@ window.C3DATA = {
     "answer": 100,
     "unit": "€",
     "precision": 0,
-    "solution": "250 × 0,40 = 100 €. Le coût total varie avec le nombre de commandes."
+    "solution": "250 × 0,40 = 100 €. Le coût total varie avec le nombre de commandes.",
+    "formula": "Coût variable total = Nombre d’unités × Coût variable par unité.",
+    "reading": "Le tarif unitaire reste identique lorsque le volume change."
    },
    "points": 1,
    "type": "multiple",
@@ -2729,7 +2829,9 @@ window.C3DATA = {
     "answer": 55,
     "unit": "%",
     "precision": 0,
-    "solution": "(40 − 18) ÷ 40 × 100 = 55 %."
+    "solution": "(40 − 18) ÷ 40 × 100 = 55 %.",
+    "formula": "Taux de marge sur coût variable = Marge unitaire ÷ Prix de vente × 100.",
+    "reading": "Le taux indique combien d’euros restent disponibles pour 100 € de ventes."
    },
    "points": 1,
    "type": "number",
@@ -2737,7 +2839,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 40,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (%)."
+   "format": "Réponse à l’unité (%).",
+   "formula": "Taux de marge sur coût variable = Marge unitaire ÷ Prix de vente × 100.",
+   "reading": "Le taux indique combien d’euros restent disponibles pour 100 € de ventes."
   },
   {
    "id": "q-seuil-ca",
@@ -2790,7 +2894,9 @@ window.C3DATA = {
     "answer": 25000,
     "unit": "€",
     "precision": 0,
-    "solution": "8 000 ÷ 0,32 = 25 000 € de ventes."
+    "solution": "8 000 ÷ 0,32 = 25 000 € de ventes.",
+    "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
+    "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
    },
    "points": 1,
    "type": "number",
@@ -2798,7 +2904,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 30000,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
+   "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
   },
   {
    "id": "q-cible",
@@ -2843,7 +2951,9 @@ window.C3DATA = {
     "answer": 250,
     "unit": "unités",
     "precision": 0,
-    "solution": "(3 000 + 750) ÷ 15 = 250 unités."
+    "solution": "(3 000 + 750) ÷ 15 = 250 unités.",
+    "formula": "Volume cible = (Coûts fixes + Résultat visé) ÷ Marge par unité.",
+    "reading": "Chaque unité doit contribuer à la fois au financement des frais fixes et au bénéfice visé."
    },
    "points": 1,
    "type": "number",
@@ -2851,7 +2961,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 900,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Volume cible = (Coûts fixes + Résultat visé) ÷ Marge par unité.",
+   "reading": "Chaque unité doit contribuer à la fois au financement des frais fixes et au bénéfice visé."
   },
   {
    "id": "q-securite",
@@ -2896,7 +3008,9 @@ window.C3DATA = {
     "answer": 250,
     "unit": "unités",
     "precision": 0,
-    "solution": "1 600 − 1 350 = 250 unités."
+    "solution": "1 600 − 1 350 = 250 unités.",
+    "formula": "Marge de sécurité en unités = Volume actuel − Volume au seuil.",
+    "reading": "Ce nombre d’unités mesure le recul des ventes supportable avant la perte."
    },
    "points": 1,
    "type": "number",
@@ -2904,7 +3018,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 400,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Marge de sécurité en unités = Volume actuel − Volume au seuil.",
+   "reading": "Ce nombre d’unités mesure le recul des ventes supportable avant la perte."
   },
   {
    "id": "q-levier",
@@ -2949,7 +3065,9 @@ window.C3DATA = {
     "answer": -12,
     "unit": "%",
     "precision": 0,
-    "solution": "3 × (−4 %) = −12 % pour le résultat."
+    "solution": "3 × (−4 %) = −12 % pour le résultat.",
+    "formula": "Variation relative du résultat = Levier opérationnel × Variation relative du volume.",
+    "reading": "Conservez le signe de la variation du volume. Les pourcentages portent sur le résultat initial."
    },
    "points": 1,
    "type": "number",
@@ -2957,7 +3075,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -20,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
-   "format": "Réponse à l’unité (%)."
+   "format": "Réponse à l’unité (%).",
+   "formula": "Variation relative du résultat = Levier opérationnel × Variation relative du volume.",
+   "reading": "Conservez le signe de la variation du volume. Les pourcentages portent sur le résultat initial."
   },
   {
    "id": "q-mix",
@@ -2990,22 +3110,24 @@ window.C3DATA = {
     "Comptez les pièces dans un lot complet.",
     "Additionnez les contributions des trois cadres et du tirage avant de diviser par le total des pièces."
    ],
-   "solution": "Le lot de quatre pièces apporte 66 €. Sa marge moyenne vaut 16,50 €/pièce pour ce mix. Un autre partage des ventes donnerait une autre moyenne.",
+   "solution": "Un lot contient trois cadres et un tirage. Sa marge vaut 3 × 12 + 1 × 30 = 66 €. Rapportée à quatre pièces, elle représente 66 ÷ 4 = 16,50 €/pièce.",
    "micro": {
     "prompt": "Deux petits formats apportent chacun 9 € et deux grands chacun 15 €. Quelle est la marge moyenne par format du lot ?",
     "type": "number",
     "answer": 12,
     "unit": "€/unité",
     "precision": 0,
-    "solution": "(2 × 9 + 2 × 15) ÷ 4 = 12 €/pièce."
+    "solution": "(2 × 9 + 2 × 15) ÷ 4 = 12 €/pièce.",
+    "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
+    "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
    },
    "points": 1,
    "type": "single",
    "options": [
-    "21 € par pièce",
-    "66 € par pièce",
-    "16,50 € par pièce",
-    "22 € par pièce"
+    "Moyenne simple des deux marges → (12 + 30) ÷ 2 = 21 €/pièce",
+    "Somme des marges des quatre articles → 3 × 12 + 30 = 66 €/lot",
+    "Marge du lot ÷ Nombre de pièces → (3 × 12 + 30) ÷ 4 = 16,50 €/pièce",
+    "Marge du lot ÷ Nombre de cadres → (3 × 12 + 30) ÷ 3 = 22 € par cadre compté"
    ],
    "answer": [
     2
@@ -3017,7 +3139,9 @@ window.C3DATA = {
     "66 ÷ 3 = 22 € omet le tirage dans le nombre de pièces."
    ],
    "unit": "",
-   "bareme": "1 point pour une réussite, attribué une seule fois."
+   "bareme": "1 point pour une réussite, attribué une seule fois.",
+   "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
+   "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
   },
   {
    "id": "d-aube-marge",
@@ -3072,7 +3196,9 @@ window.C3DATA = {
     "answer": 2520,
     "unit": "€",
     "precision": 0,
-    "solution": "100 × 18 + 80 × 9 = 2 520 €."
+    "solution": "100 × 18 + 80 × 9 = 2 520 €.",
+    "formula": "Marge totale sur coût variable = Somme, pour chaque produit, des quantités vendues × (Prix de vente − Coût variable unitaire).",
+    "reading": "Cette marge finance d’abord les coûts fixes."
    },
    "points": 4,
    "type": "number",
@@ -3080,7 +3206,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 21600,
    "bareme": "4 points pour la valeur correcte à la précision annoncée, 0 sinon.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Marge totale sur coût variable = Somme, pour chaque produit, des quantités vendues × (Prix de vente − Coût variable unitaire).",
+   "reading": "Cette marge finance d’abord les coûts fixes."
   },
   {
    "id": "d-aube-seuil",
@@ -3135,7 +3263,9 @@ window.C3DATA = {
     "answer": 63,
     "unit": "unités",
     "precision": 0,
-    "solution": "1 220 ÷ 60 = 20,33… lots. Il faut 21 lots entiers, soit 63 articles."
+    "solution": "1 220 ÷ 60 = 20,33… lots. Il faut 21 lots entiers, soit 63 articles.",
+    "formula": "Articles nécessaires = Nombre de lots entiers nécessaires × Articles par lot. Lots nécessaires = Coûts fixes ÷ Marge du lot, arrondis à l’entier supérieur.",
+    "reading": "L’arrondi porte sur les lots avant la conversion en articles, pour respecter la composition des ventes."
    },
    "points": 4,
    "type": "number",
@@ -3143,7 +3273,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 800,
    "bareme": "4 points pour la valeur correcte à la précision annoncée, 0 sinon.",
-   "format": "Réponse à l’unité (unités)."
+   "format": "Réponse à l’unité (unités).",
+   "formula": "Articles nécessaires = Nombre de lots entiers nécessaires × Articles par lot. Lots nécessaires = Coûts fixes ÷ Marge du lot, arrondis à l’entier supérieur.",
+   "reading": "L’arrondi porte sur les lots avant la conversion en articles, pour respecter la composition des ventes."
   },
   {
    "id": "d-aube-cible",
@@ -3198,7 +3330,9 @@ window.C3DATA = {
     "answer": 14400,
     "unit": "€",
     "precision": 0,
-    "solution": "(3 600 + 1 200) ÷ 24 = 200 lots. 200 × 72 = 14 400 € de ventes."
+    "solution": "(3 600 + 1 200) ÷ 24 = 200 lots. 200 × 72 = 14 400 € de ventes.",
+    "formula": "Chiffre d’affaires cible = Lots nécessaires × Prix du lot. Lots nécessaires = (Coûts fixes + Résultat visé) ÷ Marge du lot, arrondis au supérieur si nécessaire.",
+    "reading": "Le nombre de lots fixe simultanément les quantités de chaque article."
    },
    "points": 4,
    "type": "number",
@@ -3206,7 +3340,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": 44000,
    "bareme": "4 points pour la valeur correcte à la précision annoncée, 0 sinon.",
-   "format": "Réponse à l’unité (€)."
+   "format": "Réponse à l’unité (€).",
+   "formula": "Chiffre d’affaires cible = Lots nécessaires × Prix du lot. Lots nécessaires = (Coûts fixes + Résultat visé) ÷ Marge du lot, arrondis au supérieur si nécessaire.",
+   "reading": "Le nombre de lots fixe simultanément les quantités de chaque article."
   },
   {
    "id": "d-aube-levier",
@@ -3261,7 +3397,9 @@ window.C3DATA = {
     "answer": -15,
     "unit": "%",
     "precision": 0,
-    "solution": "2,5 × (−6 %) = −15 %."
+    "solution": "2,5 × (−6 %) = −15 %.",
+    "formula": "Variation relative du résultat = Levier opérationnel × Variation relative du volume.",
+    "reading": "Conservez le signe de la variation du volume. Les pourcentages portent sur le résultat initial."
    },
    "points": 4,
    "type": "number",
@@ -3269,7 +3407,9 @@ window.C3DATA = {
    "precision": 0,
    "answer": -30,
    "bareme": "4 points pour la valeur correcte à la précision annoncée, 0 sinon.",
-   "format": "Réponse à l’unité (%)."
+   "format": "Réponse à l’unité (%).",
+   "formula": "Variation relative du résultat = Levier opérationnel × Variation relative du volume.",
+   "reading": "Conservez le signe de la variation du volume. Les pourcentages portent sur le résultat initial."
   },
   {
    "id": "d-aube-decision",
@@ -3324,7 +3464,9 @@ window.C3DATA = {
     "answer": 600,
     "unit": "unités",
     "precision": 0,
-    "solution": "9 000 ÷ 15 = 600 articles au mix indiqué."
+    "solution": "9 000 ÷ 15 = 600 articles au mix indiqué.",
+    "formula": "Volume au seuil = Coûts fixes ÷ Marge unitaire sur coût variable.",
+    "reading": "À ce niveau, la marge totale couvre exactement le fixe. Pour des unités indivisibles, arrondir au supérieur si nécessaire."
    },
    "points": 4,
    "type": "multiple",

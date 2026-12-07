@@ -744,7 +744,9 @@ window.C3DATA = {
     "answer": 62000,
     "unit": "€",
     "precision": 0,
-    "solution": "90 000 × 0,60 + 8 000 = 62 000 €."
+    "solution": "90 000 × 0,60 + 8 000 = 62 000 €.",
+    "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+    "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
    },
    "points": 1,
    "type": "number",
@@ -757,7 +759,9 @@ window.C3DATA = {
     0,
     2
    ],
-   "pickPrompt": "Sélectionnez la fraction des ventes du T4 encaissée au T1."
+   "pickPrompt": "Sélectionnez la fraction des ventes du T4 encaissée au T1.",
+   "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+   "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
   },
   {
    "id": "p-reste-t2",
@@ -797,7 +801,9 @@ window.C3DATA = {
     "answer": 9600,
     "unit": "€",
     "precision": 0,
-    "solution": "48 000 × 0,20 = 9 600 €."
+    "solution": "48 000 × 0,20 = 9 600 €.",
+    "formula": "Créances restant à encaisser = Ventes de la période × Part non réglée pendant la période.",
+    "reading": "Le montant restant est reçu à l’échéance prévue si le client respecte son délai."
    },
    "points": 1,
    "type": "number",
@@ -805,7 +811,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Créances restant à encaisser = Ventes de la période × Part non réglée pendant la période.",
+   "reading": "Le montant restant est reçu à l’échéance prévue si le client respecte son délai."
   },
   {
    "id": "p-solde-avant",
@@ -858,7 +866,9 @@ window.C3DATA = {
     "answer": -2000,
     "unit": "€",
     "precision": 0,
-    "solution": "4 000 + 22 000 − 28 000 = −2 000 €."
+    "solution": "4 000 + 22 000 − 28 000 = −2 000 €.",
+    "formula": "Solde de clôture avant financement = Solde initial + Encaissements − Décaissements.",
+    "reading": "Ce montant est le disponible en banque à la fin de la période, avant tout emprunt nouveau."
    },
    "points": 1,
    "type": "number",
@@ -871,7 +881,9 @@ window.C3DATA = {
     3,
     1
    ],
-   "pickPrompt": "Sélectionnez le paiement d’investissement à inclure."
+   "pickPrompt": "Sélectionnez le paiement d’investissement à inclure.",
+   "formula": "Solde de clôture avant financement = Solde initial + Encaissements − Décaissements.",
+   "reading": "Ce montant est le disponible en banque à la fin de la période, avant tout emprunt nouveau."
   },
   {
    "id": "p-emprunt",
@@ -924,7 +936,9 @@ window.C3DATA = {
     "answer": 0,
     "unit": "€",
     "precision": 0,
-    "solution": "Le minimum est atteint. Le besoin supplémentaire vaut 0 €."
+    "solution": "Le minimum est atteint : maximum entre 0 et (25 000 − 25 000) = 0 € à emprunter.",
+    "formula": "Emprunt minimal = Maximum entre zéro et (Minimum de clôture − Solde avant financement).",
+    "reading": "Si la trésorerie disponible atteint déjà le minimum demandé, l’emprunt nécessaire est nul."
    },
    "points": 1,
    "type": "number",
@@ -932,7 +946,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Emprunt minimal = Maximum entre zéro et (Minimum de clôture − Solde avant financement).",
+   "reading": "Si la trésorerie disponible atteint déjà le minimum demandé, l’emprunt nécessaire est nul."
   },
   {
    "id": "p-marge-rive",
@@ -977,7 +993,9 @@ window.C3DATA = {
     "answer": 18000,
     "unit": "€",
     "precision": 0,
-    "solution": "600 × (70 − 40) = 18 000 € pour la période."
+    "solution": "600 × (70 − 40) = 18 000 € pour la période.",
+    "formula": "Marge totale sur coût variable = Somme, pour chaque produit, des quantités vendues × (Prix de vente − Coût variable unitaire).",
+    "reading": "Cette marge finance d’abord les coûts fixes."
    },
    "points": 1,
    "type": "number",
@@ -990,7 +1008,9 @@ window.C3DATA = {
     2,
     1
    ],
-   "pickPrompt": "Sélectionnez le coût variable d’une intervention."
+   "pickPrompt": "Sélectionnez le coût variable d’une intervention.",
+   "formula": "Marge totale sur coût variable = Somme, pour chaque produit, des quantités vendues × (Prix de vente − Coût variable unitaire).",
+   "reading": "Cette marge finance d’abord les coûts fixes."
   },
   {
    "id": "p-resultat-rive",
@@ -1028,14 +1048,16 @@ window.C3DATA = {
     "Retrouvez d’abord la contribution totale des interventions.",
     "Soustrayez les charges fixes une seule fois au montant (240 − 150) × 1 200."
    ],
-   "solution": "Ventes 288 000 €, coûts variables 180 000 €, marge 108 000 €, coûts fixes 84 000 €. Le résultat annuel attendu vaut 24 000 € si volume, prix et coûts restent ceux du budget.",
+   "solution": "Le chiffre d’affaires vaut 1 200 × 240 = 288 000 €. Les coûts variables s’élèvent à 1 200 × 150 = 180 000 €. Le résultat annuel attendu est 288 000 − 180 000 − 84 000 = 24 000 € de bénéfice.",
    "micro": {
     "prompt": "Les ventes prévues valent 72 000 €, les coûts variables 40 000 € et les coûts fixes 35 000 €. Quel résultat signé attendez-vous ?",
     "type": "number",
     "answer": -3000,
     "unit": "€",
     "precision": 0,
-    "solution": "72 000 − 40 000 − 35 000 = −3 000 €, soit une perte."
+    "solution": "72 000 − 40 000 − 35 000 = −3 000 €, soit une perte.",
+    "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+    "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
    },
    "points": 1,
    "type": "number",
@@ -1043,7 +1065,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+   "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
   },
   {
    "id": "p-rap-resultat",
@@ -1098,7 +1122,9 @@ window.C3DATA = {
     "answer": 5500,
     "unit": "€",
     "precision": 0,
-    "solution": "15 000 − 9 000 − 500 = 5 500 €."
+    "solution": "15 000 − 9 000 − 500 = 5 500 €.",
+    "formula": "Résultat = Chiffre d’affaires de la période − Charges de la période, amortissements compris.",
+    "reading": "Une vente réalisée contribue au résultat même si son règlement arrive plus tard."
    },
    "points": 1,
    "type": "number",
@@ -1111,7 +1137,9 @@ window.C3DATA = {
     2,
     1
    ],
-   "pickPrompt": "Sélectionnez la charge d’avril enregistrée sans paiement."
+   "pickPrompt": "Sélectionnez la charge d’avril enregistrée sans paiement.",
+   "formula": "Résultat = Chiffre d’affaires de la période − Charges de la période, amortissements compris.",
+   "reading": "Une vente réalisée contribue au résultat même si son règlement arrive plus tard."
   },
   {
    "id": "p-rap-variation",
@@ -1166,7 +1194,9 @@ window.C3DATA = {
     "answer": -1000,
     "unit": "€",
     "precision": 0,
-    "solution": "8 000 − 5 000 − 4 000 = −1 000 €."
+    "solution": "8 000 − 5 000 − 4 000 = −1 000 €.",
+    "formula": "Variation de trésorerie = Total des entrées en banque − Total des sorties en banque.",
+    "reading": "Le solde initial sert à trouver le solde de clôture ; il n’intervient pas dans la variation elle-même."
    },
    "points": 1,
    "type": "number",
@@ -1174,7 +1204,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Variation de trésorerie = Total des entrées en banque − Total des sorties en banque.",
+   "reading": "Le solde initial sert à trouver le solde de clôture ; il n’intervient pas dans la variation elle-même."
   },
   {
    "id": "p-flex-calcul",
@@ -1224,7 +1256,9 @@ window.C3DATA = {
     "answer": 16000,
     "unit": "€",
     "precision": 0,
-    "solution": "1 600 × 5 + 8 000 = 16 000 €."
+    "solution": "1 600 × 5 + 8 000 = 16 000 €.",
+    "formula": "Budget flexible = Coûts fixes prévus + Volume réellement atteint × Coût variable unitaire prévu.",
+    "reading": "Cette référence adapte seulement la part variable au volume réellement traité."
    },
    "points": 1,
    "type": "number",
@@ -1237,7 +1271,9 @@ window.C3DATA = {
     0,
     2
    ],
-   "pickPrompt": "Sélectionnez le volume à utiliser pour construire le flexible."
+   "pickPrompt": "Sélectionnez le volume à utiliser pour construire le flexible.",
+   "formula": "Budget flexible = Coûts fixes prévus + Volume réellement atteint × Coût variable unitaire prévu.",
+   "reading": "Cette référence adapte seulement la part variable au volume réellement traité."
   },
   {
    "id": "p-flex-ecart",
@@ -1287,7 +1323,9 @@ window.C3DATA = {
     "answer": -800,
     "unit": "€",
     "precision": 0,
-    "solution": "24 700 − 25 500 = −800 € : une économie favorable au résultat."
+    "solution": "24 700 − 25 500 = −800 € : une économie favorable au résultat.",
+    "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+    "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
    },
    "points": 1,
    "type": "number",
@@ -1295,7 +1333,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+   "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
   },
   {
    "id": "t-tim-enc",
@@ -1348,7 +1388,9 @@ window.C3DATA = {
     "answer": 29000,
     "unit": "€",
     "precision": 0,
-    "solution": "30 000 × 0,90 + 20 000 × 0,10 = 29 000 €."
+    "solution": "30 000 × 0,90 + 20 000 × 0,10 = 29 000 €.",
+    "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+    "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
    },
    "points": 1,
    "type": "number",
@@ -1356,7 +1398,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+   "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
   },
   {
    "id": "t-tim-solde",
@@ -1409,7 +1453,9 @@ window.C3DATA = {
     "answer": 8000,
     "unit": "€",
     "precision": 0,
-    "solution": "Les paiements valent 9 000 − 2 000 = 7 000 €. La clôture est 3 000 + 12 000 − 7 000 = 8 000 €."
+    "solution": "Les paiements valent 9 000 − 2 000 = 7 000 €. La clôture est 3 000 + 12 000 − 7 000 = 8 000 €.",
+    "formula": "Solde de clôture avant financement = Solde initial + Encaissements − Décaissements.",
+    "reading": "Ce montant est le disponible en banque à la fin de la période, avant tout emprunt nouveau."
    },
    "points": 1,
    "type": "number",
@@ -1417,7 +1463,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Solde de clôture avant financement = Solde initial + Encaissements − Décaissements.",
+   "reading": "Ce montant est le disponible en banque à la fin de la période, avant tout emprunt nouveau."
   },
   {
    "id": "t-tim-marge",
@@ -1470,7 +1518,9 @@ window.C3DATA = {
     "answer": 3350,
     "unit": "€",
     "precision": 0,
-    "solution": "18 350 − 15 000 = 3 350 €."
+    "solution": "18 350 − 15 000 = 3 350 €.",
+    "formula": "Excédent au-dessus du minimum = Solde de clôture − Minimum de trésorerie exigé.",
+    "reading": "Ce montant mesure le disponible au-delà de la réserve de clôture."
    },
    "points": 1,
    "type": "number",
@@ -1478,7 +1528,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Excédent au-dessus du minimum = Solde de clôture − Minimum de trésorerie exigé.",
+   "reading": "Ce montant mesure le disponible au-delà de la réserve de clôture."
   },
   {
    "id": "t-riv-res",
@@ -1533,7 +1585,9 @@ window.C3DATA = {
     "answer": 8000,
     "unit": "€",
     "precision": 0,
-    "solution": "3 000 × (16 − 6) − 22 000 = 8 000 €."
+    "solution": "3 000 × (16 − 6) − 22 000 = 8 000 €.",
+    "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+    "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
    },
    "points": 1,
    "type": "number",
@@ -1541,7 +1595,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+   "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
   },
   {
    "id": "t-riv-flex",
@@ -1596,7 +1652,9 @@ window.C3DATA = {
     "answer": 39200,
     "unit": "€",
     "precision": 0,
-    "solution": "4 200 × 6 + 14 000 = 39 200 €."
+    "solution": "4 200 × 6 + 14 000 = 39 200 €.",
+    "formula": "Budget flexible = Coûts fixes prévus + Volume réellement atteint × Coût variable unitaire prévu.",
+    "reading": "Cette référence adapte seulement la part variable au volume réellement traité."
    },
    "points": 1,
    "type": "number",
@@ -1604,7 +1662,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Budget flexible = Coûts fixes prévus + Volume réellement atteint × Coût variable unitaire prévu.",
+   "reading": "Cette référence adapte seulement la part variable au volume réellement traité."
   },
   {
    "id": "t-riv-pont",
@@ -1659,7 +1719,9 @@ window.C3DATA = {
     "answer": -400,
     "unit": "€",
     "precision": 0,
-    "solution": "11 100 − 11 500 = −400 €, économie au volume réel."
+    "solution": "11 100 − 11 500 = −400 €, économie au volume réel.",
+    "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+    "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
    },
    "points": 1,
    "type": "number",
@@ -1667,7 +1729,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+   "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
   },
   {
    "id": "q-claire-enc",
@@ -1736,7 +1800,9 @@ window.C3DATA = {
     "answer": 51000,
     "unit": "€",
     "precision": 0,
-    "solution": "72 000 × 0,50 + 15 000 = 51 000 €."
+    "solution": "72 000 × 0,50 + 15 000 = 51 000 €.",
+    "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+    "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
    },
    "points": 1,
    "type": "number",
@@ -1744,7 +1810,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+   "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
   },
   {
    "id": "q-claire-paie",
@@ -1813,7 +1881,9 @@ window.C3DATA = {
     "answer": 12000,
     "unit": "€",
     "precision": 0,
-    "solution": "20 000 × 0,60 = 12 000 € payés ce mois."
+    "solution": "20 000 × 0,60 = 12 000 € payés ce mois.",
+    "formula": "Paiements de la période = Montant concerné × Part réglée pendant la période.",
+    "reading": "Le montant payé dépend du calendrier de règlement."
    },
    "points": 1,
    "type": "multiple",
@@ -1903,7 +1973,9 @@ window.C3DATA = {
     "answer": 14000,
     "unit": "€",
     "precision": 0,
-    "solution": "95 000 − 48 000 − 33 000 = 14 000 €."
+    "solution": "95 000 − 48 000 − 33 000 = 14 000 €.",
+    "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+    "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
    },
    "points": 1,
    "type": "number",
@@ -1911,7 +1983,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+   "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
   },
   {
    "id": "q-claire-flex",
@@ -1980,7 +2054,9 @@ window.C3DATA = {
     "answer": 650,
     "unit": "€",
     "precision": 0,
-    "solution": "42 650 − 42 000 = +650 € de coût supplémentaire."
+    "solution": "42 650 − 42 000 = +650 € de coût supplémentaire.",
+    "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+    "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
    },
    "points": 1,
    "type": "single",
@@ -1990,17 +2066,19 @@ window.C3DATA = {
    "unit": "",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "options": [
-    "7 000 € défavorables au volume réel",
-    "5 400 € favorables au volume réel",
-    "1 600 € défavorables au volume réel",
-    "1 600 € favorables au volume réel"
+    "Coût réel − Budget initial → 97 000 − (36 000 + 2 000 × 27) = +7 000 €, défavorable",
+    "Budget initial − Budget flexible → 90 000 − 95 400 = −5 400 €, économie apparente",
+    "Coût réel − Budget flexible → 97 000 − (36 000 + 2 200 × 27) = +1 600 €, défavorable",
+    "Budget flexible − Coût réel → 95 400 − 97 000 = −1 600 €, favorable selon ce signe"
    ],
    "explanations": [
     "97 000 − 90 000 = 7 000 € compare au budget statique initial.",
     "27 × (2 200 − 2 000) = 5 400 € représente la hausse attendue liée au volume.",
     "97 000 − 95 400 = +1 600 € de coûts au-delà de la référence ajustée.",
     "Le montant est correct mais un dépassement de coût pèse défavorablement sur le résultat."
-   ]
+   ],
+   "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+   "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
   },
   {
    "id": "q-claire-min",
@@ -2069,7 +2147,9 @@ window.C3DATA = {
     "answer": 8500,
     "unit": "€",
     "precision": 0,
-    "solution": "8 000 + 34 000 − 29 000 − 4 500 = 8 500 €."
+    "solution": "8 000 + 34 000 − 29 000 − 4 500 = 8 500 €.",
+    "formula": "Solde de clôture avant financement = Solde initial + Encaissements − Décaissements.",
+    "reading": "Ce montant est le disponible en banque à la fin de la période, avant tout emprunt nouveau."
    },
    "points": 1,
    "type": "number",
@@ -2077,7 +2157,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Solde de clôture avant financement = Solde initial + Encaissements − Décaissements.",
+   "reading": "Ce montant est le disponible en banque à la fin de la période, avant tout emprunt nouveau."
   },
   {
    "id": "d-delta-enc",
@@ -2137,7 +2219,9 @@ window.C3DATA = {
     "answer": 32500,
     "unit": "€",
     "precision": 0,
-    "solution": "350 × 100 × 0,80 + 4 500 = 32 500 €."
+    "solution": "350 × 100 × 0,80 + 4 500 = 32 500 €.",
+    "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+    "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
    },
    "points": 4,
    "type": "number",
@@ -2145,7 +2229,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "4 points pour une réponse exacte, 0 sinon.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Encaissements clients = Ventes de la période × Part payée pendant la période + Créances antérieures réglées.",
+   "reading": "Il s’agit des sommes reçues en banque. Les ventes encore dues seront encaissées ultérieurement."
   },
   {
    "id": "d-delta-emprunt",
@@ -2205,7 +2291,9 @@ window.C3DATA = {
     "answer": 5000,
     "unit": "€",
     "precision": 0,
-    "solution": "Avant financement, le solde vaut −2 000 €. Il faut 3 000 − (−2 000) = 5 000 €."
+    "solution": "Avant financement, le solde vaut −2 000 €. Il faut 3 000 − (−2 000) = 5 000 €.",
+    "formula": "Emprunt minimal = Maximum entre zéro et (Minimum de clôture − Solde avant financement).",
+    "reading": "Si la trésorerie disponible atteint déjà le minimum demandé, l’emprunt nécessaire est nul."
    },
    "points": 4,
    "type": "number",
@@ -2213,7 +2301,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "4 points pour une réponse exacte, 0 sinon.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Emprunt minimal = Maximum entre zéro et (Minimum de clôture − Solde avant financement).",
+   "reading": "Si la trésorerie disponible atteint déjà le minimum demandé, l’emprunt nécessaire est nul."
   },
   {
    "id": "d-delta-resultat",
@@ -2273,7 +2363,9 @@ window.C3DATA = {
     "answer": 5000,
     "unit": "€",
     "precision": 0,
-    "solution": "450 × (90 − 50) − 13 000 = 5 000 €."
+    "solution": "450 × (90 − 50) − 13 000 = 5 000 €.",
+    "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+    "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
    },
    "points": 4,
    "type": "number",
@@ -2281,7 +2373,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "4 points pour une réponse exacte, 0 sinon.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Résultat = Chiffre d’affaires − Coûts variables − Coûts fixes.",
+   "reading": "Un résultat positif est un bénéfice. Un résultat négatif indique une perte sur la période."
   },
   {
    "id": "d-delta-flex",
@@ -2341,7 +2435,9 @@ window.C3DATA = {
     "answer": 25000,
     "unit": "€",
     "precision": 0,
-    "solution": "640 × 25 + 9 000 = 25 000 €."
+    "solution": "640 × 25 + 9 000 = 25 000 €.",
+    "formula": "Budget flexible = Coûts fixes prévus + Volume réellement atteint × Coût variable unitaire prévu.",
+    "reading": "Cette référence adapte seulement la part variable au volume réellement traité."
    },
    "points": 4,
    "type": "number",
@@ -2349,7 +2445,9 @@ window.C3DATA = {
    "unit": "€",
    "bareme": "4 points pour une réponse exacte, 0 sinon.",
    "precision": 0,
-   "format": "Réponse à l’euro près."
+   "format": "Réponse à l’euro près.",
+   "formula": "Budget flexible = Coûts fixes prévus + Volume réellement atteint × Coût variable unitaire prévu.",
+   "reading": "Cette référence adapte seulement la part variable au volume réellement traité."
   },
   {
    "id": "d-delta-enquete",
@@ -2409,7 +2507,9 @@ window.C3DATA = {
     "answer": -900,
     "unit": "€",
     "precision": 0,
-    "solution": "54 100 − 55 000 = −900 € de coût, favorables."
+    "solution": "54 100 − 55 000 = −900 € de coût, favorables.",
+    "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+    "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
    },
    "points": 4,
    "type": "multiple",
@@ -2420,17 +2520,19 @@ window.C3DATA = {
    "unit": "",
    "bareme": "4 points pour une réponse exacte, 0 sinon.",
    "options": [
-    "Le service dépense 1 000 € de moins que sa référence au volume atteint.",
-    "Le surcoût total de 2 000 € contre le statique prouve une mauvaise maîtrise des dépenses.",
-    "La hausse de volume explique 3 000 € de hausse dans le budget de coûts.",
-    "L’économie au volume réel prouve que le service a négocié des tarifs inférieurs."
+    "Coût réel − Budget flexible → 50 000 − 51 000 = −1 000 € : économie au volume atteint.",
+    "Coût réel − Budget statique → 50 000 − 48 000 = +2 000 € : cela prouverait une mauvaise maîtrise des dépenses.",
+    "Variation de volume × Coût variable standard → (550 − 500) × 60 = +3 000 € de budget liés au volume.",
+    "Coût réel − Budget flexible → 50 000 − 51 000 = −1 000 € : cette économie prouverait des tarifs négociés plus bas."
    ],
    "explanations": [
     "50 000 − 51 000 = −1 000 €, économie au volume réel.",
     "Le statique se fonde sur 500 prestations, alors que le service en a réalisé 550.",
     "(550 − 500) × 60 = 3 000 € d’effet volume sur le coût prévu.",
     "Les chiffres signalent une économie. Les contrats et les consommations permettraient d’en rechercher la cause."
-   ]
+   ],
+   "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
+   "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
   }
  ]
 };
