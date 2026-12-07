@@ -6,6 +6,7 @@
     questions,
     glossary
   } = window.C3DATA;
+  window.EMLVNommer('c3-'+window.C3CONFIG.number,lessons);
   const cfg = window.C3CONFIG;
   const milestones = window.C3JALONS[cfg.number] || [];
   const book = window.C3Book,

@@ -2587,6 +2587,7 @@ window.ChapterDesign={render(page,ready){
 document.addEventListener('click',e=>{if(e.target.closest('[data-chapter-objectives]')){e.preventDefault();const section=document.getElementById('suite-chapitre');if(section){section.scrollIntoView({block:'start'});const h=section.querySelector('h2');if(h){h.tabIndex=-1;h.focus({preventScroll:true});}}}});
 </script><script>(() => {
 'use strict';
+window.EMLVNommer('c2-choisir',window.Module.lessons);
 const M=window.Module, KEY='emlv-c2-m04-carnet-v1';
 const PROMOTIONS=['MSID1','DRH1','DRH2','FCG1','FCG2','MSID2','DMDA1','AUTRE'];
 const $=s=>document.querySelector(s), esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
