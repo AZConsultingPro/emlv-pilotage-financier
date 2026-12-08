@@ -10,4 +10,9 @@ Le module 3 « Flux d’un projet et VAN » est en préparation privée. Le modu
 
 Les ratios appartiennent au chapitre 1 ; l’ancien lien redirige vers l’application validée. Documents enseignant et archives conservés dans les livrables privés.
 
+## Cours collectif projeté · Chapitre 2
+
+- [Chapitre complet · 210 diapositives](https://azconsultingpro.github.io/emlv-pilotage-financier/chapitre-2/projection/chapitre2_complet.html)
+- [Partie 1 · La valeur temps de l’argent](https://azconsultingpro.github.io/emlv-pilotage-financier/chapitre-2/projection/chapitre2_partie1.html)
+
 A. Zeboudj · AZ Consulting
