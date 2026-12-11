@@ -238,9 +238,18 @@
     }).join('') + '</tr>').join('') + '</tbody></table></div></figure>';
   }
   window.EMLVLexique = terms;
+  // Le composant partagé crée le fil d’Ariane et la formule ensemble, après le titre.
+  // Seule la formule rejoint la méthode. L’hypothèse de la leçon fait foi.
+  function placeLessonFormulas() {
+    for (const card of main.querySelectorAll('.lesson-head emlv-formule .em-form')) {
+      card.querySelector('.em-condition')?.remove();
+      card.closest('.lesson').querySelector('.method').before(card);
+    }
+  }
   function lesson(l, only = false) {
     const n = lessons.indexOf(l) + 1,
       next = lessons[n];
+    const transition = typeof l.transition === 'string' ? l.transition.trim() : '';
     const formulas = ctl('formula', html(l.formula), 'data-id="' + l.id + '"', 'termlink formula');
     return '<article class="lesson" id="section-' + l.id
       + '"><div class="lesson-head"><span class="eyebrow">Leçon ' + n + ' sur ' + lessons.length + ' · ' + l.objectif + '</span><h2>'
@@ -267,10 +276,16 @@
       + terms(l.meaning)
       + '</p><div class="callout"><strong>Hypothèse à vérifier</strong><p>'
       + terms(l.limit)
-      + '</p></div><h3>À vous de jouer</h3><p>'
+      + '</p></div><h3>Passer à la pratique</h3><p>'
       + terms(l.next)
       + '</p><div class="actions lesson-cta">'
-      + buttons('pratique-' + l.id, 'Appliquer cette leçon', true) + (l.id === cfg.simLesson ? buttons('simulateur', cfg.sim) : '') + (milestones.some(m => m.after === l.id) ? buttons('revisions','Réviser et accéder au jalon') : '') + (only && next ? buttons('lecon-' + next.id, 'Leçon suivante') : '') + '</div></article>';
+      + buttons('pratique-' + l.id, 'Appliquer cette leçon', true)
+      + (l.id === cfg.simLesson ? buttons('simulateur', cfg.sim) : '')
+      + (milestones.some(m => m.after === l.id) ? buttons('revisions','Réviser et accéder au jalon') : '')
+      + '</div>'
+      + (transition ? '<aside class="lesson-transition"><h3>Vers l’étape suivante</h3><p>' + terms(transition) + '</p></aside>' : '')
+      + (next ? '<div class="actions lesson-next">' + buttons((only ? 'lecon-' : 'cours-') + next.id, 'Leçon suivante') + '</div>' : '')
+      + '</article>';
   }
   function initialHome() {
     const total = items('practice').length;
@@ -620,6 +635,22 @@
       approfondir: 'Approfondir'
     }[r] || 'Accueil';
   }
+  function initMenu() {
+    const links = [
+      ['accueil', 'Accueil'], ['entrainement', 'Parcours guidé'], ['cours', 'Cours'],
+      ['simulateur', 'Simulateur'], ['bilan', 'Bilan']
+    ];
+    const resources = [
+      ['lexique', 'Lexique'], ['methodes', 'Méthodes et formules'],
+      ['transfert', 'Transfert final'], ['quiz', 'Quiz'],
+      ['revisions', 'Révisions et Google Forms'], ['approfondir', 'Pour approfondir'],
+      ['devoir', 'Devoir type DST'], ['carnet', 'Mon carnet']
+    ];
+    el('#menu .menuline').innerHTML = links.map(([id, label]) => '<a href="#' + id + '">' + label + '</a>').join('')
+      + '<label class="sr" for="allnav">Ressources</label><select id="allnav"><option value="">Ressources</option>'
+      + resources.map(([id, label]) => '<option value="' + id + '">' + label + '</option>').join('')
+      + '</select>';
+  }
   function render(move = true) {
     let r = route();
     if (!validRoute(r)) r = 'accueil';
@@ -677,6 +708,7 @@
         + lesson(l, true) + '</div>';
     } else if (r.startsWith('pratique-')) out = stage(r);else if (r.startsWith('cours-')) out = course(r);else out = views[r]();
     main.innerHTML = out;
+    placeLessonFormulas();
     el('#allnav').value = '';
     if (cfg.number===1) visual.bind(main);
     if (cfg.number!==1 && r==='simulateur') window.C3Scenario.bind(main, cfg.number,state.mix,mix=>{state.mix=mix;save();});
@@ -992,6 +1024,7 @@
     if (returnTo && !route().startsWith('cours-') && route() !== 'cours') returnTo = null;
     render();
   });
+  initMenu();
   if (!location.hash && state.identity && state.resume !== 'accueil') history.replaceState(null, '', '#' + resume());
   render(false);
   const externalCommand = new URLSearchParams(location.search).get('carnet');

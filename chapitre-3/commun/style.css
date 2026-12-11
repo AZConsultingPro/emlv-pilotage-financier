@@ -371,10 +371,13 @@ small,.small,.note {
 }
 .menuline select {
   margin-left:auto;
-  width:auto;
+  width:9rem;
   max-width:100%;
   padding:.4rem .5rem;
-  font-size:.85rem
+  font-size:.9rem;
+  font-weight:600;
+  color:var(--accent);
+  cursor:pointer
 }
 .pagetop {
   padding:1.25rem 0 1.4rem;
@@ -798,7 +801,26 @@ dialog img {
   padding:1.15rem 0
 }
 .lesson-cta {
-  margin-top:16px
+  margin-top:.65rem
+}
+.lesson-transition {
+  margin-top:1.5rem;
+  padding:1rem 1.15rem;
+  border-inline-start:4px solid var(--accent);
+  background:var(--pale);
+  border-radius:0 8px 8px 0;
+  break-inside:avoid
+}
+.lesson-transition h3 {
+  margin:0 0 .4rem;
+  color:var(--deep)
+}
+.lesson-transition p {
+  margin:0
+}
+.lesson-next {
+  margin-top:1rem;
+  justify-content:flex-end
 }
 .secondary-label {
   font-size:.85rem;
@@ -887,14 +909,20 @@ dialog img {
     min-height:36px
   }
   .menuline {
-    gap:.35rem .85rem
+    display:grid;
+    grid-template-columns:minmax(max-content,1fr) minmax(0,1.2fr) minmax(7rem,1fr);
+    gap:.35rem;
+    text-align:center
   }
   .menuline a {
     font-size:.85rem;
-    padding:.25rem 0
+    padding:.4rem 0
   }
   .menuline select {
-    margin:0
+    margin:0;
+    width:100%;
+    font-size:.82rem;
+    padding-inline:.2rem
   }
   .identity {
     margin:.5rem auto
