@@ -7,13 +7,13 @@ window.C3CONFIG = {
  "deep": "#223e58",
  "duration": "100 min accompagnées",
  "minutes": 100,
- "case": "Meridian Outdoor Co.",
+ "case": "Meridian Outdoor Gear",
  "goals": "O4 et O5",
- "lead": "La direction prévoit de vendre 4 000 sacs. Combien faut-il en produire, puis que doivent prévoir les achats, les RH et le marketing ?",
- "transfer": "Transposez les budgets à Timberline et aux services. Justifiez la base de calcul de chaque dépense.",
+ "lead": "Le Module 1 a posé le cadre du pilotage budgétaire (rôle du budget, centres de responsabilité, logique d’écarts). Vous passez maintenant à sa construction chiffrée en cascade sur le cas Meridian Outdoor Gear. La direction prévoit de vendre 4 000 sacs. Combien faut-il en produire, puis que doivent prévoir les achats, les RH et le marketing ?",
+ "transfer": "Transposez les budgets au cas industriel complet (Timberline Sports) et aux services (Cabinet Alizé), en justifiant la base de calcul de chaque dépense.",
  "sim": "Simulateur de stock",
  "hint": "Modifiez le stock final visé et observez les unités à produire et les matières à acheter.",
- "intro": "Distinguez le trimestre, les unités vendues et les unités produites. Gardez une calculatrice à portée de main.",
+ "intro": "Le piège central du budget directeur est la confusion de base de calcul : vérifiez avant chaque formule si la dépense dépend des unités vendues, des unités produites ou des heures directes. Distinguez aussi période (trimestre vs année) et gardez une calculatrice à portée de main.",
  "phases": [
   "Des ventes à la production",
   "Des achats au budget des services"
@@ -58,5 +58,30 @@ window.C3CONFIG = {
    1600
   ],
   "initial": 1400
+ },
+ "recap": {
+  "title": "Récapitulatif des bases de calcul du Module 2",
+  "rows": [
+   [
+    "Budget des ventes & Frais commerciaux variables",
+    "Unités vendues",
+    "v"
+   ],
+   [
+    "Budget des achats & Main-d’œuvre directe",
+    "Unités produites",
+    "p"
+   ],
+   [
+    "Frais généraux variables de production",
+    "Heures d’atelier",
+    "H"
+   ]
+  ],
+  "next": "Passage au Module 3 (Trésorerie)",
+  "actions": [
+   "Exclure les amortissements",
+   "appliquer les délais de règlement"
+  ]
  }
 };

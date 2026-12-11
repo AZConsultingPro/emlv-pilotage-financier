@@ -7,7 +7,7 @@ window.C3DATA = {
    "slides": "63–74",
    "mission": "Vous préparez le dossier de Meridian pour la réunion de direction. À partir de quatre extraits du budget 2027, indiquez quels services doivent transmettre leurs chiffres avant que la trésorière puisse travailler.",
    "why": "Si les achats raisonnent sur 4 000 ventes alors que l’atelier doit accroître ses stocks, la direction sous-estime les ressources à commander. Un budget directeur fait circuler la même hypothèse d’une équipe à la suivante.",
-   "terms": "Un budget est une prévision chiffrée pour une période. Les budgets opérationnels décrivent l’activité et ses charges. Les budgets financiers traitent de la trésorerie, des investissements et du financement.",
+   "terms": "Un budget est une prévision chiffrée pour une période. Les budgets opérationnels décrivent l’activité et ses charges. Les budgets financiers traitent de la trésorerie, des investissements et du financement.\n\nSi le siège impose l’objectif, la démarche est descendante. Si l’atelier propose une prévision puis la négocie, elle est participative. Une reconduction ajustée du budget précédent est incrémentale. En base zéro, chaque ligne doit être justifiée à nouveau. La démarche choisie détermine qui fixe les hypothèses initiales et le niveau d’engagement des équipes.",
    "table": {
     "caption": "Meridian Outdoor Gear · Cas simulé · Correspondances entre pièces du premier trimestre (T1)",
     "headers": [
@@ -48,12 +48,11 @@ window.C3DATA = {
    "steps": [
     "Pour satisfaire 4 000 ventes et terminer à 1 200 sacs à partir d’un stock de 800, la production doit fournir 4 000 + 1 200 − 800 = 4 400 sacs.",
     "Pour l’atelier, 4 400 sacs × 0,5 h/sac = 2 200 h. Ces heures alimentent le budget RH et certains frais généraux. Le marketing utilise les ventes prévues pour estimer les commissions.",
-    "La trésorière attend les montants des ventes et des dépenses, puis applique leurs calendriers de règlement. Une vente à crédit et son encaissement peuvent relever de deux trimestres.",
-    "Si le siège impose l’objectif, la démarche est descendante. Si l’atelier propose une prévision puis la négocie, elle est participative. Une reconduction ajustée du budget précédent est incrémentale. En base zéro, chaque ligne doit être justifiée à nouveau."
+    "La trésorière attend les montants des ventes et des dépenses, puis applique leurs calendriers de règlement. Une vente à crédit et son encaissement peuvent relever de deux trimestres."
    ],
    "meaning": "Demandez d’abord la prévision commerciale et la politique de stock. Faites ensuite circuler le plan de production. Les services peuvent préparer leurs budgets en parallèle dès qu’ils ont reçu leurs données.",
-   "limit": "Un budget est une hypothèse. Si la demande ou le stock de sécurité change, identifiez les budgets à recalculer. Pour une prestation sans stock de produits finis, passez des missions prévues aux heures de personnel.",
-   "next": "Réorganisez les pièces d’un cabinet de conseil et retrouvez deux dépendances qui précèdent sa trésorerie.",
+   "limit": "Un budget est une hypothèse. Si la demande ou le stock de sécurité change, identifiez les budgets à recalculer. Pour une prestation sans stock de produits finis, passez des missions prévues aux heures de personnel.\n\nTous les montants budgétés dans ce modèle sont exprimés hors TVA. En pratique, la trésorerie intègre aussi les flux de TVA.",
+   "next": "Identifiez d’abord le budget pivot d’un atelier industriel (Atelier Lichen), puis chiffrez les heures et les flux d’information d’un cabinet de conseil (Tempo et Alizé).",
    "glossary": [
     "Budget directeur",
     "Budget opérationnel",
@@ -62,7 +61,8 @@ window.C3DATA = {
     "Budget base zéro",
     "Budget incrémental",
     "Budget descendant"
-   ]
+   ],
+   "transition": "L’ordre de circulation des budgets est posé. Vous démarrez maintenant par la brique qui déclenche toute la chaîne : le budget des ventes par trimestre."
   },
   {
    "id": "ventes",
@@ -71,7 +71,7 @@ window.C3DATA = {
    "slides": "75–80, 128–129",
    "mission": "Vous aidez la responsable commerciale de Meridian à présenter les ventes prévues de sacs à dos en unités et en euros pour 2027.",
    "why": "Les équipes de production ont besoin de quantités. La direction financière a besoin du chiffre d’affaires correspondant. Une même prévision doit permettre les deux lectures.",
-   "terms": "Le chiffre d’affaires budgété exprime le montant des ventes prévues. Le prix unitaire est celui d’un seul produit. Un flux est un mouvement cumulé pendant une période.",
+   "terms": "Le chiffre d’affaires budgété exprime le montant des ventes prévues. Le budget des ventes est la contrainte de départ (point d’ancrage) : toute erreur de prévision commerciale se propage en cascade en surstock ou en rupture sur l’ensemble des budgets suivants. Un flux est un mouvement cumulé pendant une période.",
    "table": {
     "caption": "Meridian Outdoor Gear · Cas simulé · Prévisions commerciales 2027, un modèle de sac",
     "headers": [
@@ -104,21 +104,22 @@ window.C3DATA = {
    },
    "locate": "Lisez « Ventes prévues », colonne T2, puis le prix dans la même colonne. Les 6 000 sacs et les 80 €/sac concernent la même période et le même produit.",
    "formula": "Chiffre d’affaires du trimestre = unités vendues prévues × prix de vente prévu. Chiffre d’affaires annuel = somme des chiffres d’affaires trimestriels.",
-   "variables": "La quantité Q est exprimée en sacs et le prix P en €/sac. Leur produit Q × P donne des euros. Si les prix diffèrent par gamme ou par trimestre, calculez chaque ligne avant de sommer.",
+   "variables": "La quantité Q est exprimée en sacs et le prix P en €/sac. Leur produit Q × P donne des euros. Si les prix diffèrent par gamme ou par trimestre, calculez chaque ligne avant de sommer.\n\nNe multipliez jamais la somme des quantités par la moyenne des prix si les tarifs changent d’un trimestre à l’autre.",
    "steps": [
     "T1 : 4 000 × 80 = 320 000 €. T2 : 6 000 × 80 = 480 000 €. T3 et T4 : 5 000 × 80 = 400 000 € par trimestre.",
     "Ventes annuelles en unités : 4 000 + 6 000 + 5 000 + 5 000 = 20 000 sacs. En euros : 320 000 + 480 000 + 400 000 + 400 000 = 1 600 000 €.",
     "Contrôlez par un second calcul : 20 000 × 80 = 1 600 000 €. Cette vérification directe est possible ici parce que le prix est identique sur les quatre trimestres."
    ],
    "meaning": "Le T2 est le trimestre de demande le plus élevée. Les équipes peuvent anticiper son besoin de stock et de personnel dès la clôture du T1.",
-   "limit": "Le chiffre d’affaires et les encaissements ont chacun leur calendrier. Une facture de décembre réglée en janvier appartient aux ventes de décembre et aux encaissements de janvier.",
+   "limit": "Le chiffre d’affaires et les encaissements ont chacun leur calendrier. Une facture de décembre réglée en janvier appartient aux ventes de décembre et aux encaissements de janvier.\n\nTous les montants budgétés dans ce modèle sont exprimés hors TVA. En pratique, la trésorerie intègre aussi les flux de TVA.",
    "next": "À partir de la fiche Timberline, calculez le chiffre d’affaires T2 des bâtons de randonnée.",
    "glossary": [
     "Budget des ventes",
     "Chiffre d’affaires budgété",
     "Flux",
     "Encaissement"
-   ]
+   ],
+   "transition": "Vous connaissez les quantités à livrer aux clients et le chiffre d’affaires associé. La leçon suivante intègre la politique de stock de produits finis pour déterminer combien d’unités l’atelier doit fabriquer."
   },
   {
    "id": "production",
@@ -171,10 +172,10 @@ window.C3DATA = {
    "steps": [
     "T1 : 4 000 + 1 200 − 800 = 4 400 sacs à produire. Contrôlez : 800 + 4 400 − 4 000 = 1 200 sacs restants.",
     "T2 : 6 000 + 1 000 − 1 200 = 5 800 sacs. Le stock diminue de 200 sacs et complète la fabrication. T3 : 5 000 + 1 000 − 1 000 = 5 000. T4 : 5 000 + 900 − 1 000 = 4 900.",
-    "Sur l’année, prenez uniquement le stock d’ouverture T1 et le stock de clôture T4 : 20 000 + 900 − 800 = 20 100 sacs produits. Retrouvez ce total en ajoutant les quatre productions."
+    "Sur l’année, prenez uniquement le stock d’ouverture T1 et le stock de clôture T4 : 20 000 + 900 − 800 = 20 100 sacs produits. Contrôle : 4 400 + 5 800 + 5 000 + 4 900 = 20 100 sacs."
    ],
-   "meaning": "Au T1, l’équipe fabrique 400 sacs de plus que les ventes afin de reconstituer le stock. Au T2, elle utilise une partie de cette réserve.",
-   "limit": "Un stock est mesuré à une date. Additionner les quatre stocks finaux compterait plusieurs fois certains sacs. Un produit non stockable, par exemple une séance réalisée avec un client, demande un raisonnement de capacité.",
+   "meaning": "Au T1, l’équipe fabrique 400 sacs de plus que les ventes afin de reconstituer le stock. Au T2, elle utilise une partie de cette réserve.\n\nRemarquez la règle de gestion : le stock final visé correspond à 20 % des ventes du trimestre suivant (20 % × 6 000 = 1 200 au T1 ; 20 % × 5 000 = 1 000 au T2 et T3), ce qui permet d’absorber le pic commercial du T2.",
+   "limit": "Un stock est mesuré à une date. Additionner les quatre stocks finaux compterait plusieurs fois certains sacs. Un produit non stockable, par exemple une séance réalisée avec un client, demande un raisonnement de capacité.\n\nPasser de 4 400 sacs au T1 à 5 800 sacs au T2 (+32 %) suppose une capacité d’atelier disponible ; à défaut, il faut lisser la production dès le T1 ou recourir à la sous-traitance.",
    "next": "Testez l’effet d’un stock final plus faible à ventes et stock initial constants, puis reconstruisez le T1 de Timberline.",
    "glossary": [
     "Stock initial",
@@ -183,7 +184,8 @@ window.C3DATA = {
     "Stock de sécurité",
     "Flux",
     "Budget de production"
-   ]
+   ],
+   "transition": "Fin de la Séquence 1 : votre programme de production trimestriel est calé. La Séquence 2 convertit ces quantités à fabriquer en ressources à mobiliser, en commençant par les achats de matières premières et leurs propres stocks."
   },
   {
    "id": "achats",
@@ -233,24 +235,25 @@ window.C3DATA = {
     ]
    },
    "locate": "Lisez les 2 m/sac de la deuxième ligne. Multipliez-les par les sacs à produire de la première ligne avant d’utiliser les deux lignes de stock, exprimées en mètres.",
-   "formula": "Besoins = production × quantité de matière par produit. Quantité à acheter = besoins + stock final de matière − stock initial de matière. Coût d’achat = quantité à acheter × prix unitaire.",
+   "formula": "Besoins = production × quantité de matière par produit. Quantité à acheter = besoins + stock final de matière − stock initial de matière. Coût d’achat = quantité à acheter × prix d’achat unitaire.",
    "variables": "Les besoins et les stocks sont en mètres. Le prix est de 5 €/m. Le résultat de la dernière multiplication est le budget d’achat du trimestre, en euros.",
    "steps": [
     "Besoin du T1 : 4 400 × 2 = 8 800 m. Commande : 8 800 + 1 000 − 900 = 8 900 m. Valeur : 8 900 × 5 = 44 500 €.",
     "Contrôlez le magasin : 900 + 8 900 − 8 800 = 1 000 m à la fin du T1. Ce stock devient le stock initial du T2.",
-    "Au T2, 5 800 sacs nécessitent 11 600 m. Avec 1 000 m au départ et 900 m souhaités à la fin, les achats valent 11 600 + 900 − 1 000 = 11 500 m, soit 57 500 €.",
+    "Pour la suite de l’année (hypothèses : stock final T2 = 900 m, stock final T4 = 800 m) : au T2, 5 800 sacs nécessitent 11 600 m. Avec 1 000 m au départ et 900 m souhaités à la fin, les achats valent 11 600 + 900 − 1 000 = 11 500 m, soit 57 500 €.",
     "Sur l’année, 20 100 sacs × 2 = 40 200 m consommés. Avec 900 m à l’ouverture et 800 m à la clôture, il faut acheter 40 100 m, soit 200 500 €."
    ],
    "meaning": "La commande T1 dépasse la consommation de 100 m car le magasin doit finir avec 100 m de plus qu’à l’ouverture.",
    "limit": "En présence de chutes de coupe ou de pertes, vérifiez que la norme de consommation les inclut. Le montant des achats devient un décaissement à la date du règlement prévue.",
-   "next": "Recommencez sur l’aluminium de Timberline et contrôlez votre résultat avec l’équation du magasin.",
+   "next": "Recommencez sur le métal de Timberline et contrôlez votre résultat avec l’équation du magasin.",
    "glossary": [
     "Approvisionnements",
     "Quantité standard",
     "Stock initial",
     "Stock final souhaité",
     "Inducteur"
-   ]
+   ],
+   "transition": "Après les matières premières, le même programme de production sert à dimensionner la deuxième ressource directe de l’atelier : les heures de main-d’œuvre directe et le budget RH global."
   },
   {
    "id": "rh",
@@ -313,15 +316,16 @@ window.C3DATA = {
     "Budget RH annuel : 180 900 + 220 000 + 35 000 + 95 000 = 530 900 €. Les trois postes complémentaires représentent 350 000 €.",
     "Pour contrôler le trimestre, divisez 39 600 € par 18 €/h puis par 0,5 h/sac. Vous retrouvez 4 400 sacs à fabriquer."
    ],
-   "meaning": "Le planning indique 2 200 h directes au T1. Le coût RH annuel complet de 530 900 € couvre un périmètre plus large que les seules heures de fabrication.",
-   "limit": "Précisez le périmètre des salaires indirects avant de consolider les budgets RH et frais d’usine. Une même ligne de salaire doit entrer une seule fois dans le total consolidé.",
-   "next": "Budgétez les bâtons Timberline puis transposez le calcul aux heures facturables d’une équipe de conseil.",
+   "meaning": "Le planning indique 2 200 h directes au T1. Le coût RH annuel complet de 530 900 € couvre un périmètre plus large que les seules heures de fabrication.\n\nLes 220 000 € de personnel indirect et RH figurent déjà dans le budget RH annuel. Avant de le rapprocher des frais fixes d’usine de la leçon 7, vérifiez quels salaires ces frais incluent pour éviter de les compter deux fois.",
+   "limit": "Précisez le périmètre des salaires indirects avant de consolider les budgets RH et frais d’usine. Une même ligne de salaire doit entrer une seule fois dans le total consolidé.\n\nCe calcul suppose une main-d’œuvre directe flexible et proportionnelle aux volumes ; en pratique (contrats CDI), les salaires de base restent fixes à court terme et l’ajustement passe par les heures supplémentaires, l’intérim ou la polyvalence.",
+   "next": "Distinguez ventes et production sur Atelier Silex, puis calculez le budget RH complet de Timberline et Maison Brune en intégrant les charges fixes de personnel.",
    "glossary": [
     "Main-d’œuvre directe",
     "Taux horaire",
     "Budget RH",
     "Inducteur"
-   ]
+   ],
+   "transition": "Attention au changement de base : après trois leçons pilotées par la production (sacs fabriqués, matières, heures), vous revenez aux quantités vendues pour chiffrer les commissions et le budget marketing."
   },
   {
    "id": "marketing",
@@ -330,7 +334,7 @@ window.C3DATA = {
    "slides": "99–104, 134–135",
    "mission": "Vous transmettez à la direction commerciale de Meridian le budget marketing du T1, puis vérifiez l’enveloppe annuelle de commissions et de campagnes.",
    "why": "Une commission par vente est déclenchée par le sac vendu. Des sacs fabriqués en avance et conservés dans le stock n’engendrent pas encore cette commission.",
-   "terms": "Le budget marketing rassemble des charges commerciales variables et des dépenses fixes prévues. L’inducteur du contrat présenté est l’unité vendue.",
+   "terms": "Le budget marketing rassemble des charges commerciales variables et des dépenses fixes prévues. L’inducteur du contrat présenté est l’unité vendue.\n\nPar convention dans ce dossier, les expressions \"frais commerciaux\" et \"budget marketing\" désignent le même périmètre : commissions variables liées aux ventes plus dépenses commerciales et marketing fixes.",
    "table": {
     "caption": "Meridian Outdoor Gear · Cas simulé · Contrat commercial et plan de ventes",
     "headers": [
@@ -386,7 +390,8 @@ window.C3DATA = {
     "Commission",
     "Inducteur",
     "Budget des ventes"
-   ]
+   ],
+   "transition": "Dernière brique des budgets opérationnels : vous repassez aux heures d’atelier pour estimer les frais généraux de production, les distinguer des frais administratifs et isoler les charges non décaissables."
   },
   {
    "id": "frais",
@@ -443,7 +448,7 @@ window.C3DATA = {
     "Année : 10 050 × 3 = 30 150 € de frais variables. Ajoutez 150 000 € de fixes pour obtenir 180 150 €. La partie décaissable représente 180 150 − 40 000 = 140 150 €.",
     "Le budget annuel de l’administration est donné à 215 000 €. Conservez-le sur sa propre ligne. Pour totaliser les deux budgets annuels avec des périmètres distincts, additionnez 180 150 + 215 000 = 395 150 €."
    ],
-   "meaning": "La direction dispose de 44 100 € de charges d’usine au T1, dont 34 100 € de charges décaissables. La trésorerie reprendra les paiements selon leur échéance. Le module suivant utilisera ces distinctions.",
+   "meaning": "1) Charge comptable (compte de résultat prévisionnel : 44 100 €).\n2) Charge décaissable (hors dotations aux amortissements : 34 100 €).\n3) Décaissement effectif (date de sortie de banque selon les délais de paiement : objet du Module 3).",
    "limit": "Une charge décaissable peut être réglée plus tard. Avant de consolider, vérifiez également qu’un même salaire indirect ne figure pas dans deux postes et qu’une ligne « dont » ne s’ajoute pas au total.",
    "next": "Sur Timberline, convertissez les heures prévues en frais variables puis ajoutez le fixe de la période.",
    "glossary": [
@@ -452,7 +457,8 @@ window.C3DATA = {
     "Dotation aux amortissements",
     "Charge décaissable",
     "Inducteur"
-   ]
+   ],
+   "transition": "Votre budget directeur opérationnel est bouclé : chaque budget a sa base propre (ventes → CA et frais commerciaux ; production → achats et MOD ; heures → frais d’usine ; forfaits → administration) et vous avez isolé les amortissements non décaissables. Le Module 3 transforme désormais ces budgets opérationnels en budget de trésorerie en y appliquant les calendriers d’encaissement et de décaissement."
   }
  ],
  "glossary": [
@@ -1058,7 +1064,7 @@ window.C3DATA = {
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : h.",
    "formula": "Heures nécessaires = Volume d’activité à réaliser × Durée par unité.",
-   "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros."
+   "reading": "Le résultat est une durée ; il faut encore un tarif horaire pour calculer un budget en euros. Le délai de paiement client à 30 jours concerne la trésorerie, pas le volume d’heures de travail à planifier."
   },
   {
    "id": "p-ventes-trimestre",
@@ -1177,7 +1183,7 @@ window.C3DATA = {
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : €.",
    "formula": "Chiffre d’affaires cumulé = Somme des quantités vendues de chaque période multipliées par leur prix respectif.",
-   "reading": "Associez à chaque période son propre tarif avant de faire la somme."
+   "reading": "Associez à chaque période son propre tarif avant de faire la somme. Piège évité : appliquer le prix moyen (24,50 € × 3 300 = 80 850 €) fausse le chiffre d’affaires."
   },
   {
    "id": "p-prod-fabriquer",
@@ -1203,7 +1209,7 @@ window.C3DATA = {
       "300"
      ],
      [
-      "Stock initial du T1",
+      "Stock initial",
       "250",
       "À reporter"
      ]
@@ -1265,7 +1271,7 @@ window.C3DATA = {
       "300"
      ],
      [
-      "Stock initial du T1",
+      "Stock initial",
       "250",
       "À reporter"
      ]
@@ -1715,7 +1721,7 @@ window.C3DATA = {
    ],
    "pickPrompt": "Sélectionnez le volume d’utilisation qui détermine les frais variables de production.",
    "formula": "Frais généraux de production = Heures prévues × Taux variable par heure + Frais fixes de production.",
-   "reading": "Les frais fixes sont ajoutés une fois, quel que soit le nombre d’heures."
+   "reading": "Les frais fixes sont ajoutés une fois, quel que soit le nombre d’heures. Notez que l’inducteur est ici l’heure-machine (et non l’heure de main-d’œuvre directe) : choisissez toujours l’unité d’œuvre définie par l’atelier."
   },
   {
    "id": "p-frais-decaisse",
@@ -1784,9 +1790,9 @@ window.C3DATA = {
    "lesson": "ventes",
    "case": "Timberline Sports",
    "doc": {
-    "caption": "Timberline Sports · Fiche du premier trimestre · Cas simulé",
+    "caption": "Timberline Sports · Fiche du T1 (avec référence T2) · Cas simulé",
     "headers": [
-     "Donnée T1",
+     "Donnée",
      "Montant"
     ],
     "rows": [
@@ -1799,7 +1805,7 @@ window.C3DATA = {
       "3 500 bâtons"
      ],
      [
-      "Prix de vente",
+      "Prix de vente unitaire (constant T1–T2)",
       "60 €/bâton"
      ],
      [
@@ -1857,7 +1863,7 @@ window.C3DATA = {
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : €.",
    "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
-   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
+   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard. Les commissions commerciales sont des charges (budget marketing, Leçon 6) : elles ne se déduisent jamais du chiffre d’affaires."
   },
   {
    "id": "t-timber-prod",
@@ -1865,9 +1871,9 @@ window.C3DATA = {
    "lesson": "production",
    "case": "Timberline Sports",
    "doc": {
-    "caption": "Timberline Sports · Fiche du premier trimestre · Cas simulé",
+    "caption": "Timberline Sports · Fiche du T1 (avec référence T2) · Cas simulé",
     "headers": [
-     "Donnée T1",
+     "Donnée",
      "Montant"
     ],
     "rows": [
@@ -1880,7 +1886,7 @@ window.C3DATA = {
       "3 500 bâtons"
      ],
      [
-      "Prix de vente",
+      "Prix de vente unitaire (constant T1–T2)",
       "60 €/bâton"
      ],
      [
@@ -1938,7 +1944,7 @@ window.C3DATA = {
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : unités.",
    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
-   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
+   "reading": "Piège classique : ignorez les stocks de matières premières (métal, tissu ou bois) tant que vous calculez la production de produits finis."
   },
   {
    "id": "t-timber-metaux",
@@ -1946,9 +1952,9 @@ window.C3DATA = {
    "lesson": "achats",
    "case": "Timberline Sports",
    "doc": {
-    "caption": "Timberline Sports · Fiche du premier trimestre · Cas simulé",
+    "caption": "Timberline Sports · Fiche du T1 (avec référence T2) · Cas simulé",
     "headers": [
-     "Donnée T1",
+     "Donnée",
      "Montant"
     ],
     "rows": [
@@ -1961,7 +1967,7 @@ window.C3DATA = {
       "3 500 bâtons"
      ],
      [
-      "Prix de vente",
+      "Prix de vente unitaire (constant T1–T2)",
       "60 €/bâton"
      ],
      [
@@ -2000,7 +2006,7 @@ window.C3DATA = {
     "Reconstruisez d’abord les bâtons à fabriquer, puis les kg consommés.",
     "Appliquez la norme de 3 kg aux 2 700 bâtons, puis corrigez avec les stocks de métal avant d’appliquer 4 €/kg."
    ],
-   "solution": "2 700 × 3 = 8 100 kg consommés. 8 100 + 800 − 650 = 8 250 kg achetés. Coût : 8 250 × 4 = 33 000 €.",
+   "solution": "À partir des 2 700 bâtons produits (et non des 2 500 vendus), calculez la consommation de matière en utilisant le programme de production de la leçon 3. 2 700 × 3 = 8 100 kg consommés. 8 100 + 800 − 650 = 8 250 kg achetés. Coût : 8 250 × 4 = 33 000 €.",
    "micro": {
     "prompt": "Il faut 1 200 kg, on part de 80 kg et on en veut 100 à la fin. À 5 €/kg, quel coût ?",
     "type": "number",
@@ -2027,9 +2033,9 @@ window.C3DATA = {
    "lesson": "rh",
    "case": "Timberline Sports",
    "doc": {
-    "caption": "Timberline Sports · Fiche du premier trimestre · Cas simulé",
+    "caption": "Timberline Sports · Fiche du T1 (avec référence T2) · Cas simulé",
     "headers": [
-     "Donnée T1",
+     "Donnée",
      "Montant"
     ],
     "rows": [
@@ -2042,7 +2048,7 @@ window.C3DATA = {
       "3 500 bâtons"
      ],
      [
-      "Prix de vente",
+      "Prix de vente unitaire (constant T1–T2)",
       "60 €/bâton"
      ],
      [
@@ -2081,7 +2087,7 @@ window.C3DATA = {
     "Les heures se rapportent aux 2 700 bâtons à fabriquer.",
     "Convertissez 0,4 h par bâton en coût direct puis ajoutez les 18 000 € de charges RH fixes du trimestre."
    ],
-   "solution": "2 700 × 0,4 × 20 = 21 600 € directs. Avec 18 000 €, le budget RH atteint 39 600 €.",
+   "solution": "À partir des 2 700 bâtons produits (et non des 2 500 vendus), calculez les heures de travail direct en utilisant le programme de production de la leçon 3. 2 700 × 0,4 × 20 = 21 600 € directs. Avec 18 000 €, le budget RH atteint 39 600 €.",
    "micro": {
     "prompt": "Une usine prévoit 2 000 unités à 0,3 h et 25 €/h, plus 2 500 € de formation. Quel budget RH ?",
     "type": "number",
@@ -2108,9 +2114,9 @@ window.C3DATA = {
    "lesson": "marketing",
    "case": "Timberline Sports",
    "doc": {
-    "caption": "Timberline Sports · Fiche du premier trimestre · Cas simulé",
+    "caption": "Timberline Sports · Fiche du T1 (avec référence T2) · Cas simulé",
     "headers": [
-     "Donnée T1",
+     "Donnée",
      "Montant"
     ],
     "rows": [
@@ -2123,7 +2129,7 @@ window.C3DATA = {
       "3 500 bâtons"
      ],
      [
-      "Prix de vente",
+      "Prix de vente unitaire (constant T1–T2)",
       "60 €/bâton"
      ],
      [
@@ -2181,7 +2187,7 @@ window.C3DATA = {
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : €.",
    "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
-   "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
+   "reading": "Attention au changement d’inducteur : on revient ici aux unités vendues (2 500 bâtons), et non aux unités produites."
   },
   {
    "id": "t-timber-usine",
@@ -2189,9 +2195,9 @@ window.C3DATA = {
    "lesson": "frais",
    "case": "Timberline Sports",
    "doc": {
-    "caption": "Timberline Sports · Fiche du premier trimestre · Cas simulé",
+    "caption": "Timberline Sports · Fiche du T1 (avec référence T2) · Cas simulé",
     "headers": [
-     "Donnée T1",
+     "Donnée",
      "Montant"
     ],
     "rows": [
@@ -2204,7 +2210,7 @@ window.C3DATA = {
       "3 500 bâtons"
      ],
      [
-      "Prix de vente",
+      "Prix de vente unitaire (constant T1–T2)",
       "60 €/bâton"
      ],
      [
@@ -2384,7 +2390,7 @@ window.C3DATA = {
     "Cherchez ce qui détermine le nombre de produits à fabriquer.",
     "Suivez successivement la quantité vendue, la variation de stock des produits finis puis la norme de tissu."
    ],
-   "solution": "Les ventes et la variation du stock de lampes donnent 820 lampes à fabriquer. La norme et le stock de tissu donnent ensuite les achats.",
+   "solution": "Les ventes ajustées de la variation du stock de lampes donnent la production à lancer ; la norme de tissu et les stocks de matière permettent ensuite de déterminer les achats.",
    "micro": {
     "prompt": "L’entreprise prévoit 600 ventes et une augmentation de stock de 40 unités. Quelle production prévoir ?",
     "type": "number",
@@ -2482,7 +2488,7 @@ window.C3DATA = {
    "bareme": "1 point pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : unités.",
    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
-   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
+   "reading": "Piège classique : ignorez les stocks de matières premières (métal, tissu ou bois) tant que vous calculez la production de produits finis."
   },
   {
    "id": "q-achat",
@@ -2532,7 +2538,7 @@ window.C3DATA = {
     "Calculez les produits à fabriquer puis les besoins en tissu.",
     "La consommation correspond à 820 × 2. Ajoutez le supplément de stock de matière."
    ],
-   "solution": "820 × 2 + 90 − 70 = 1 660 m, dont 1 640 m seront consommés.",
+   "solution": "À partir des 820 lampes produites (et non des 800 vendues), calculez la consommation de matière en utilisant le programme de production de la leçon 3. 820 × 2 + 90 − 70 = 1 660 m, dont 1 640 m seront consommés.",
    "micro": {
     "prompt": "200 articles nécessitent 3 m chacun. Le stock de tissu diminue de 50 m. Combien acheter ?",
     "type": "number",
@@ -2601,7 +2607,7 @@ window.C3DATA = {
     "La fabrication mobilise les heures directes.",
     "Retrouvez le volume à produire, puis appliquez le temps par lampe."
    ],
-   "solution": "(800 + 110 − 90) × 0,5 = 410 h.",
+   "solution": "À partir des 820 lampes produites (et non des 800 vendues), calculez les heures de travail direct en utilisant le programme de production de la leçon 3. (800 + 110 − 90) × 0,5 = 410 h.",
    "micro": {
     "prompt": "Un atelier fabrique 160 unités à 0,25 h chacune. Quel total horaire ?",
     "type": "number",
@@ -2762,7 +2768,7 @@ window.C3DATA = {
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : €.",
    "formula": "Chiffre d’affaires = Quantité vendue × Prix unitaire de la période.",
-   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard."
+   "reading": "Il s’agit des ventes de la période, même si les clients paient plus tard. Les commissions commerciales sont des charges (budget marketing, Leçon 6) : elles ne se déduisent jamais du chiffre d’affaires."
   },
   {
    "id": "d-brune-prod",
@@ -2835,7 +2841,7 @@ window.C3DATA = {
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : unités.",
    "formula": "Production nécessaire = Ventes prévues + Stock final souhaité − Stock initial.",
-   "reading": "Une hausse du stock exige de fabriquer plus que les ventes. Un prélèvement sur le stock réduit la production."
+   "reading": "Piège classique : ignorez les stocks de matières premières (métal, tissu ou bois) tant que vous calculez la production de produits finis."
   },
   {
    "id": "d-brune-achats",
@@ -2889,7 +2895,7 @@ window.C3DATA = {
     "Convertissez la fabrication en kilogrammes avant de valoriser.",
     "Calculez 1 640 × 2 puis ajoutez le stock final de bois et retranchez le stock initial. Multipliez les achats par 3 €/kg."
    ],
-   "solution": "1 640 × 2 + 150 − 160 = 3 270 kg. Le budget des achats vaut 3 270 × 3 = 9 810 €.",
+   "solution": "À partir des 1 640 tabourets produits (et non des 1 600 vendus), calculez la consommation de matière en utilisant le programme de production de la leçon 3. 1 640 × 2 + 150 − 160 = 3 270 kg. Le budget des achats vaut 3 270 × 3 = 9 810 €.",
    "micro": {
     "prompt": "Pour un besoin de 900 kg et une hausse de stock de 30 kg, à 2 €/kg, quel coût ?",
     "type": "number",
@@ -2962,7 +2968,7 @@ window.C3DATA = {
     "Transformez les unités fabriquées en heures de travail.",
     "Calculez la masse salariale directe sur 1 640 unités, puis ajoutez 3 200 € d’autres charges RH."
    ],
-   "solution": "1 640 × 0,5 = 820 h. 820 × 18 + 3 200 = 17 960 € pour le trimestre.",
+   "solution": "À partir des 1 640 tabourets produits (et non des 1 600 vendus), calculez les heures de travail direct en utilisant le programme de production de la leçon 3. 1 640 × 0,5 = 820 h. 820 × 18 + 3 200 = 17 960 € pour le trimestre.",
    "micro": {
     "prompt": "540 h à 20 €/h et 700 € de recrutement. Quel budget RH ?",
     "type": "number",
@@ -3054,7 +3060,7 @@ window.C3DATA = {
    "bareme": "4 points pour la valeur correcte, 0 sinon.",
    "format": "Saisissez un nombre entier. Unité attendue : €.",
    "formula": "Budget commercial = Nombre de ventes × Commission unitaire + Frais commerciaux fixes.",
-   "reading": "Les articles fabriqués puis stockés ne génèrent pas de commission de vente."
+   "reading": "Attention au changement d’inducteur : on revient ici aux unités vendues (1 600 tabourets), et non aux unités produites."
   }
  ]
 };
