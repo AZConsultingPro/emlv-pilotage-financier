@@ -423,7 +423,7 @@
     if (won(r)) return '<div class="feed good" role="status"><h3>' + statusNames[r.status] + '</h3>'
       + explain(q) + (r.status === 'remediated' ? '<h4>Micro-transfert</h4>' + worked(q.micro) : '')
       + '<p class="small">1 point d’entraînement enregistré.</p></div>';
-    if (r.status === 'solution') return '<div class="feed"><h3>Solution consultée</h3>'
+    if (r.status === 'solution') return '<div class="feed" role="status"><h3>Correction détaillée</h3>'
       + explain(q)
       + '<p>Réussissez le micro-transfert pour franchir cette étape.</p></div><div class="panel"><span class="tag">Micro-transfert</span><p class="question">'
       + terms(q.micro.prompt) + '</p>'
@@ -432,9 +432,10 @@
       + ctl('check-micro', 'Vérifier le micro-transfert', 'data-q="' + q.id + '"', 'primary') + (r.microAttempts ? '<div class="note"><strong>Correction du micro-transfert</strong>' + worked(q.micro) + '</div>' : '') + '</div>';
     if (r.attempts) {
       let extra = '';
-      if (q.type === 'single' && Array.isArray(r.draft) && r.draft.length && r.attempts === 1 && !q.answer.includes(r.draft[0])) extra = '<p>'
+      if (!q.formula && q.type === 'single' && Array.isArray(r.draft) && r.draft.length && r.attempts === 1 && !q.answer.includes(r.draft[0])) extra = '<p>'
         + terms(q.explanations[r.draft[0]]) + '</p>';
-      return '<div class="feed" role="status"><b>Indice ' + r.attempts + ' sur 2</b>' + extra + '<p>' + terms(q.hints[r.attempts - 1]) + '</p>' + (q.formula ? '<h3>Correction du calcul</h3>' + explain(q) : '') + '</div>';
+      return '<div class="feed" role="status"><b>Indice ' + r.attempts + ' sur 2</b>' + extra
+        + '<p>' + terms(q.hints[r.attempts - 1]) + '</p></div>';
     }
     return '';
   }
@@ -471,6 +472,8 @@
       q,
       zoom: 'Q:' + q.id
     })
+      + (!solved && !rec.attempts ? '<p class="help">' + (q.pick ? 'Sélectionnez d’abord la cellule demandée dans le tableau. ' : '')
+        + 'Les deux premières erreurs donnent chacune un indice. La troisième affiche le corrigé détaillé.</p>' : '')
       + answerFields(q, q.id, rec.draft, false, solved)
       + '<p class="srmsg" role="alert" id="answer-msg"></p>' + (!solved ? ctl('check', 'Vérifier ma réponse', 'data-q="' + q.id + '"', 'primary') : '')
       + answersFeedback(q, rec) + '<div class="tail">'
