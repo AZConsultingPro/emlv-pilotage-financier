@@ -9,7 +9,7 @@ window.C3CONFIG = {
  "minutes": 100,
  "case": "Meridian Outdoor Gear",
  "goals": "O4 et O5",
- "lead": "Le Module 1 a posé le cadre du pilotage budgétaire (rôle du budget, centres de responsabilité, logique d’écarts). Vous passez maintenant à sa construction chiffrée en cascade sur le cas Meridian Outdoor Gear. La direction prévoit de vendre 4 000 sacs. Combien faut-il en produire, puis que doivent prévoir les achats, les RH et le marketing ?",
+ "lead": "Le Module 1 a posé la distinction entre coûts variables, coûts fixes, marge et seuil de rentabilité. Vous mobilisez maintenant cette logique pour construire en cascade les budgets opérationnels de Meridian Outdoor Gear, en reliant chaque charge à sa bonne base de calcul. La direction prévoit de vendre 4 000 sacs. Combien faut-il en produire, puis que doivent prévoir les achats, les RH et le marketing ?",
  "transfer": "Transposez les budgets au cas industriel complet (Timberline Sports) et aux services (Cabinet Alizé), en justifiant la base de calcul de chaque dépense.",
  "sim": "Simulateur de stock",
  "hint": "Modifiez le stock final visé et observez les unités à produire et les matières à acheter.",
