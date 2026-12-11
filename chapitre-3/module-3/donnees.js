@@ -9,7 +9,7 @@ window.C3DATA = {
    "why": "Une vente à crédit est comptée quand elle est réalisée. Les euros arrivent selon le délai accordé au client. Les ventes du trimestre précédent peuvent donc alimenter la banque aujourd’hui.",
    "terms": "Un échéancier ventile une somme entre ses dates de règlement. Une créance client est une vente déjà réalisée dont le règlement reste à recevoir. T1 désigne le premier trimestre.",
    "table": {
-    "caption": "Meridian · Cas simulé · Échéancier des ventes encaissées au T1",
+    "caption": "Meridian Outdoor Gear · Cas simulé · Échéancier des ventes encaissées au T1",
     "headers": [
      "Origine des ventes",
      "Ventes à crédit",
@@ -41,15 +41,16 @@ window.C3DATA = {
     "Additionnez les arrivées en banque du T1 : 224 000 + 114 000 = 338 000 €. Les ventes au T1 restent de 320 000 €.",
     "Pour les ventes du T1 encore à recevoir au T2, calculez 320 000 × 0,30 = 96 000 €. Vérifiez que 224 000 + 96 000 reconstitue 320 000 €."
    ],
-   "meaning": "Au T1 la trésorière prévoit 338 000 € de règlements clients. L’encaissement dépasse les ventes du trimestre parce que la créance d’ouverture est supérieure à la créance de clôture.",
-   "limit": "Le cas suppose que les clients paient selon l’échéancier et que les pourcentages couvrent 100 % des factures. Si seule la politique des nouvelles ventes change, le montant des créances d’ouverture déjà fixé reste inchangé.",
-   "next": "Changez le taux de règlement immédiat des ventes de T1 et gardez les 114 000 € de créances d’ouverture. Observez le déplacement de trésorerie du T1 vers le T2.",
+   "meaning": "Encaissements (338 000 €) = Ventes T1 (320 000 €) + Créances initiales encaissées (114 000 €) − Créances finales (96 000 €) : la baisse des créances de 18 000 € génère un supplément de trésorerie équivalent.",
+   "limit": "Les calculs sont réalisés hors TVA et supposent l’absence d’impayés. En pratique, les encaissements clients incluent la TVA lorsqu’elle s’applique. Le cas suppose que les clients paient selon l’échéancier et que les pourcentages couvrent 100 % des factures. Si seule la politique des nouvelles ventes change, le montant des créances d’ouverture déjà fixé reste inchangé.",
+   "next": "Calculez les encaissements et créances de clôture sur Tissage Alma, puis filtrez les données utiles pour déterminer les encaissements clients de Timberline, Maison Claire et Studio Delta.",
    "glossary": [
     "Encaissement",
     "Échéancier",
     "Créance client",
     "Chiffre d’affaires"
-   ]
+   ],
+   "transition": "Vos encaissements clients du T1 sont chiffrés (338 000 €). Vous les confrontez maintenant aux décaissements opérationnels, aux investissements et au solde plancher pour décider s’il faut mobiliser une ligne de crédit."
   },
   {
    "id": "tresorerie",
@@ -57,10 +58,10 @@ window.C3DATA = {
    "objectif": "O6",
    "slides": "112–117, 136–137",
    "mission": "Vous décidez avec la trésorière de Meridian s’il faut mobiliser la ligne de crédit. Utilisez le solde d’ouverture, l’échéancier clients, les paiements annoncés et le minimum exigé.",
-   "why": "Pour signer une commande ou payer les salaires, la direction a besoin du solde disponible à la date du paiement. Elle doit parfois emprunter même si son solde reste positif.",
+   "why": "Pour signer une commande ou payer les salaires, la direction a besoin du solde disponible à la date du paiement. Elle doit parfois emprunter même si son solde reste positif. Le plancher réserve une marge de sécurité pour couvrir les décalages quotidiens entre encaissements et paiements ou respecter un engagement bancaire. Même positif, un solde inférieur au plancher impose de financer la différence.",
    "terms": "Un décaissement est une sortie de banque. Le solde avant financement précède l’emprunt ou le remboursement. Le seuil de trésorerie est le minimum que la direction veut conserver.",
    "table": {
-    "caption": "Meridian · Cas simulé · Flux de trésorerie du T1",
+    "caption": "Meridian Outdoor Gear · Cas simulé · Flux de trésorerie du T1",
     "headers": [
      "Rubrique au T1",
      "Objet",
@@ -113,7 +114,7 @@ window.C3DATA = {
     "Variante simulée : si le solde avant financement tombait à 42 000 € pour le même minimum, l’emprunt minimal serait 50 000 − 42 000 = 8 000 €. Au minimum exact, il vaut zéro."
    ],
    "meaning": "Dans le scénario Meridian, la direction peut conserver sa ligne de crédit disponible. Si un emprunt devenait nécessaire, il augmenterait la trésorerie et la dette.",
-   "limit": "La formule suppose une ligne disponible, sans frais, versée immédiatement, sans tranche minimale. Une franchise de remboursement du capital décale la première échéance de capital. Le contrat précise les intérêts qui peuvent rester dus. Un minimum de fin de trimestre ne garantit pas la liquidité chaque jour.",
+   "limit": "Les 34 100 € de frais généraux correspondent aux 44 100 € d’usine du Module 2 hors 10 000 € d’amortissements ; les 53 750 € représentent le quart du budget annuel d’administration (215 000 € / 4). Par simplification, ces charges sont supposées réglées au trimestre et les charges RH fixes annuelles ne sont pas ventilées sur ce T1. La formule suppose une ligne disponible, sans frais, versée immédiatement, sans tranche minimale. Une franchise de remboursement du capital décale la première échéance de capital. Le contrat précise les intérêts qui peuvent rester dus. Un minimum de fin de trimestre ne garantit pas la liquidité chaque jour.",
    "next": "Établissez le même tableau pour Timberline, puis vérifiez l’effet de ses amortissements et de ses délais clients.",
    "glossary": [
     "Décaissement",
@@ -122,7 +123,8 @@ window.C3DATA = {
     "Emprunt",
     "Franchise de remboursement",
     "Dotation aux amortissements"
-   ]
+   ],
+   "transition": "Fin de la Séquence 1 : le budget de trésorerie vérifie la solvabilité à court terme. La Séquence 2 change de lunette pour mesurer la rentabilité annuelle dans le compte de résultat prévisionnel différentiel."
   },
   {
    "id": "resultat",
@@ -130,10 +132,10 @@ window.C3DATA = {
    "objectif": "O6",
    "slides": "118–121, 138–139",
    "mission": "Vous synthétisez les budgets annuels de Meridian pour la direction. Calculez les ventes, les charges variables, la marge et le résultat d’exploitation prévisionnel de l’année.",
-   "why": "Chaque service a fourni ses chiffres. La direction veut savoir combien l’activité laissera après consommation des ressources sur l’année et ce qui explique ce montant.",
+   "why": "Chaque service a fourni ses chiffres. La direction veut savoir combien l’activité laissera après consommation des ressources sur l’année et ce qui explique ce montant. Comme dans le compte de résultat différentiel du Module 1, on déduit les coûts variables des ventes, puis les coûts fixes de la marge obtenue.",
    "terms": "Le compte de résultat différentiel regroupe les charges selon leur comportement. La marge sur coûts variables est l’excédent du chiffre d’affaires sur les coûts variables. Elle finance les coûts fixes puis le résultat.",
    "table": {
-    "caption": "Meridian · Cas simulé · Données annuelles consolidées",
+    "caption": "Meridian Outdoor Gear · Cas simulé · Données annuelles consolidées",
     "headers": [
      "Ligne budgétaire",
      "Base",
@@ -176,7 +178,7 @@ window.C3DATA = {
     "Le résultat prévu vaut 1 110 000 − 895 000 = 215 000 € pour l’année. Vérifiez avec 20 000 × (80 − 24,50) − 895 000."
    ],
    "meaning": "Les ventes prévues dégagent un bénéfice d’exploitation annuel de 215 000 € si les hypothèses du budget se réalisent.",
-   "limit": "Le résultat annuel de 215 000 € et la trésorerie de fin du T1 de 95 050 € se rapportent à des durées et à des indicateurs différents. Le suivi de trésorerie exige ses propres échéances.",
+   "limit": "Le Module 2 prévoit de produire 20 100 sacs sur l’année. Le compte de résultat porte sur les 20 000 sacs vendus : les 100 sacs supplémentaires fabriqués sur l’année augmentent le stock de produits finis à l’actif du bilan et ne constituent pas encore un coût des ventes. Le résultat annuel de 215 000 € et la trésorerie de fin du T1 de 95 050 € se rapportent à des durées et à des indicateurs différents. Le suivi de trésorerie exige ses propres échéances.",
    "next": "Chez Riverside, établissez les quatre lignes principales avant de calculer le budget au volume réel.",
    "glossary": [
     "Compte de résultat prévisionnel",
@@ -185,16 +187,17 @@ window.C3DATA = {
     "Coût fixe",
     "Marge sur coûts variables",
     "Résultat d’exploitation"
-   ]
+   ],
+   "transition": "Vous disposez désormais des deux états clés — trésorerie et compte de résultat — mais leurs montants ne coïncident presque jamais. La leçon suivante construit le pont chiffré exact qui réconcilie bénéfice et variation de banque sur une même période."
   },
   {
    "id": "rapprochement",
    "title": "Expliquer le décalage entre résultat et trésorerie",
    "objectif": "O6",
    "slides": "111–121, 136–137",
-   "mission": "Vous expliquez à une responsable RH pourquoi un service bénéficiaire termine le mois avec moins d’argent sur son compte. Suivez chaque opération jusqu’au résultat et jusqu’à la banque.",
-   "why": "Une vente à crédit, un investissement et un emprunt ont des calendriers différents. Pour rapprocher deux états, commencez par aligner leurs périodes.",
-   "terms": "Une immobilisation est un bien durable utilisé par l’entreprise. Son achat payé sort de banque. La dotation aux amortissements répartit son coût sur les périodes d’utilisation et constitue une charge de la période.",
+   "mission": "Sur le cas Atelier Sève, vous expliquez à une responsable RH pourquoi un service bénéficiaire termine le mois avec moins d’argent sur son compte. Suivez chaque opération jusqu’au résultat et jusqu’à la banque.",
+   "why": "Une vente à crédit, un investissement et un emprunt ont des calendriers différents. Pour rapprocher deux états, commencez par aligner leurs périodes. Avec Atelier Sève, le résultat et les flux bancaires portent sur le même mois, alors que les extraits de Meridian couvrent le T1 pour la trésorerie et l’année pour le résultat.",
+   "terms": "Une immobilisation est un bien durable utilisé par l’entreprise. Son achat payé sort de banque. La dotation aux amortissements répartit son coût sur les périodes d’utilisation et constitue une charge de la période. Dans ce cas, le résultat augmenté de la dotation donne la capacité d’autofinancement (CAF) simplifiée. Les créances clients font partie du besoin en fonds de roulement (BFR). Une hausse des créances consomme de la trésorerie, une baisse en libère.",
    "table": {
     "caption": "Atelier Sève · Cas simulé adapté · Rapprochement du mois",
     "headers": [
@@ -245,7 +248,7 @@ window.C3DATA = {
    ],
    "meaning": "La direction constate simultanément une activité bénéficiaire et une baisse de trésorerie. Elle peut vérifier les délais clients et les échéances d’investissement avant de financer le besoin.",
    "limit": "Le rapprochement suppose ici aucune autre opération, aucun stock et aucune variation de fournisseur. Il faut ajouter les autres mouvements si le dossier réel en comporte.",
-   "next": "Refaites le raisonnement en décalant une nouvelle créance client, sans changer les ventes ni les charges de la période.",
+   "next": "Rapprochez résultat et variation de trésorerie sur Atelier Pin, puis identifiez dans Maison Claire quelles opérations créent réellement un flux bancaire sur le mois.",
    "glossary": [
     "Immobilisation",
     "Dotation aux amortissements",
@@ -253,7 +256,8 @@ window.C3DATA = {
     "Emprunt",
     "Variation de trésorerie",
     "Résultat d’exploitation"
-   ]
+   ],
+   "transition": "Le rapprochement résultat/trésorerie maîtrise le décalage dans le temps. Reste un second biais d’analyse : comparer des coûts réels à un budget prévu pour un autre niveau d’activité. La dernière leçon neutralise cet effet volume grâce au budget flexible."
   },
   {
    "id": "flexible",
@@ -264,7 +268,7 @@ window.C3DATA = {
    "why": "Un volume plus élevé augmente mécaniquement les coûts variables. Pour évaluer une dépense à périmètre comparable, il faut recalculer la référence au volume atteint.",
    "terms": "Un budget statique retient le volume initial. Un budget flexible applique les règles budgétées au volume réel. Le réalisé constate la dépense réellement engagée.",
    "table": {
-    "caption": "Meridian · Cas simulé · Service marketing, trimestre étudié",
+    "caption": "Meridian Outdoor Gear · Cas simulé · Service marketing, trimestre étudié",
     "headers": [
      "Donnée",
      "Budget initial",
@@ -299,16 +303,16 @@ window.C3DATA = {
    },
    "locate": "Pour le flexible, lisez 5 500 dans la colonne Réalisation. Prenez en revanche 4 € et 45 000 € dans la colonne Budget initial. Le coût réel de 69 000 € sert uniquement à la comparaison finale.",
    "formula": "Budget statique = fixe prévu + taux variable prévu × volume prévu. Budget flexible = fixe prévu + taux variable prévu × volume réel. Écart de dépense = coût réel − coût flexible.",
-   "variables": "Les budgets sont en €/trimestre. Le taux est en €/unité. Pour un coût, un écart réel − flexible positif est défavorable, un écart négatif est favorable. Pour un produit, l’effet sur le résultat s’interprète en sens inverse.",
+   "variables": "Les budgets sont en €/trimestre. Le taux est en €/unité. Ne jugez jamais Favorable ou Défavorable au seul signe algébrique : raisonnez toujours sur l’impact sur le résultat (un coût réel supérieur au flexible est défavorable ; un coût réel inférieur est favorable). Pour un produit, l’effet sur le résultat s’interprète en sens inverse.",
    "steps": [
     "Budget statique : 45 000 + 4 × 5 000 = 65 000 €. Budget flexible : 45 000 + 4 × 5 500 = 67 000 €.",
     "Effet du volume sur le coût prévu : 67 000 − 65 000 = +2 000 €. Les 500 ventes de plus expliquent 500 × 4 €.",
     "Écart de dépense au volume réel : 69 000 − 67 000 = +2 000 € défavorables. Les données seules ne permettent pas d’en attribuer la cause.",
     "Réconciliez les colonnes : 69 000 − 65 000 = +4 000 € ; les effets +2 000 € de volume et +2 000 € de dépenses reconstituent ce total."
    ],
-   "meaning": "Interrogez le service sur les 2 000 € qui dépassent le budget ajusté. Demandez les factures ou les conditions tarifaires avant de proposer une décision.",
-   "limit": "Gardez le même service, la même période, les taux prévus et un niveau d’activité compatible avec les frais fixes. Les chiffres de ce trimestre d’exemple sont distincts du T1 Meridian où les ventes prévues étaient de 4 000 sacs.",
-   "next": "Transférez la méthode à Riverside, puis réexaminez un cas où une économie au volume réel est masquée par une hausse d’activité.",
+   "meaning": "L’écart de dépense de +2 000 € signale une dérive à périmètre comparable. Pour en déterminer la cause, le Module 4 distinguera l’effet prix ou tarif de l’effet quantité ou consommation. Demandez au service les factures, les conditions tarifaires et le détail des consommations avant de proposer une décision.",
+   "limit": "Le trimestre d’exemple reprend les paramètres des T3 et T4 de Meridian dans le Module 2 (5 000 sacs prévus, 4 €/sac et 45 000 € de coûts fixes). Au T1, les ventes prévues étaient de 4 000 sacs. Gardez le même service, la même période et les taux prévus. Vérifiez la plage de pertinence (relevant range) du budget. Les coûts fixes restent stables tant que le volume réel ne franchit pas un palier de capacité.",
+   "next": "Calculez le budget flexible et l’écart de dépense sur Service Phare et Riverside Apparel, puis examinez le cas Studio Delta où une hausse d’activité masque une économie réelle au volume atteint.",
    "glossary": [
     "Budget statique",
     "Budget flexible",
@@ -317,7 +321,8 @@ window.C3DATA = {
     "Effet du volume",
     "Coût fixe",
     "Coût variable unitaire"
-   ]
+   ],
+   "transition": "Le budget flexible a isolé l’écart de dépense à volume comparable, mais il ne dit pas encore si ce dérapage (ou cette économie) vient d’un changement de prix, de tarif ou de consommation de ressources. Le Module 4 (Analyser les écarts et conduire l’enquête) décompose ces écarts standards et détermine quelles pièces demander avant de conclure."
   }
  ],
  "glossary": [
@@ -923,7 +928,7 @@ window.C3DATA = {
      ]
     ]
    },
-   "prompt": "Quel emprunt minimal faut-il verser pour respecter le plancher du mois ?",
+   "prompt": "Quel emprunt minimal faut-il mobiliser pour respecter le plancher du mois ?",
    "source": "Adaptation simulée des diapositives 112–117.",
    "hints": [
     "Un solde positif peut rester sous le minimum.",
@@ -1009,7 +1014,7 @@ window.C3DATA = {
     1
    ],
    "pickPrompt": "Sélectionnez le coût variable d’une intervention.",
-   "formula": "Marge totale sur coût variable = Somme, pour chaque produit, des quantités vendues × (Prix de vente − Coût variable unitaire).",
+   "formula": "Marge sur coûts variables = Volume vendu × (Prix unitaire − Coût variable unitaire).",
    "reading": "Cette marge finance d’abord les coûts fixes."
   },
   {
@@ -1115,7 +1120,7 @@ window.C3DATA = {
     "Partez des ventes réalisées et des charges du mois.",
     "Incluez la dotation. L’équipement est immobilisé et le capital reçu est un financement."
    ],
-   "solution": "30 000 − 18 000 − 1 000 = 11 000 € de bénéfice en avril. Les 6 000 € de ventes restant à encaisser sont déjà comprises dans les ventes.",
+   "solution": "30 000 − 18 000 − 1 000 = 11 000 € de bénéfice en avril. Les 6 000 € de ventes restant à encaisser sont déjà comprises dans les ventes. L’investissement immobilisé (7 500 €) et l’emprunt reçu (3 000 €) modifient le bilan et la trésorerie, mais n’entrent pas dans le compte de résultat.",
    "micro": {
     "prompt": "Une activité réalise 15 000 € de ventes, 9 000 € de charges courantes et 500 € d’amortissement. Quel résultat d’exploitation obtient-elle ?",
     "type": "number",
@@ -1381,7 +1386,7 @@ window.C3DATA = {
     "Distinguez le trimestre de la facture du trimestre du règlement.",
     "Appliquez 80 % aux ventes du T1 et 20 % aux ventes du T4 précédent."
    ],
-   "solution": "150 000 × 0,80 + 180 000 × 0,20 = 156 000 € encaissés au T1 si les paiements suivent l’échéancier.",
+   "solution": "150 000 × 0,80 + 180 000 × 0,20 = 156 000 € encaissés au T1 si les paiements suivent l’échéancier. Les décaissements, le solde initial et les amortissements du tableau serviront au budget de trésorerie (Leçon 2), pas au calcul des encaissements clients.",
    "micro": {
     "prompt": "Les ventes passent de 20 000 € le mois passé à 30 000 € ce mois. La règle stable est 90 % immédiatement et 10 % le mois suivant. Quel montant total est encaissé ce mois ?",
     "type": "number",
@@ -1446,7 +1451,7 @@ window.C3DATA = {
     "Traitez séparément les frais généraux décaissés et la dotation comptable.",
     "Retirez les 5 000 € de dotation une seule fois du total des frais généraux. Additionnez les paiements puis rapprochez-les de l’ouverture et des encaissements."
    ],
-   "solution": "Frais généraux payés : 26 944 − 5 000 = 21 944 €. Paiements : 33 000 + 21 600 + 18 000 + 21 250 + 21 944 = 115 794 €. Solde : 30 000 + 156 000 − 115 794 = 70 206 €. Le minimum de 40 000 € est respecté.",
+   "solution": "Frais généraux payés : 26 944 − 5 000 = 21 944 €. Paiements : 33 000 + 21 600 + 18 000 + 21 250 + 21 944 = 115 794 €. Solde : 30 000 + 156 000 − 115 794 = 70 206 €. Le minimum de 40 000 € est respecté. Point clé : les 5 000 € d’amortissements sont retirés des frais généraux car une dotation ne sort jamais de banque.",
    "micro": {
     "prompt": "La trésorerie initiale est de 3 000 € et les encaissements de 12 000 €. Les seules charges sont de 9 000 € dont 2 000 € d’amortissement, le solde de ces charges étant payé. Quel solde final obtient-on ?",
     "type": "number",
@@ -1578,7 +1583,7 @@ window.C3DATA = {
     "Utilisez le volume prévu dans la colonne Référence annuelle.",
     "Calculez les ventes, déduisez le coût variable des t-shirts prévus puis le fixe annuel."
    ],
-   "solution": "50 000 × 18 = 900 000 € de ventes ; 50 000 × 9 = 450 000 € de charges variables. La marge de 450 000 € moins 280 000 € fixes donne 170 000 € de résultat prévu.",
+   "solution": "Utilisez le volume du budget initial — 50 000 t-shirts — et laissez le volume réel pour le budget flexible de la Leçon 5. 50 000 × 18 = 900 000 € de ventes ; 50 000 × 9 = 450 000 € de charges variables. La marge de 450 000 € moins 280 000 € fixes donne 170 000 € de résultat prévu.",
    "micro": {
     "prompt": "Une activité prévoit 3 000 ventes à 16 €, avec 6 € variables par unité et 22 000 € fixes. Quel résultat d’exploitation en découle ?",
     "type": "number",
@@ -1712,7 +1717,7 @@ window.C3DATA = {
     "L’effet du volume est déjà intégré au flexible.",
     "Soustrayez au réel la somme du fixe prévu et des coûts variables budgétés pour 55 000 unités."
    ],
-   "solution": "780 000 − (280 000 + 55 000 × 9) = +5 000 € défavorables. Le dépassement total contre le statique est 780 000 − 730 000 = 50 000 €. Le volume en explique 45 000 € et la dépense 5 000 €.",
+   "solution": "780 000 − (280 000 + 55 000 × 9) = +5 000 € défavorables. Le dépassement total contre le statique est 780 000 − 730 000 = 50 000 €. Le volume en explique 45 000 € et la dépense 5 000 €. Le prix de vente (18 €) n’intervient pas ici car l’analyse porte uniquement sur le budget flexible des coûts.",
    "micro": {
     "prompt": "Un budget statique de coûts de 10 000 € passe à 11 500 € au volume réel. La dépense réelle vaut 11 100 €. Quel écart de dépense signé reste à expliquer ?",
     "type": "number",
@@ -2140,7 +2145,7 @@ window.C3DATA = {
     "Ajoutez les encaissements clients à l’ouverture.",
     "Les coûts fixes payés valent 36 000 − 6 000. Retranchez les coûts variables réglés et l’investissement."
    ],
-   "solution": "9 000 + 100 000 − 54 000 − (36 000 − 6 000) − 18 000 = 7 000 €. Le résultat prévu reste de 30 000 €. Le calendrier et l’investissement expliquent l’écart entre les deux états.",
+   "solution": "9 000 + 100 000 − 54 000 − (36 000 − 6 000) − 18 000 = 7 000 €. Le résultat prévu reste nettement supérieur à cette trésorerie finale (vous le chiffrerez en Leçon 3). Le calendrier d’encaissement et l’investissement expliquent l’écart entre les deux états.",
    "micro": {
     "prompt": "Ouverture 8 000 €, encaissements 34 000 €, décaissements d’exploitation 29 000 €, investissement payé 4 500 €. Quel est le solde final ?",
     "type": "number",
@@ -2171,7 +2176,7 @@ window.C3DATA = {
     "headers": [
      "Donnée",
      "Prévision du mois",
-     "À la clôture"
+     "Complément / À la clôture"
     ],
     "rows": [
      [
@@ -2243,7 +2248,7 @@ window.C3DATA = {
     "headers": [
      "Donnée",
      "Prévision du mois",
-     "À la clôture"
+     "Complément / À la clôture"
     ],
     "rows": [
      [
@@ -2284,7 +2289,7 @@ window.C3DATA = {
     "N’utilisez que la prévision de trésorerie et les encaissements prévus.",
     "Le solde avant financement combine ouverture, encaissements et décaissements. Comparez-le à 12 000 €."
    ],
-   "solution": "L’encaissement prévu vaut 55 000 €. Solde avant financement : 5 000 + 55 000 − 50 000 = 10 000 €. Il faut emprunter 12 000 − 10 000 = 2 000 € pour respecter le minimum.",
+   "solution": "L’encaissement prévu vaut 55 000 €. Solde avant financement : 5 000 + 55 000 − 50 000 = 10 000 €. Il faut emprunter 12 000 − 10 000 = 2 000 € pour respecter le minimum. Les 50 000 € de décaissements prévus intègrent déjà l’exclusion des 2 000 € d’amortissements : ne les soustrayez pas une seconde fois.",
    "micro": {
     "prompt": "Solde d’ouverture 4 000 €, entrées 20 000 €, sorties 26 000 €. Quel emprunt permet d’atteindre un minimum de 3 000 € ?",
     "type": "number",
@@ -2315,7 +2320,7 @@ window.C3DATA = {
     "headers": [
      "Donnée",
      "Prévision du mois",
-     "À la clôture"
+     "Complément / À la clôture"
     ],
     "rows": [
      [
@@ -2356,7 +2361,7 @@ window.C3DATA = {
     "Pour le résultat initial, gardez les 500 prestations prévues.",
     "Multipliez le volume prévu par la marge unitaire, puis retranchez les 18 000 € fixes y compris amortissements."
    ],
-   "solution": "500 × (120 − 60) − 18 000 = 12 000 € de bénéfice prévisionnel. La dotation est incluse dans les 18 000 €, et le financement bancaire ne constitue pas un produit.",
+   "solution": "Utilisez le volume du budget initial — 500 prestations — et laissez le volume réel pour le budget flexible de la Leçon 5. 500 × (120 − 60) − 18 000 = 12 000 € de bénéfice prévisionnel. La dotation est incluse dans les 18 000 €, et le financement bancaire ne constitue pas un produit.",
    "micro": {
     "prompt": "Un studio prévoit 450 prestations à 90 €, 50 € de coût variable par prestation et 13 000 € fixes. Quel est son résultat prévu ?",
     "type": "number",
@@ -2387,7 +2392,7 @@ window.C3DATA = {
     "headers": [
      "Donnée",
      "Prévision du mois",
-     "À la clôture"
+     "Complément / À la clôture"
     ],
     "rows": [
      [
@@ -2459,7 +2464,7 @@ window.C3DATA = {
     "headers": [
      "Donnée",
      "Prévision du mois",
-     "À la clôture"
+     "Complément / À la clôture"
     ],
     "rows": [
      [
@@ -2529,7 +2534,7 @@ window.C3DATA = {
     "50 000 − 51 000 = −1 000 €, économie au volume réel.",
     "Le statique se fonde sur 500 prestations, alors que le service en a réalisé 550.",
     "(550 − 500) × 60 = 3 000 € d’effet volume sur le coût prévu.",
-    "Les chiffres signalent une économie. Les contrats et les consommations permettraient d’en rechercher la cause."
+    "Les chiffres signalent une économie. Les contrats et les consommations permettraient d’en rechercher la cause. Isoler si cette économie de 1 000 € vient d’un tarif inférieur ou d’une meilleure efficience relève de la décomposition des écarts du Module 4."
    ],
    "formula": "Écart de dépense = Coût réel − Coût flexible au volume réellement atteint.",
    "reading": "Un écart positif correspond à un surcoût. Un écart négatif est une économie par rapport à la référence."
