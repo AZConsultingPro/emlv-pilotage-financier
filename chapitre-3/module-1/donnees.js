@@ -7,7 +7,7 @@ window.C3DATA = {
    "slides": "7–10",
    "mission": "Vous conseillez la responsable de l’atelier de Coral Bay. À partir du tableau des charges, montrez-lui lesquelles augmentent si la production passe de 5 000 à 6 000 vélos par an.",
    "why": "Pour prévoir une dépense, il faut savoir ce qui la fait changer. Une facture de matières et un loyer réagissent différemment à une commande supplémentaire.",
-   "terms": "Le volume est le nombre de vélos produits. Un coût variable évolue au total avec ce volume. Un coût fixe garde le même montant total dans une plage d’activité donnée. Un coût mixte réunit un forfait fixe et une part variable.",
+   "terms": "Le volume est le nombre de vélos produits. Un coût variable évolue au total avec ce volume. Un coût fixe garde le même montant total dans une plage d’activité donnée. Un coût mixte réunit un forfait fixe et une part variable.\n\nPiège fréquent : un coût fixe est fixe AU TOTAL, donc sa part PAR UNITÉ baisse quand le volume augmente. Inversement, un coût variable augmente AU TOTAL, mais reste constant PAR UNITÉ.",
    "table": {
     "caption": "Coral Bay • Cas simulé • Charges de l’atelier sur un an, à capacité inchangée",
     "headers": [
@@ -38,7 +38,7 @@ window.C3DATA = {
     ]
    },
    "locate": "Lisez la ligne « Matières », colonne « Règle de facturation ». Les 80 € concernent un vélo. Les 5 000 vélos de la même ligne permettent de passer au montant annuel.",
-   "formula": "Coût variable total = coût variable unitaire × volume. Part du loyer par vélo = loyer annuel ÷ volume annuel.",
+   "formula": "Coût variable total = coût variable unitaire × volume. Part du loyer par vélo = loyer annuel ÷ volume annuel. Coût mixte total = Forfait fixe + (Coût variable unitaire × Volume).",
    "variables": "Le coût unitaire se lit en €/vélo. Le volume se lit en vélos/an. Le produit des deux donne des €/an. L’activité qui explique une dépense est son inducteur.",
    "steps": [
     "À 5 000 vélos, tapez 80 × 5 000 = 400 000 € de matières par an. À 6 000 vélos, tapez 80 × 6 000 = 480 000 €. Les 1 000 vélos supplémentaires demandent 80 000 € de matières.",
@@ -47,7 +47,7 @@ window.C3DATA = {
    ],
    "meaning": "Pour budgéter 6 000 vélos, la responsable prévoit 480 000 € de matières et 180 000 € de loyer. Pour la maintenance, elle doit connaître les deux éléments du contrat.",
    "limit": "Le loyer indiqué vaut jusqu’à 8 000 vélos par an. Si un second site devient nécessaire, le coût fixe peut augmenter par palier. Le volume pertinent peut aussi être le nombre d’heures-machine selon le contrat.",
-   "next": "Dans un service RH, classez un abonnement annuel, un prix par candidature traitée et un abonnement assorti d’un prix par candidature.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. À l’Atelier du Canal, repérez le coût mixte parmi les charges liées aux colis. Au Cabinet Sillage, calculez la facture mensuelle de la plateforme de recrutement.",
    "glossary": [
     "Coût fixe",
     "Coût variable",
@@ -56,7 +56,28 @@ window.C3DATA = {
     "Inducteur",
     "Zone de pertinence",
     "Volume"
-   ]
+   ],
+   "comparison": {
+    "caption": "Coûts fixes et variables · Total et coût par unité",
+    "headers": [
+     "Type de coût",
+     "Total",
+     "Par unité"
+    ],
+    "rows": [
+     [
+      "Coût fixe",
+      "Stable dans la zone de pertinence",
+      "Diminue quand le volume augmente"
+     ],
+     [
+      "Coût variable",
+      "Augmente proportionnellement au volume",
+      "Constant"
+     ]
+    ]
+   },
+   "transition": "Dans un contrat lisible, le forfait et le tarif unitaire sont écrits noir sur blanc. Sur le terrain, vous recevez souvent une facture globale mensuelle : la leçon 2 montre comment séparer part fixe et part variable à partir de relevés d'activité."
   },
   {
    "id": "points-extremes",
@@ -65,7 +86,7 @@ window.C3DATA = {
    "slides": "11–15, 51–52",
    "mission": "Vous préparez le budget de maintenance pour la responsable de l’atelier. Utilisez six relevés mensuels pour estimer le forfait et le coût supplémentaire d’un vélo produit.",
    "why": "Une facture unique peut cacher deux éléments. Si l’activité redescend, le forfait reste à payer. Séparer ces éléments permet d’estimer une autre facture.",
-   "terms": "La méthode des points extrêmes utilise les mois d’activité la plus haute et la plus basse. Chaque point associe une quantité et la facture observée pendant le même mois.",
+   "terms": "La méthode des points extrêmes utilise les mois d’activité la plus haute et la plus basse. Chaque point associe une quantité et la facture observée pendant le même mois.\n\nRègle impérative : choisissez toujours les deux points extrêmes d'après la colonne Activité (X, ici les vélos produits), jamais d'après la colonne Facture.",
    "table": {
     "caption": "Coral Bay • Cas simulé • Relevé mensuel de maintenance",
     "headers": [
@@ -112,7 +133,7 @@ window.C3DATA = {
    },
    "locate": "Parcourez la colonne « Vélos produits ». Avril donne le maximum de 500 et février le minimum de 300. Sur chacune de ces deux lignes, déplacez-vous vers la facture de maintenance.",
    "formula": "b = (facture haute − facture basse) ÷ (activité haute − activité basse). Puis a = facture haute − b × activité haute. Facture estimée = a + b × X.",
-   "variables": "X est le nombre de vélos produits pendant le mois. b mesure le coût variable en €/vélo. a représente le forfait mensuel en €. Les parenthèses conservent les deux différences au moment de la division.",
+   "variables": "X est le nombre de vélos produits pendant le mois. b mesure le coût variable en €/vélo. a représente le forfait mensuel en €. Les parenthèses conservent les deux différences au moment de la division.\n\nRègle impérative : choisissez toujours les deux points extrêmes d'après la colonne Activité (X, ici les vélos produits), jamais d'après la colonne Facture.",
    "steps": [
     "Comparez les deux mois. Le supplément de facture est de 14 000 − 10 000 = 4 000 €. Le supplément d’activité est de 500 − 300 = 200 vélos.",
     "Tapez (14 000 − 10 000) ÷ (500 − 300) = 20 €/vélo. Une fois la partie fixe commune aux deux mois éliminée, chaque vélo supplémentaire représente 20 €.",
@@ -120,15 +141,16 @@ window.C3DATA = {
     "Pour un mois à 420 vélos, tapez 4 000 + (20 × 420) = 12 400 €. Retrouvez le montant observé en mai."
    ],
    "meaning": "Pour préparer le budget, inscrivez 4 000 € par mois, puis ajoutez 20 € pour chaque vélo produit pendant ce même mois.",
-   "limit": "L’estimation repose sur deux observations et sur une relation linéaire. Un incident exceptionnel sur l’un des deux mois peut fausser le résultat. Des activités identiques aux deux points empêchent la division.",
-   "next": "Chez Sunrise Bakery, repérez vous-même les mois de plus forte et plus faible activité. Reconstituez le forfait mensuel d’électricité et le coût variable par fournée.",
+   "limit": "L’estimation repose sur deux observations et sur une relation linéaire. Un incident exceptionnel sur l’un des deux mois peut fausser le résultat. Des activités identiques aux deux points empêchent la division.\n\nDans cet exemple d'apprentissage, tous les mois intermédiaires tombent exactement sur la droite pour faciliter le contrôle ; en entreprise, les observations réelles s'écartent légèrement de cette droite, ce qui rend la méthode sensible à un mois exceptionnel.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. Chez Sunrise Bakery, repérez les mois de plus forte et de plus faible activité. Reconstituez le coût variable par fournée et le forfait mensuel d’électricité.",
    "glossary": [
     "Méthode des points extrêmes",
     "Coût mixte",
     "Coût fixe",
     "Coût variable",
     "Inducteur"
-   ]
+   ],
+   "transition": "Vous savez maintenant classer toutes les charges et décomposer les factures mixtes. En leçon 3, vous rassemblez l'ensemble des coûts variables et fixes pour mesurer ce que chaque vélo rapporte réellement : la marge sur coûts variables."
   },
   {
    "id": "marge",
@@ -172,7 +194,7 @@ window.C3DATA = {
      1
     ]
    },
-   "locate": "Les deux premières lignes donnent des montants par vélo. La troisième donne le volume annuel. La dernière rassemble tous les coûts fixes de l’année. Le loyer de la première leçon fait partie de cet ensemble.",
+   "locate": "Les deux premières lignes donnent des montants par vélo. La troisième donne le volume annuel. La dernière rassemble tous les coûts fixes de l’année.\n\nBouclage avec les leçons 1 et 2 : les 150 € de coût variable réunissent les matières (80 €, leçon 1), la maintenance variable (20 €, leçon 2) et 50 € d'autres charges variables (assemblage, emballage). Les 300 000 € de coûts fixes réunissent le loyer annuel (180 000 €, leçon 1), le forfait annuel de maintenance (4 000 € × 12 = 48 000 €, leçon 2) et 72 000 € d'autres frais fixes (administration, assurances).",
    "formula": "MCV unitaire = P − v. Taux de MCV = (P − v) ÷ P. MCV totale = (P − v) × Q. Résultat d’exploitation = MCV totale − F.",
    "variables": "P désigne le prix de vente en €/vélo, v le coût variable en €/vélo, Q le nombre de vélos vendus et F les coûts fixes annuels en €. Pour lire le taux en pourcentage, multipliez la fraction décimale par 100.",
    "steps": [
@@ -183,7 +205,7 @@ window.C3DATA = {
    ],
    "meaning": "Sur 250 € de vente, 100 € contribuent à couvrir les coûts fixes. Sur l’année, après cette couverture, Coral Bay dégage 200 000 € de résultat d’exploitation.",
    "limit": "Ces calculs supposent ici un prix et un coût variable unitaire stables et des volumes produits et vendus identiques. Une remise, une variation de stock ou un changement de capacité impose de revoir les hypothèses.",
-   "next": "Refaites le compte d’une entreprise qui vend 2 000 unités à 45 €, supporte 27 € de coût variable par unité et 24 000 € de coûts fixes.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. À l’Atelier des carnets, calculez la marge unitaire, le taux de marge sur coûts variables et le résultat annuel pour 2 000 carnets vendus à 45 €, avec un coût variable de 27 € par carnet et 24 000 € de coûts fixes.",
    "glossary": [
     "Marge sur coûts variables",
     "MCV unitaire",
@@ -193,7 +215,49 @@ window.C3DATA = {
     "Coût fixe",
     "Compte de résultat différentiel",
     "Résultat d’exploitation"
-   ]
+   ],
+   "statement": {
+    "caption": "Coral Bay • Compte de résultat différentiel annuel",
+    "headers": [
+     "Poste",
+     "Unitaire (€/vélo)",
+     "Total annuel (5 000 vélos)",
+     "% du CA"
+    ],
+    "rows": [
+     [
+      "Chiffre d'affaires (CA)",
+      "250 €",
+      "1 250 000 €",
+      "100 %"
+     ],
+     [
+      "− Coûts variables (CV)",
+      "− 150 €",
+      "− 750 000 €",
+      "− 60 %"
+     ],
+     [
+      "= Marge sur coûts variables (MCV)",
+      "100 €",
+      "500 000 €",
+      "40 %"
+     ],
+     [
+      "− Coûts fixes (CF)",
+      "—",
+      "− 300 000 €",
+      "− 24 %"
+     ],
+     [
+      "= Résultat d'exploitation",
+      "—",
+      "200 000 €",
+      "16 %"
+     ]
+    ]
+   },
+   "transition": "À 5 000 vélos, Coral Bay dégage 200 000 € de résultat. Mais en dessous de quel volume l'entreprise bascule-t-elle en perte ? C'est l'objet de la leçon 4 : le seuil de rentabilité."
   },
   {
    "id": "seuil",
@@ -244,7 +308,7 @@ window.C3DATA = {
    },
    "locate": "Lisez la ligne 3 000 vélos, colonnes « Chiffre d’affaires » et « Coût total ». Les deux valeurs sont égales. Les axes du graphique donnent le nombre de vélos horizontalement et les montants verticalement. Dans le support, 750 sur l’axe en milliers d’euros représente 750 000 €.",
    "formula": "Seuil en unités = F ÷ m. Seuil en euros = F ÷ t. Sur le graphique, chiffre d’affaires = P × Q et coût total = F + v × Q.",
-   "variables": "F représente 300 000 € de coûts fixes annuels, m la MCV de 100 €/vélo et t son taux, soit 0,40. P vaut 250 €/vélo et v vaut 150 €/vélo. Q est le volume annuel de ventes.",
+   "variables": "F représente 300 000 € de coûts fixes annuels, m la MCV de 100 €/vélo et t son taux, soit 0,40. P vaut 250 €/vélo et v vaut 150 €/vélo. Q est le volume annuel de ventes.\n\nAttention : dans CAs = F ÷ t, convertissez toujours le taux en décimal (40 % s'écrit 0,40). Contrôle rapide : CAs = Qs × P.",
    "steps": [
     "Pour les unités, tapez 300 000 ÷ 100 = 3 000 vélos. Pour les euros, tapez 300 000 ÷ 0,40 = 750 000 €. Autre chemin : 3 000 × 250 = 750 000 €.",
     "Contrôlez le résultat : (3 000 × 100) − 300 000 = 0 €. La marge totale permet exactement de payer les coûts fixes.",
@@ -253,7 +317,7 @@ window.C3DATA = {
    ],
    "meaning": "La direction peut retenir 3 000 vélos vendus dans l’année comme seuil. À prix et coûts inchangés, chaque vélo vendu au-delà augmente le résultat de 100 €.",
    "limit": "La formule du seuil suppose une MCV unitaire positive. Avec une MCV nulle ou négative et des coûts fixes positifs, aucun volume positif ne couvre ces frais. Pour des unités indivisibles, gardez le quotient exact puis arrondissez vers le haut pour atteindre au moins l’équilibre.",
-   "next": "Harbor Toys vend un bateau-jouet 40 €, supporte 24 € de coût variable par bateau et 192 000 € de coûts fixes. Retrouvez son seuil en bateaux puis en euros.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. Harbor Toys vend un bateau-jouet 40 €, supporte 24 € de coût variable par bateau et 192 000 € de coûts fixes. Retrouvez son seuil en bateaux puis en euros. Chez Maison Orme, lisez le résultat au croisement des deux droites.",
    "glossary": [
     "Seuil de rentabilité",
     "Graphique coût-volume-profit",
@@ -261,7 +325,8 @@ window.C3DATA = {
     "MCV unitaire",
     "Taux de MCV",
     "Chiffre d’affaires"
-   ]
+   ],
+   "transition": "Ne pas perdre d'argent est un plancher, pas un objectif de direction. La leçon 5 adapte la formule du seuil pour traduire un bénéfice visé en objectif de ventes."
   },
   {
    "id": "cible",
@@ -270,7 +335,7 @@ window.C3DATA = {
    "slides": "28–31, 35–36, 53–54",
    "mission": "La direction de Coral Bay vise 250 000 € de résultat d’exploitation pour l’année prochaine. À partir de la fiche du vélo standard, donnez à l’équipe commerciale un objectif annuel en vélos et en euros.",
    "why": "Pour obtenir un bénéfice, les ventes doivent à la fois couvrir les coûts fixes et produire le résultat demandé. Ces deux montants s’additionnent avant de chercher un volume.",
-   "terms": "Le résultat cible est le montant de résultat d’exploitation souhaité pour la période. Le volume cible est le nombre d’unités à vendre pour l’atteindre. Le chiffre d’affaires cible traduit ces ventes en euros.",
+   "terms": "Le résultat cible est le montant de résultat d’exploitation souhaité pour la période. Le volume cible est le nombre d’unités à vendre pour l’atteindre. Le chiffre d’affaires cible traduit ces ventes en euros.\n\nSi l'objectif de bénéfice R* vaut 0 €, la formule redonne exactement le seuil de rentabilité de la leçon 4. Le bénéfice cible s'ajoute donc simplement aux coûts fixes comme un montant supplémentaire à financer par la marge.",
    "table": {
     "caption": "Coral Bay • Cas simulé • Objectif de la direction pour l’année à venir",
     "headers": [
@@ -321,7 +386,7 @@ window.C3DATA = {
    ],
    "meaning": "Le seuil était de 3 000 vélos. Les 2 500 vélos supplémentaires apportent ensemble les 250 000 € de résultat souhaités.",
    "limit": "Un objectif calculé doit rester réalisable commercialement et dans la capacité disponible. Pour un résultat cible nul, la formule redonne le seuil. Pour un quotient non entier, vérifiez l’objectif après arrondi au volume entier supérieur.",
-   "next": "Sur la fiche Harbor Toys, conservez les prix et les coûts. Calculez combien de bateaux et quel chiffre d’affaires permettront d’obtenir 96 000 € de résultat.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. Reprenez les prix et les coûts de Harbor Toys. Calculez combien de bateaux et quel chiffre d’affaires permettront d’obtenir 96 000 € de résultat.",
    "glossary": [
     "Résultat cible",
     "Résultat d’exploitation",
@@ -329,7 +394,8 @@ window.C3DATA = {
     "MCV unitaire",
     "Taux de MCV",
     "Chiffre d’affaires"
-   ]
+   ],
+   "transition": "Fin de la séance 1 : vous savez fixer un objectif de ventes. En séance 2, vous changez de posture pour évaluer le risque : quelle baisse d'activité l'entreprise peut-elle encaisser avant de perdre de l'argent ? (Leçon 6)"
   },
   {
    "id": "securite",
@@ -338,7 +404,7 @@ window.C3DATA = {
    "slides": "32–36, 55–56",
    "mission": "La direction de Coral Bay anticipe un recul des commandes. Utilisez les ventes actuelles et le seuil annuel pour indiquer quelle baisse l’entreprise pourrait absorber avant la première perte.",
    "why": "Le seuil donne un point de repère. Pour mesurer le risque à partir de la situation actuelle, il faut mesurer la distance entre les ventes actuelles et ce point.",
-   "terms": "La marge de sécurité mesure l’excédent des ventes actuelles sur le seuil. L’indice de sécurité exprime cet écart en pourcentage des ventes de départ.",
+   "terms": "La marge de sécurité mesure l’excédent des ventes actuelles sur le seuil. L'indice de sécurité (également appelé marge de sécurité en %) exprime cet écart en pourcentage des ventes actuelles.",
    "table": {
     "caption": "Coral Bay • Cas simulé • Ventes annuelles et niveau d’équilibre",
     "headers": [
@@ -373,14 +439,15 @@ window.C3DATA = {
    ],
    "meaning": "Les ventes peuvent diminuer de 2 000 vélos, soit 500 000 € ou 40 % des ventes actuelles, jusqu’à atteindre exactement l’équilibre. Toute baisse supplémentaire crée une perte dans ce scénario.",
    "limit": "Une marge de sécurité négative signifie que l’activité est déjà sous le seuil. Une baisse permise en pourcentage suppose des ventes de départ positives et des conditions de prix, de coût et de mix inchangées.",
-   "next": "Pour Vantage Electronics, partez de 10 000 unités vendues à 80 € et d’un seuil à 6 000 unités. Exprimez la sécurité en unités, en euros et en pourcentage.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. Chez Vantage Electronics, partez de 10 000 appareils vendus à 80 € et d’un seuil de 6 000 appareils. Exprimez la marge de sécurité en unités, en pourcentage et en euros.",
    "glossary": [
     "Marge de sécurité",
     "Indice de sécurité",
     "Seuil de rentabilité",
     "Chiffre d’affaires",
     "Volume"
-   ]
+   ],
+   "transition": "Une baisse de 40 % des ventes annule le résultat de Coral Bay. Mais avant d'atteindre zéro, quel est l'impact d'une variation plus courante de +10 % ou −10 % ? La leçon 7 introduit le levier opérationnel pour mesurer cette sensibilité."
   },
   {
    "id": "levier",
@@ -389,7 +456,7 @@ window.C3DATA = {
    "slides": "37–43, 55–56",
    "mission": "Le directeur de Coral Bay envisage une hausse des ventes de 10 %. Servez-vous du compte différentiel pour prévoir la variation du résultat, puis contrôlez le montant en recalculant le nouveau compte.",
    "why": "Quand la production reste dans la capacité existante, les coûts fixes restent stables. Un volume supplémentaire apporte de la marge à un résultat de départ plus petit que la marge totale. Le résultat peut donc évoluer plus vite que les ventes.",
-   "terms": "Le degré de levier opérationnel (DLO) mesure cette sensibilité à un volume de départ donné. Une variation relative exprime l’écart entre une nouvelle valeur et sa valeur de départ, rapporté à cette dernière.",
+   "terms": "Le degré de levier opérationnel (DLO) mesure cette sensibilité à un volume de départ donné. Une variation relative exprime l’écart entre une nouvelle valeur et sa valeur de départ, rapporté à cette dernière.\n\nLien direct avec la leçon 6 : DLO = 1 ÷ Indice de sécurité (en décimal). Chez Coral Bay, 1 ÷ 0,40 = 2,5 : puisqu'une baisse de 40 % des ventes annule 100 % du résultat, chaque baisse de 1 % ampute le résultat de 2,5 %. Plus une entreprise a de coûts fixes élevés, plus son levier est fort : elle amplifie ses gains en croissance, mais plonge plus vite en cas de baisse d'activité.",
    "table": {
     "caption": "Coral Bay • Cas simulé • Situation annuelle de départ à 5 000 vélos",
     "headers": [
@@ -434,15 +501,16 @@ window.C3DATA = {
     "Lisez le même mécanisme sur le graphique coût-volume-profit. À 5 000 vélos, les ventes atteignent 1 250 000 € et le coût total 1 050 000 €. L’écart vertical entre les deux droites vaut 200 000 €. À 5 500 vélos il atteint 250 000 €."
    ],
    "meaning": "Au niveau de départ étudié, une variation de 1 % des quantités vendues entraîne une variation de 2,5 % du résultat dans le même sens. Cette amplification fonctionne aussi en cas de baisse.",
-   "limit": "Au seuil, le résultat de départ est nul et la division qui donne le DLO est impossible. Le coefficient change avec le volume de départ. Recalculez-le si le prix, les coûts ou le mix changent.",
-   "next": "Calculez le levier de Vantage puis prévoyez l’effet d’une variation des ventes. Vérifiez votre prévision en recalculant le résultat à partir du nouveau volume.",
+   "limit": "Au seuil, le résultat de départ est nul et la division qui donne le DLO est impossible. Le coefficient change avec le volume de départ. Recalculez-le si le prix, les coûts ou le mix changent.\n\nLimite clé en décision commerciale : dès qu'une action modifie les coûts fixes (ex. campagne publicitaire), le DLO ne s'applique plus. Utilisez alors le raisonnement marginal : Variation du résultat = (Ventes supplémentaires × MCV unitaire) − Coûts fixes supplémentaires.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. Chez Vantage Electronics, calculez le levier opérationnel, puis prévoyez l’effet d’une hausse de 10 % des ventes. Vérifiez votre prévision en recalculant le résultat à partir du nouveau volume.",
    "glossary": [
     "Degré de levier opérationnel",
     "Variation relative",
     "Marge sur coûts variables",
     "Résultat d’exploitation",
     "Graphique coût-volume-profit"
-   ]
+   ],
+   "transition": "Jusqu'ici, nous raisonnions sur un seul modèle de vélo. La leçon 8 lève cette simplification : comment recalculer le seuil lorsque l'entreprise vend plusieurs gammes aux marges différentes ?"
   },
   {
    "id": "mix",
@@ -451,7 +519,7 @@ window.C3DATA = {
    "slides": "44–49, 57–58",
    "mission": "Coral Bay commercialise un vélo standard et un vélo électrique. La direction vise trois standard pour un électrique. Calculez la marge moyenne puis le premier ensemble entier de ventes qui couvre 300 000 € de coûts fixes annuels.",
    "why": "Deux gammes vendues en quantités différentes ne contribuent pas de la même façon au résultat. Le nombre total de vélos nécessaires dépend du type de vélos que les clients achètent.",
-   "terms": "Le mix de ventes décrit la répartition des unités vendues entre les modèles. La MCV moyenne pondérée tient compte de la part de chaque modèle. Un lot désigne ici un groupe de calcul qui respecte exactement la répartition prévue.",
+   "terms": "Le mix de ventes décrit la répartition des unités vendues entre les modèles. La MCV moyenne pondérée tient compte de la part de chaque modèle. Un lot désigne ici un groupe de calcul qui respecte exactement la répartition prévue.\n\nAstuce de méthode : plutôt que de manipuler directement une somme pondérée, commencez par raisonner sur un « lot commercial » (ici 3 standard + 1 électrique = 4 vélos). Calculez la marge totale du lot, puis divisez par le nombre d'unités du lot : vous obtenez exactement la MCV moyenne pondérée.",
    "table": {
     "caption": "Coral Bay • Cas simulé • Prix, coûts et composition d’un lot de quatre vélos",
     "headers": [
@@ -481,16 +549,16 @@ window.C3DATA = {
    },
    "locate": "La dernière colonne donne des quantités. Sur quatre vélos, trois sont standard. La part de ce modèle vaut 3 ÷ 4 = 75 % des unités. Utilisez les deux colonnes en euros pour calculer la marge propre à chaque modèle.",
    "formula": "MCV moyenne pondérée = somme des produits (part en unités × MCV unitaire du modèle). Seuil théorique en unités = F ÷ MCV moyenne pondérée. Lots nécessaires = arrondi supérieur de (F ÷ MCV par lot).",
-   "variables": "F représente les coûts fixes annuels en euros. Les parts s’écrivent 0,75 et 0,25 et totalisent 1. La MCV moyenne est en €/vélo. La MCV d’un lot inclut quatre vélos et s’exprime en €/lot.",
+   "variables": "F représente les coûts fixes annuels en euros. Les parts s’écrivent 0,75 et 0,25 et totalisent 1. La MCV moyenne est en €/vélo. La MCV d’un lot inclut quatre vélos et s’exprime en €/lot.\n\nChiffre d'affaires au seuil ou cible en mix = Nombre de lots nécessaires × Prix de vente d'un lot. (Attention : on pondère par les quantités pour obtenir une MCV unitaire moyenne, mais par les parts de CA pour obtenir un taux de MCV moyen.)",
    "steps": [
     "Calculez les marges unitaires : 250 − 150 = 100 €/vélo standard et 600 − 360 = 240 €/vélo électrique.",
     "Tapez (3 ÷ 4 × 100) + (1 ÷ 4 × 240) = 135 €/vélo. Pour quatre vélos, (3 × 100) + 240 = 540 €/lot. Vérifiez : 540 ÷ 4 = 135 €/vélo.",
-    "Le seuil théorique vaut 300 000 ÷ 135 = 2 222,22… vélos. Le support présente environ 2 223 vélos, en arrondissant au vélo. Trois standard pour un électrique impose des multiples de quatre.",
+    "Le seuil théorique vaut 300 000 ÷ 135 = 2 222,22… vélos. Un arrondi simple donnerait 2 223 vélos, mais 2 223 n'est pas un multiple de 4 et briserait la proportion 3 pour 1. On arrondit donc toujours le nombre de lots à l'entier supérieur avant de convertir en vélos.",
     "Tapez 300 000 ÷ 540 = 555,55… lots. Arrondissez au lot supérieur : 556 lots, soit 1 668 vélos standard et 556 électriques, donc 2 224 vélos. Vérifiez les deux côtés : 555 × 540 = 299 700 € de marge ; 556 × 540 = 300 240 €."
    ],
    "meaning": "Au mix strict, 555 lots laissent une perte de 300 € et 556 lots procurent 240 € de résultat. Si les clients choisissent davantage le modèle électrique à marge plus élevée, la marge moyenne augmente et le seuil théorique en nombre de vélos diminue.",
    "limit": "La pondération utilise les proportions en quantités. Les parts de chiffre d’affaires donneraient une autre mesure. Le seuil calculé suppose ce mix et des prix et coûts stables. Arrondissez les lots seulement à la dernière étape.",
-   "next": "Utilisez le simulateur pour prévoir l’effet d’une modification du mix. Transférez ensuite la méthode à Lakeside Furniture, qui vend quatre chaises pour une table.",
+   "next": "Passez maintenant à l’entraînement pour appliquer cette méthode hors de Coral Bay. Utilisez le simulateur pour prévoir l’effet d’une modification du mix. Chez Lakeside Furniture, calculez la marge moyenne et le seuil pour un lot de quatre chaises et une table, puis étudiez l’effet d’un autre mix.",
    "glossary": [
     "Mix de ventes",
     "MCV moyenne pondérée",
@@ -498,7 +566,8 @@ window.C3DATA = {
     "Seuil théorique",
     "MCV unitaire",
     "Seuil de rentabilité"
-   ]
+   ],
+   "transition": "Fin du Module 1 : vous maîtrisez l'équilibre coûts-volume-profit. Après le transfert final, le Module 2 vous fera passer du calcul d'un volume cible à son déploiement opérationnel dans tous les services (production, achats, RH, marketing) via le budget directeur."
   }
  ],
  "glossary": [
@@ -1695,7 +1764,7 @@ window.C3DATA = {
     "Les valeurs des deux courbes sont exprimées en milliers d’euros. Le résultat est leur écart vertical au même volume.",
     "Repérez les deux valeurs de la ligne « 1 000 ». Soustrayez le coût total du chiffre d’affaires, puis convertissez les milliers en euros."
    ],
-   "solution": "Au croisement, (50 − 50) × 1 000 = 0 €. Les ventes couvrent exactement le coût total. À gauche du seuil le coût dépasse les ventes ; au-delà, les ventes dépassent le coût tant que les droites gardent leur pente.",
+   "solution": "Au croisement (1 000 unités), les valeurs du tableau sont exprimées en milliers d'euros : 50 000 € − 50 000 € = 0 €. Les ventes couvrent exactement le coût total. À gauche du seuil le coût dépasse les ventes ; au-delà, les ventes dépassent le coût tant que les droites gardent leur pente.",
    "micro": {
     "prompt": "Sur un autre graphique, à 900 unités, la droite des ventes est à 54 k€ et celle des coûts à 58 k€. Quel est le résultat signé en euros ?",
     "type": "number",
@@ -1703,7 +1772,7 @@ window.C3DATA = {
     "unit": "€",
     "precision": 0,
     "solution": "(54 − 58) × 1 000 = −4 000 €. À ce volume, l’entreprise est en perte.",
-    "formula": "Résultat = (Prix de vente unitaire − Coût total moyen par unité au volume retenu) × Volume.",
+    "formula": "Résultat = Chiffre d'affaires − Coût total.",
     "reading": "L’écart entre ventes et coûts détermine si l’activité gagne ou perd de l’argent."
    },
    "points": 1,
@@ -1718,7 +1787,7 @@ window.C3DATA = {
    "answer": 0,
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "format": "Réponse à l’unité (€).",
-   "formula": "Résultat = (Prix de vente unitaire − Coût total moyen par unité au volume retenu) × Volume.",
+   "formula": "Résultat = Chiffre d'affaires − Coût total.",
    "reading": "L’écart entre ventes et coûts détermine si l’activité gagne ou perd de l’argent."
   },
   {
@@ -1849,16 +1918,16 @@ window.C3DATA = {
     "caption": "Vantage Electronics · Prévision annuelle simulée",
     "headers": [
      "Quantité vendue",
+     "Prix de vente unitaire",
      "Coût variable unitaire",
-     "Coûts fixes annuels",
-     "Prix de vente unitaire"
+     "Coûts fixes annuels"
     ],
     "rows": [
      [
       "10 000 appareils",
+      "80 €",
       "50 €",
-      "180 000 €",
-      "80 €"
+      "180 000 €"
      ]
     ]
    },
@@ -1903,16 +1972,16 @@ window.C3DATA = {
     "caption": "Vantage Electronics · Prévision annuelle simulée",
     "headers": [
      "Quantité vendue",
+     "Prix de vente unitaire",
      "Coût variable unitaire",
-     "Coûts fixes annuels",
-     "Prix de vente unitaire"
+     "Coûts fixes annuels"
     ],
     "rows": [
      [
       "10 000 appareils",
+      "80 €",
       "50 €",
-      "180 000 €",
-      "80 €"
+      "180 000 €"
      ]
     ]
    },
@@ -1952,16 +2021,16 @@ window.C3DATA = {
     "caption": "Vantage Electronics · Prévision annuelle simulée",
     "headers": [
      "Quantité vendue",
+     "Prix de vente unitaire",
      "Coût variable unitaire",
-     "Coûts fixes annuels",
-     "Prix de vente unitaire"
+     "Coûts fixes annuels"
     ],
     "rows": [
      [
       "10 000 appareils",
+      "80 €",
       "50 €",
-      "180 000 €",
-      "80 €"
+      "180 000 €"
      ]
     ]
    },
@@ -2001,16 +2070,16 @@ window.C3DATA = {
     "caption": "Vantage Electronics · Prévision annuelle simulée",
     "headers": [
      "Quantité vendue",
+     "Prix de vente unitaire",
      "Coût variable unitaire",
-     "Coûts fixes annuels",
-     "Prix de vente unitaire"
+     "Coûts fixes annuels"
     ],
     "rows": [
      [
       "10 000 appareils",
+      "80 €",
       "50 €",
-      "180 000 €",
-      "80 €"
+      "180 000 €"
      ]
     ]
    },
@@ -2050,16 +2119,16 @@ window.C3DATA = {
     "caption": "Vantage Electronics · Prévision annuelle simulée",
     "headers": [
      "Quantité vendue",
+     "Prix de vente unitaire",
      "Coût variable unitaire",
-     "Coûts fixes annuels",
-     "Prix de vente unitaire"
+     "Coûts fixes annuels"
     ],
     "rows": [
      [
       "10 000 appareils",
+      "80 €",
       "50 €",
-      "180 000 €",
-      "80 €"
+      "180 000 €"
      ]
     ]
    },
@@ -2140,7 +2209,7 @@ window.C3DATA = {
     "precision": 0,
     "solution": "(2 × 9 + 6) ÷ 3 = 8 €/article pour ce mix.",
     "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
-    "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
+    "reading": "Les deux gourdes comptent deux fois dans la moyenne, le mug une seule fois."
    },
    "points": 1,
    "type": "number",
@@ -2150,7 +2219,7 @@ window.C3DATA = {
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "format": "Réponse à l’unité (€/unité).",
    "formula": "Marge moyenne par article = Somme des marges de chaque produit du lot ÷ Nombre total d’articles du lot.",
-   "reading": "Un produit vendu trois fois pèse trois fois dans la moyenne."
+   "reading": "Un produit vendu quatre fois dans un lot pèse quatre fois dans la moyenne."
   },
   {
    "id": "p-mix-seuil",
@@ -2325,7 +2394,7 @@ window.C3DATA = {
       "Ajouter 40 000 €"
      ],
      [
-      "Objectif de résultat annuel",
+      "Résultat minimum exigé (plancher annuel)",
       "150 000 €",
       "Objectif inchangé"
      ]
@@ -2346,7 +2415,7 @@ window.C3DATA = {
     "precision": 0,
     "solution": "21 000 ÷ 0,35 = 60 000 € de ventes au seuil.",
     "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
-    "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
+    "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 35 % s’écrit 0,35."
    },
    "points": 1,
    "pick": [
@@ -2361,7 +2430,7 @@ window.C3DATA = {
    "bareme": "1 point pour une réussite, attribué une seule fois.",
    "format": "Réponse à l’unité (€).",
    "formula": "Chiffre d’affaires au seuil = Coûts fixes ÷ Taux de marge sur coût variable en écriture décimale.",
-   "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 40 % s’écrit 0,40."
+   "reading": "Ce montant mesure les ventes nécessaires à l’équilibre. Dans une division, 50 % s'écrit 0,50."
   },
   {
    "id": "t-coast-cible",
@@ -2397,7 +2466,7 @@ window.C3DATA = {
       "Ajouter 40 000 €"
      ],
      [
-      "Objectif de résultat annuel",
+      "Résultat minimum exigé (plancher annuel)",
       "150 000 €",
       "Objectif inchangé"
      ]
@@ -2464,7 +2533,7 @@ window.C3DATA = {
       "Ajouter 40 000 €"
      ],
      [
-      "Objectif de résultat annuel",
+      "Résultat minimum exigé (plancher annuel)",
       "150 000 €",
       "Objectif inchangé"
      ]
@@ -2531,7 +2600,7 @@ window.C3DATA = {
       "Ajouter 40 000 €"
      ],
      [
-      "Objectif de résultat annuel",
+      "Résultat minimum exigé (plancher annuel)",
       "150 000 €",
       "Objectif inchangé"
      ]
@@ -2598,7 +2667,7 @@ window.C3DATA = {
       "Ajouter 40 000 €"
      ],
      [
-      "Objectif de résultat annuel",
+      "Résultat minimum exigé (plancher annuel)",
       "150 000 €",
       "Objectif inchangé"
      ]
