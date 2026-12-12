@@ -7,7 +7,7 @@ window.C3DATA = {
    "slides": "141–147, 187–191",
    "mission": "Vous présentez à la responsable de Lumen deux lignes de dépenses pour la production effectivement réalisée. Choisissez où consacrer une heure d’analyse.",
    "why": "La comparaison sert à déclencher une décision. Une hausse de dépenses peut venir d’une augmentation normale du volume. Recalculez la référence au volume réellement produit avant de vous prononcer.",
-   "terms": "Le contrôle budgétaire compare le réalisé à une référence, examine les causes possibles et suit les actions décidées. La gestion par exception concentre ce travail sur les différences importantes ou récurrentes.",
+   "terms": "Le contrôle budgétaire compare le réalisé à une référence, examine les causes possibles et suit les actions décidées. La gestion par exception repose sur trois filtres. La matérialité mesure le poids de l’écart en euros et en pourcentage. La tendance et la récurrence distinguent un incident isolé d’une dérive. La contrôlabilité suppose un levier d’action et une pièce vérifiable.",
    "table": {
     "caption": "Atelier Lumen · Coûts mensuels simulés, au même volume produit",
     "headers": [
@@ -43,22 +43,23 @@ window.C3DATA = {
     "Tapez (3 000 ÷ 45 000) × 100 ≈ +6,7 %. Les deux taux précédents étaient +2 % et +4 %.",
     "En maintenance, 6 060 − 6 000 = +60 € D, soit +1 %. Sur ces deux lignes, interrogez d’abord l’équipe sur le surcoût de main-d’œuvre, plus élevé et croissant."
    ],
-   "meaning": "Choisissez une première pièce à vérifier, par exemple la répartition des heures entre commandes ordinaires et urgentes. Après vérification, décidez d’une action et contrôlez si elle produit l’effet attendu.",
+   "meaning": "La MOD passe les trois filtres. Le surcoût est important (+3 000 € D, soit +6,7 %), la dérive s’accentue et l’atelier peut agir sur le planning. Demandez les pointages par commande pour vérifier le rôle des urgences. Si vous modifiez le planning, mesurez ensuite l’évolution des heures à production comparable.",
    "limit": "Un dépassement peut accompagner une activité profitable ou une commande urgente. Un pourcentage sur une référence nulle est indéfini. Tenez compte du coût de l’enquête et de la capacité du service à agir.",
-   "next": "Examinez ensuite un service dont la ligne la plus urgente est une petite dépense qui dérive régulièrement.",
+   "next": "Calculez un écart relatif sur Studio Nacré, puis hiérarchisez les postes à investiguer sur Atelier Lise et Agence Iris en croisant montant, tendance et contrôlabilité.",
    "glossary": [
     "Écart",
     "Gestion par exception",
     "Budget flexible",
     "Favorable ou défavorable"
-   ]
+   ],
+   "transition": "Vous savez désormais filtrer les écarts qui méritent une enquête. Pour chiffrer précisément ce qui était attendu, il faut d’abord bâtir la référence unitaire : la fiche de coût standard d’un sac."
   },
   {
    "id": "standard",
    "title": "Construire la fiche de coût standard d’un sac",
    "objectif": "O7",
    "slides": "148–153",
-   "mission": "La responsable industrielle de Meridian veut une référence avant le lancement d’une série de sacs. Chiffrez chaque ligne de fabrication pour un sac.",
+   "mission": "La responsable industrielle de Meridian Outdoor Gear veut une référence avant le lancement d’une série de sacs. Chiffrez chaque ligne de fabrication pour un sac.",
    "why": "Une quantité seule ne dit pas ce que coûte un produit. Une heure-machine, une heure de travail et un mètre de tissu doivent d’abord être valorisés avant de pouvoir additionner les montants.",
    "terms": "Un standard pratique décrit des conditions normales et réalisables de travail. La fiche de coût standard associe à chaque ressource une consommation par unité et un tarif par unité de ressource.",
    "table": {
@@ -95,7 +96,7 @@ window.C3DATA = {
      1
     ]
    },
-   "locate": "Suivez la ligne « Main-d’œuvre directe » : la colonne du milieu indique 0,5 heure pour fabriquer un sac ; la troisième indique le prix d’une heure. Les frais généraux utilisent les mêmes heures comme base de répartition.",
+   "locate": "Suivez la ligne « Main-d’œuvre directe » : la colonne du milieu indique 0,5 heure pour fabriquer un sac ; la troisième indique le prix d’une heure. Les frais généraux utilisent les mêmes heures comme base de répartition. Les 15 €/h proviennent du budget fixe d’usine du Module 2 (150 000 €/an ÷ 10 000 h normales, ou 37 500 €/T1 ÷ 2 500 h normales) ; ce taux sera réutilisé pour l’écart de capacité en Leçon 6.",
    "formula": "Coût standard de la ligne = consommation standard par produit × tarif standard. Coût standard de production par produit = somme des coûts des lignes.",
    "variables": "Les mètres par sac multipliés par les euros par mètre donnent des €/sac. De même, h/sac × €/h donne des €/sac. MOD signifie main-d’œuvre directe.",
    "steps": [
@@ -111,7 +112,8 @@ window.C3DATA = {
     "Inducteur",
     "Main-d’œuvre directe",
     "Imputation des frais fixes"
-   ]
+   ],
+   "transition": "Votre fiche standard de 28 €/sac pose les quantités et tarifs de référence pour chaque ressource. Vous ouvrez maintenant l’analyse des écarts de coûts directs en commençant par les matières premières : prix d’achat vs consommation."
   },
   {
    "id": "matieres",
@@ -122,7 +124,7 @@ window.C3DATA = {
    "why": "Comparer un coût réel à une facture prévisionnelle mélange deux phénomènes. En gardant la quantité réelle constante pour le prix, puis le prix standard constant pour la quantité, on peut chiffrer chacune des deux contributions.",
    "terms": "La quantité standard autorisée est la quantité de matière prévue pour le volume réellement produit. L’écart sur prix mesure le changement de tarif. L’écart sur quantité mesure la surconsommation ou l’économie physique valorisée au tarif de référence.",
    "table": {
-    "caption": "Meridian · Tissu du sac à dos au T1 simulé",
+    "caption": "Meridian Outdoor Gear · Tissu du sac à dos au T1 simulé",
     "headers": [
      "Donnée",
      "Valeur"
@@ -156,13 +158,13 @@ window.C3DATA = {
    },
    "locate": "Repérez les 4 500 sacs produits. Les 9 200 m utilisés se lisent sur une autre ligne : ils décrivent la matière, pas le produit fini. Les 5 €/m et 5,20 €/m concernent le même tissu.",
    "formula": "QS = production réelle × consommation standard par produit. Prix = (PR − PS) × QR. Quantité = (QR − QS) × PS.",
-   "variables": "QS et QR se lisent en mètres autorisés et utilisés. PR et PS sont les prix réel et standard en €/m. Les deux écarts sont en euros de coûts. Une valeur positive est D.",
+   "variables": "QS et QR se lisent en mètres autorisés et utilisés. PR et PS sont les prix réel et standard en €/m. Les deux écarts sont en euros de coûts. Une valeur positive est D. Pour le DST, calculez toujours QS sur la production réelle (4 500 sacs), jamais sur les ventes ni sur la production initialement budgétée (4 400 sacs au Module 2).",
    "steps": [
     "Calculez QS : 4 500 × 2 = 9 000 m. L’atelier a utilisé 200 m au-delà du standard.",
     "À la calculatrice : (5,20 − 5,00) × 9 200 = +1 840 € D. Puis (9 200 − 9 000) × 5 = +1 000 € D.",
     "Réconciliez : +1 840 + 1 000 = +2 840 € D. Contrôle direct : 9 200 × 5,20 − 9 000 × 5 = 47 840 − 45 000 = +2 840 €."
    ],
-   "meaning": "Le T1 combine un prix plus élevé et davantage de matière utilisée. Demandez aux achats les factures détaillées et à l’atelier les bons de sortie de tissu.",
+   "meaning": "Pourquoi pondérer l’écart de prix par QR et l’écart de quantité par PS ? Le coût intermédiaire QR × PS (46 000 €) s’annule dans la somme des deux effets, (47 840 − 46 000) + (46 000 − 45 000). On obtient une réconciliation exacte, Ep + Eq = Cr − Cs, sans écart mixte résiduel. Au T1, le prix et la consommation de tissu augmentent. Demandez aux achats les factures détaillées et à l’atelier les bons de sortie de tissu.",
    "limit": "Le cas simplifie les flux : la quantité utilisée est valorisée au prix indiqué. Avec des achats distincts des consommations et des stocks à plusieurs prix, documentez les deux bases avant de calculer.",
    "next": "Appliquez le même pont au bois de Cascade Furniture, exprimé en pieds-planche.",
    "glossary": [
@@ -170,7 +172,8 @@ window.C3DATA = {
     "Écart sur prix des matières",
     "Écart sur quantité des matières",
     "Favorable ou défavorable"
-   ]
+   ],
+   "transition": "La même mécanique de décomposition (prix × quantité réelle ; quantité × prix standard) se transpose maintenant au deuxième coût direct de l’atelier : le taux horaire et le rendement de la main-d’œuvre directe."
   },
   {
    "id": "main-oeuvre",
@@ -181,7 +184,7 @@ window.C3DATA = {
    "why": "Une économie sur le tarif horaire peut masquer un dépassement du temps de fabrication. Décomposer la différence permet de poser une question différente à chaque service.",
    "terms": "La main-d’œuvre directe est le temps imputable au produit. Le taux horaire est le coût d’une heure. L’écart de rendement mesure l’effet de la différence d’heures à tarif standard.",
    "table": {
-    "caption": "Meridian · Pointage de la production du T1 simulé",
+    "caption": "Meridian Outdoor Gear · Pointage de la production du T1 simulé",
     "headers": [
      "Donnée",
      "Valeur"
@@ -221,26 +224,27 @@ window.C3DATA = {
     "Effet du taux : (17,50 − 18) × 2 300 = −1 150 € F. Effet des heures : (2 300 − 2 250) × 18 = +900 € D.",
     "Somme signée : −1 150 + 900 = −250 € F. Contrôle : 2 300 × 17,50 − 2 250 × 18 = 40 250 − 40 500 = −250 €."
    ],
-   "meaning": "L’économie de taux dépasse le coût de 50 heures au-delà du standard. Consultez la composition des équipes avec les RH et la ventilation des heures par tâche avec l’atelier.",
+   "meaning": "L’économie de taux (−1 150 € F) dépasse le coût des 50 heures supplémentaires (+900 € D). Ce profil « taux F + rendement D » peut évoquer le recours à des profils plus juniors ou à des intérimaires, moins chers à l’heure mais ayant besoin de plus de temps sur cette série. Ce n’est qu’une hypothèse. Vérifiez les fiches de paie et les fiches de pointage par tâche avant de conclure. Des reprises de fabrication peuvent aussi expliquer les heures supplémentaires.",
    "limit": "Le calcul ne prouve ni le niveau d’expérience des équipes ni la cause des heures en plus. Un changement de produit, des reprises de qualité ou une panne peuvent modifier le temps nécessaire.",
-   "next": "Retrouvez les deux composantes pour une entreprise dont le taux horaire augmente.",
+   "next": "Décomposez l’effet taux et l’effet rendement sur Cascade Furniture, Pinecrest Bakery, Équipe Saphir et Atelier Noroît, où un taux horaire plus bas masque un dépassement d’heures.",
    "glossary": [
     "Main-d’œuvre directe",
     "Heures standards autorisées",
     "Écart sur taux",
     "Écart de rendement"
-   ]
+   ],
+   "transition": "Fin de la Séquence 1 : les coûts directs (matières et MOD) sont décomposés. La Séquence 2 applique la même rigueur aux frais indirects d’atelier — d’abord variables, puis fixes — avant de basculer sur la marge commerciale et l’enquête terrain."
   },
   {
    "id": "frais-variables",
    "title": "Analyser les frais indirects variables",
    "objectif": "O8",
    "slides": "166–171, 197–198",
-   "mission": "Le responsable de centre vous confie le relevé des consommables indirects et de l’énergie variable. Isolez l’effet des dépenses et celui des heures utilisées par Meridian.",
+   "mission": "Le responsable de centre vous confie le relevé des consommables indirects et de l’énergie variable. Isolez l’effet des dépenses et celui des heures utilisées par Meridian Outdoor Gear.",
    "why": "Les frais indirects réunissent plusieurs ressources. Le total de la facture se compare au montant autorisé pour les heures effectivement travaillées, puis au montant autorisé pour la production réelle.",
    "terms": "Un inducteur est la grandeur utilisée pour rattacher le coût à l’activité. Dans cet atelier, les heures de main-d’œuvre directe servent d’inducteur aux frais généraux variables.",
    "table": {
-    "caption": "Meridian · Frais indirects variables au T1 simulé",
+    "caption": "Meridian Outdoor Gear · Frais indirects variables au T1 simulé",
     "headers": [
      "Donnée",
      "Valeur"
@@ -276,7 +280,7 @@ window.C3DATA = {
     "Budget autorisé au volume réel produit : 2 250 × 3 = 6 750 €. Rendement : 6 900 − 6 750 = +150 € D.",
     "Les deux écarts donnent +610 € D. Retrouvez ce total avec 7 360 − 6 750 = +610 €. Le coût moyen constaté par heure est de 7 360 ÷ 2 300 = 3,20 €/h."
    ],
-   "meaning": "Le centre a dépensé davantage par heure et consommé 50 heures de plus que le standard du volume produit. L’effet des heures est partagé avec l’analyse de la MOD, avec un taux propre à chaque poste.",
+   "meaning": "La MOD sert ici d’inducteur. L’écart de rendement des frais variables (+150 € D) est la conséquence mécanique des 50 heures supplémentaires de l’atelier, à 3 €/h. L’écart de dépense (+460 € D) combine l’effet des prix des consommables et de l’énergie et celui des quantités consommées par heure travaillée. Rapprochez les factures des relevés de consommation pour distinguer ces effets.",
    "limit": "Le taux réel moyen résume plusieurs dépenses. Pour agir sur une consommation précise, consultez factures et relevés par nature. Vérifiez aussi l’inducteur du cas : il peut s’agir d’heures-machine.",
    "next": "Sur Cascade, vérifiez si une dépense conforme par heure suffit à obtenir un écart global nul.",
    "glossary": [
@@ -284,18 +288,19 @@ window.C3DATA = {
     "Inducteur",
     "Écart sur dépenses",
     "Écart de rendement"
-   ]
+   ],
+   "transition": "Les frais variables suivent les heures de l’atelier ; les frais fixes, eux, restent engagés même si l’atelier tourne au ralenti. La leçon suivante sépare le dépassement de budget de la sous-utilisation (ou sur-utilisation) de la capacité normale."
   },
   {
    "id": "frais-fixes",
    "title": "Distinguer dépassement du budget et utilisation de la capacité",
    "objectif": "O8",
    "slides": "172–178, 199–200",
-   "mission": "La direction demande pourquoi Meridian impute moins de frais fixes que prévu. Utilisez le budget du trimestre et la capacité normale pour distinguer dépense et volume de production.",
+   "mission": "La direction demande pourquoi Meridian Outdoor Gear impute moins de frais fixes que prévu. Utilisez le budget du trimestre et la capacité normale pour distinguer dépense et volume de production.",
    "why": "Le loyer du local reste dû lorsqu’on produit moins. La fiche du produit impute pourtant un montant fixe par heure standard de production. Une baisse de production laisse une partie des coûts fixes budgétés non imputée.",
    "terms": "La capacité normale sert de dénominateur au taux de répartition. Les frais fixes imputés sont le taux de répartition multiplié par les heures standards correspondant à la production réelle.",
    "table": {
-    "caption": "Meridian · Budget et capacité du T1 simulé",
+    "caption": "Meridian Outdoor Gear · Budget et capacité du T1 simulé",
     "headers": [
      "Donnée",
      "Valeur"
@@ -329,32 +334,33 @@ window.C3DATA = {
    },
    "locate": "La capacité normale, 2 500 h, concerne le budget de 37 500 €. Pour l’imputation au T1, repérez les heures standards des sacs effectivement produits. Le pointage des heures réelles est une information distincte.",
    "formula": "Taux prédéterminé = budget fixe ÷ capacité normale. Budget = fixes réels − fixes budgétés. Volume = fixes budgétés − HS × taux prédéterminé.",
-   "variables": "Le taux est en €/h standard. HS désigne les heures standards associées au volume réellement fabriqué. Tous les coûts fixes portent sur le trimestre.",
+   "variables": "Le taux est en €/h standard. HS désigne les heures standards associées au volume réellement fabriqué. Tous les coûts fixes portent sur le trimestre. En méthode à deux écarts (budget / volume), les heures réelles (HR) n’interviennent jamais : l’imputation des frais fixes utilise toujours les heures standards autorisées (HS) pour la production réelle.",
    "steps": [
     "Calculez le taux : 37 500 ÷ 2 500 = 15 €/h. Imputez sur les sacs produits : 2 250 × 15 = 33 750 €.",
     "Écart sur budget : 38 200 − 37 500 = +700 € D. Écart de volume : 37 500 − 33 750 = +3 750 € D.",
     "Le rapprochement donne +4 450 € D : 38 200 − 33 750 = +4 450 €. Les 250 heures de capacité non absorbée correspondent à 250 × 15 = 3 750 €."
    ],
-   "meaning": "L’écart de budget signale 700 € de dépense supplémentaire. L’écart de volume signale une production sous la capacité normale. Interrogez dépenses et planning séparément.",
+   "meaning": "Le dépassement du budget est de +700 € D. Comme HS < Hn (2 250 h contre 2 500 h), la sous-activité entraîne une sous-imputation de +3 750 € D. À l’inverse, si HS > Hn, la suractivité entraîne une sur-imputation (écart F). Chez Atelier Vitra, cet effet favorable peut masquer un dépassement budgétaire. Examinez séparément les dépenses et le planning de production.",
    "limit": "Les 3 750 € représentent une sous-imputation comptable. Ils ne constituent pas une facture évitable de 3 750 €. Une saison creuse peut expliquer une capacité sous-utilisée.",
-   "next": "Essayez un trimestre où les heures standards de production dépassent la capacité normale.",
+   "next": "Distinguez écart de budget et sous-activité sur Cascade Furniture, Centre Pollen et Atelier Noroît, puis observez un mois en suractivité sur Atelier Vitra.",
    "glossary": [
     "Capacité normale",
     "Imputation des frais fixes",
     "Écart sur budget",
     "Écart de volume des frais fixes"
-   ]
+   ],
+   "transition": "Tous les écarts de coûts de production sont désormais maîtrisés. Changement de lunette — et de convention de signe — pour la Leçon 7 : vous analysez le haut du compte de résultat en isolant l’effet prix et l’effet volume sur la marge commerciale."
   },
   {
    "id": "ecarts-ventes",
    "title": "Expliquer l’effet du prix et du volume des ventes",
    "objectif": "O9",
    "slides": "179–185, 201–202",
-   "mission": "Le directeur commercial de Meridian a vendu davantage de sacs à un prix unitaire plus bas. Utilisez la marge pour préciser ce que ces deux changements ont apporté au T1.",
+   "mission": "Le directeur commercial de Meridian Outdoor Gear a vendu davantage de sacs à un prix unitaire plus bas. Utilisez la marge pour préciser ce que ces deux changements ont apporté au T1.",
    "why": "Une vente supplémentaire occasionne aussi des coûts variables. Pour connaître son effet sur la marge, chaque unité supplémentaire est valorisée à la marge budgétée.",
    "terms": "La marge sur coûts variables unitaire (MCV) est le prix de vente moins le coût variable par unité vendue. Le budget flexible applique les conditions unitaires prévues aux ventes effectivement réalisées.",
    "table": {
-    "caption": "Meridian · Ventes du T1 simulé, coût variable par unité inchangé",
+    "caption": "Meridian Outdoor Gear · Ventes du T1 simulé, coût variable par unité inchangé",
     "headers": [
      "Donnée",
      "Budget initial",
@@ -384,21 +390,22 @@ window.C3DATA = {
    },
    "locate": "Dans la colonne « Réalisé », repérez les 4 300 sacs vendus. Le volume de production de 4 500 sacs, utilisé pour les coûts de l’atelier, n’intervient pas dans ce dossier de ventes.",
    "formula": "Prix de vente = (prix réel − prix budgété) × ventes réelles. Volume de ventes = (ventes réelles − ventes budgétées) × MCV unitaire budgétée.",
-   "variables": "Les prix et marges sont en €/sac vendu. Les quantités sont des sacs vendus au T1. Pour un effet sur marge, un gain est positif (F), une perte négative (D).",
+   "variables": "Les prix et marges sont en €/sac vendu. Les quantités sont des sacs vendus au T1. La convention de signe s’inverse. Sur les coûts (Leçons 1 à 6), + = D et − = F. Sur les marges et les ventes (Leçon 7), + = F et − = D. Jugez toujours l’impact sur le résultat avant de qualifier le signe.",
    "steps": [
     "Retrouvez la MCV budgétée : 80 − 24,50 = 55,50 €/sac. Effet du volume : (4 300 − 4 000) × 55,50 = +16 650 € F.",
     "Effet du prix : (78 − 80) × 4 300 = −8 600 € D. Somme signée : +16 650 − 8 600 = +8 050 € F.",
     "Reconstituez les trois marges : 4 000 × 55,50 = 222 000 € au budget ; 4 300 × 55,50 = 238 650 € au flexible ; 4 300 × (78 − 24,50) = 230 050 € au réalisé."
    ],
-   "meaning": "Les ventes supplémentaires compensent ici la baisse de prix sur la marge. Une remise peut en être une explication, à confronter aux factures, aux commandes et à l’évolution de la demande.",
+   "meaning": "Chaque sac vendu en plus entraîne aussi 24,50 € de coûts variables. Valorisez donc l’écart de volume à la MCV unitaire budgétée (80 − 24,50 = 55,50 €), jamais au prix de vente de 80 €. Avec une remise de 2 €/sac (MCV ramenée de 55,50 € à 53,50 €), il faut vendre au moins 4 150 sacs (222 000 ÷ 53,50 ≈ 4 150) pour préserver la marge budgétée de 222 000 €. À 4 300 sacs, le gain de volume couvre la remise et la marge progresse de 8 050 €.",
    "limit": "Ce pont isole prix et volume avec un coût variable unitaire constant de 24,50 €. S’il change, ajoutez l’effet de coût : (coût variable budgété − coût variable réel) × ventes réelles. Le coût de production complet de 28 € du sac inclut des frais fixes et couvre un autre périmètre.",
-   "next": "Passez à une vente de services et vérifiez si une hausse de prix compense une baisse des quantités.",
+   "next": "Décomposez une remise sur Comptoir Quartz et Service Cèdre, puis testez le cas inverse sur Studio Rive où une hausse de prix compense une baisse de volume. Explorez aussi le simulateur de marge commerciale pour repérer le seuil de volume à partir duquel la remise de 2 € devient rentable (4 150 sacs).",
    "glossary": [
     "Écart sur prix de vente",
     "Écart sur volume des ventes",
     "Marge sur coûts variables",
     "Budget flexible"
-   ]
+   ],
+   "transition": "Vous disposez maintenant de toute la boîte à outils chiffrée (coûts directs, frais indirects et marge). Mais un écart ne prouve jamais une faute à lui seul : la dernière leçon relie les signaux entre services et identifie quelles preuves terrain exiger avant toute décision."
   },
   {
    "id": "enquete",
@@ -448,7 +455,8 @@ window.C3DATA = {
     "Gestion par exception",
     "Écart sur prix des matières",
     "Écart de rendement"
-   ]
+   ],
+   "transition": "Fin du Module 4 et du Chapitre 3 : vous avez parcouru l’intégralité de la boucle du pilotage budgétaire — du comportement des coûts (M1) à la construction du budget directeur (M2), puis à la trésorerie et au budget flexible (M3), jusqu’à la décomposition des écarts et l’enquête sur pièces (M4)."
   }
  ],
  "glossary": [
@@ -2032,7 +2040,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "1 point(s) pour une réponse exacte.",
    "formula": "Écart de taux horaire = (Taux horaire réel − Taux horaire standard) × Heures réelles.",
-   "reading": "Le nombre d’heures reste constant pour isoler l’effet du tarif."
+   "reading": "Isolez la ligne « Main-d’œuvre » (MOD). Le taux s’applique aux 1 050 h réelles. Pour le rendement, les 5 000 pains réellement produits autorisent HS = 5 000 × 0,2 = 1 000 h."
   },
   {
    "id": "t-pine-heures",
@@ -2087,7 +2095,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "1 point(s) pour une réponse exacte.",
    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
-   "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
+   "reading": "Retenez uniquement la ligne « Main-d’œuvre » (MOD). Calculez HS sur les 5 000 pains réellement produits. Les 50 h de dépassement se valorisent au taux standard de 15 €/h."
   },
   {
    "id": "t-pine-enquete",
@@ -2161,7 +2169,7 @@ window.C3DATA = {
    "lesson": "frais-variables",
    "case": "Atelier Solis",
    "doc": {
-    "caption": "Atelier Solis · Frais variables du mois, simulation inspirée des diapos 170–171",
+    "caption": "Atelier Solis · Frais variables du mois · Cas simulé",
     "headers": [
      "Donnée",
      "Valeur"
@@ -2324,7 +2332,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "1 point(s) pour une réponse exacte.",
    "formula": "Variation de marge à coût variable unitaire constant = Effet prix + Effet volume. Effet prix = Variation de prix × Ventes réelles. Effet volume = Variation de volume × Marge unitaire standard.",
-   "reading": "Une hausse de volume peut compenser une baisse de prix. Le solde est favorable s’il augmente la marge."
+   "reading": "Ici, la hausse de prix (+19 000 € F) compense largement le recul du volume (−11 000 € D). Le solde est favorable s’il augmente la marge."
   },
   {
    "id": "t-iris-priorite",
@@ -2341,17 +2349,17 @@ window.C3DATA = {
     "rows": [
      [
       "Saisie supplémentaire",
-      "+260 €",
+      "+260 € D",
       "+2 %, +6 %, +12 % ; journal des doubles saisies disponible"
      ],
      [
       "Assurance du site",
-      "+500 €",
+      "+500 € D",
       "+2 %, +2 %, +2 % ; contrat annuel en cours"
      ],
      [
       "Envois urgents",
-      "+140 €",
+      "+140 € D",
       "+9 %, +4 %, +1 % ; bordereaux disponibles"
      ]
     ]
@@ -2554,7 +2562,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "1 point(s) pour une réponse exacte.",
    "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
-   "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
+   "reading": "Effet de compensation. Le faible surcoût de +32 € D masque un achat moins cher (−43 € F) et une surconsommation (+75 € D). Ce papier produit-il davantage de chutes ? Vérifiez les rebuts par lot selon la méthode de la Leçon 8."
   },
   {
    "id": "q-saphir-taux",
@@ -2734,7 +2742,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "1 point(s) pour une réponse exacte.",
    "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
-   "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
+   "reading": "Piège évité : les 940 h réelles n’entrent pas dans l’écart de volume des frais fixes. L’imputation repose toujours sur les heures standards autorisées (HS), ici 900 h."
   },
   {
    "id": "q-cedre",
@@ -2791,7 +2799,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "1 point(s) pour une réponse exacte.",
    "formula": "Effet volume sur la marge = (Volume réel − Volume prévu) × Marge unitaire standard.",
-   "reading": "La contribution de chaque vente supplémentaire est sa marge unitaire."
+   "reading": "Piège évité : l’écart de volume se valorise à la MCV unitaire budgétée (75 − 35 = 40 €), jamais au prix de vente (75 €) ni à la MCV réelle (38 €)."
   },
   {
    "id": "d-noroit-mat",
@@ -2858,7 +2866,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "4 point(s) pour une réponse exacte.",
    "formula": "Écart global de coût = Somme des écarts de coût signés, soit coût réel moins coût standard autorisé.",
-   "reading": "Sur les coûts, un excédent est défavorable et une économie est favorable. Gardez les signes avant d’additionner."
+   "reading": "L’effet de compensation limite le surcoût à +80 € D. L’économie à l’achat (−420 € F) masque une surconsommation (+500 € D). Un métal moins cher pourrait générer davantage de chutes. Vérifiez cette hypothèse en rapprochant les factures par lot des relevés de rebuts (Leçon 8)."
   },
   {
    "id": "d-noroit-rend",
@@ -2925,7 +2933,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "4 point(s) pour une réponse exacte.",
    "formula": "Écart de rendement = (Heures réelles − Heures standard autorisées pour la production réalisée) × Taux horaire standard du poste.",
-   "reading": "Des heures au-delà du standard font augmenter le coût. Employez le taux du poste étudié."
+   "reading": "Isolez la ligne « Montage » (MOD). Les 1 000 lampes réellement produites déterminent HS (500 h). Les 950 lampes vendues interviennent uniquement dans l’analyse commerciale."
   },
   {
    "id": "d-noroit-dep",
@@ -3059,7 +3067,7 @@ window.C3DATA = {
    "format": "Unité attendue : €. Valeur entière.",
    "bareme": "4 point(s) pour une réponse exacte.",
    "formula": "Écart de volume des frais fixes = Budget fixe − Heures standard autorisées × Taux d’imputation. Taux d’imputation = Budget fixe ÷ Heures de capacité normale.",
-   "reading": "Un montant positif mesure des frais fixes non absorbés par l’activité."
+   "reading": "Piège évité : les 520 h réelles de montage n’entrent pas dans l’écart de volume des frais fixes. L’imputation repose toujours sur les heures standards autorisées (HS), ici 500 h."
   },
   {
    "id": "d-noroit-avis",
@@ -3139,7 +3147,7 @@ window.C3DATA = {
    "unit": "",
    "bareme": "4 point(s) pour la sélection exacte, 0 sinon.",
    "formula": "Variation de marge à coût variable unitaire constant = Effet prix + Effet volume. Effet prix = Variation de prix × Ventes réelles. Effet volume = Variation de volume × Marge unitaire standard.",
-   "reading": "Une hausse de volume peut compenser une baisse de prix. Le solde est favorable s’il augmente la marge."
+   "reading": "La proposition A inverse la conclusion managériale. En valorisant les 50 ventes supplémentaires au prix de vente (70 €) au lieu de la MCV budgétée (25 €), elle fait croire à un gain de marge de +1 600 €. En réalité, le gain de volume (+1 250 € F) ne couvre pas la remise (−1 900 € D). La marge recule de −650 € D."
   }
  ]
 };
