@@ -144,7 +144,7 @@ function timeScene(o,i,p){
  const sub=i?euros(a)+(rev?' ÷ ':' × ')+num(f):'T'+idx+' · '+euros(b);
  const interest=rev?a-b:b-a;
  const rows=i?[['Capital à T'+Math.min(src,idx),euros(Math.min(src,idx)===src?a:b)],['Intérêts de la période',euros(interest)],['Dont intérêts sur les intérêts antérieurs',euros((v(Math.min(src,idx))-v(0))*r)]]:[];
- return result(eq,sub,i?euros(b):'',i?(rev?'Un an de moins à rémunérer. À T':'Les intérêts restent placés. À T')+idx+', le capital vaut '+euros(b)+'.':'Repérez la somme connue. Prévoyez le montant à la date suivante avant de lancer le trajet.',plane(g,'Axe du temps et déplacement du capital'),rows,i?'De T'+src+' à T'+idx:'Situer le capital');
+ return result(eq,sub,i?euros(b):'',i?(rev?'Un an de moins à rémunérer. À T':'Les intérêts restent placés. À T')+idx+', le capital vaut '+euros(b)+'.':'Repérez la somme connue. Prévoyez le montant à la date '+(rev?'précédente':'suivante')+' avant de lancer le trajet.',plane(g,'Axe du temps et déplacement du capital'),rows,i?'De T'+src+' à T'+idx:'Situer le capital');
 }
 function annScene(o,i,p){
  const r=o.zero?0:.05,f=1+r,A=50000,PV=t=>A/f**t,total=Array.from({length:30},(_,j)=>PV(j+1)).reduce((a,b)=>a+b,0),xs=[62,200,344,475];
@@ -242,7 +242,24 @@ class FinanceMotion extends HTMLElement {
  disconnectedCallback(){this.seq++;if(this.frame)cancelAnimationFrame(this.frame);}
  count(){return ({bridge:this.o.values?.length,collect:4,time:this.o.n+1,sale:3,ann:5,perp:7,loan:4,seuil:4})[this.o.type];}
  parameters(){const o=this.o,t=o.type,fmt=t==='time';const params=this.$('.fm-params');
-  if(params){params.querySelector('p').textContent=({time:'Avant de changer le taux, prévoyez à quelle date l’écart sera le plus grand.',ann:'Que choisiriez-vous si le taux passait à 0 % ?',seuil:'Prévoyez le signe du résultat, puis déplacez le volume des ventes.',bridge:'Avant de changer le stock final visé, prévoyez la production nécessaire.',perp:'Et si le paiement restait constant au lieu de croître ?',loan:'À taux nul, quelle part du paiement rembourse le capital ?'})[t];}
+  // Seules les quatre animations de l’axe du temps du module 1 utilisent ces textes.
+  const axeM1=fmt && this.getAttribute('cle').startsWith('c2-actualisation/');
+  if(axeM1){
+   const montant=v=>money(v).replace(/[\u202f\u00a0]/g,' ');
+   let question=this.base.question;
+   if(this.alt){
+    question=o.rev?'Quelle valeur actuelle correspond à '+montant(o.future)+' dans 3 ans ?'
+     :'Comment évoluent '+montant(o.start)+' placés à '+num(o.rate)+' % sur 3 ans ?';
+   }else if(this.getAttribute('cle')==='c2-actualisation/effets'){
+    if(!o.rev)question='Si le capital initial reste fixé, quel est l’effet d’un taux plus élevé sur la valeur future ?';
+   }else if(o.rev){
+    question='Combien dois-je placer aujourd’hui pour recevoir '+montant(o.future)+' dans '+(o.n===1?'un an':o.n+' ans')+' ?';
+   }else if(this.base.rev || o.n===2 && !o.rate){
+    question='Quelle valeur future obtiendrai-je en plaçant '+montant(o.start)+' à '+num(o.rate)+' % pendant '+(o.n===1?'un an':o.n+' ans')+' ?';
+   }
+   this.$('h3').textContent=question;
+  }
+  if(params){params.querySelector('p').textContent=({time:axeM1 && o.n===1?'Avant de changer le taux, prévoyez dans quel sens évolue le montant recherché.':'Avant de changer le taux, prévoyez à quelle date l’écart sera le plus grand.',ann:'Que choisiriez-vous si le taux passait à 0 % ?',seuil:'Prévoyez le signe du résultat, puis déplacez le volume des ventes.',bridge:'Avant de changer le stock final visé, prévoyez la production nécessaire.',perp:'Et si le paiement restait constant au lieu de croître ?',loan:'À taux nul, quelle part du paiement rembourse le capital ?'})[t];}
   if(fmt){this.$('[data-fm=rate]').value=o.rate;this.$('output').textContent=num(o.rate)+' %';this.$('[data-fm=reverse]').textContent=o.rev?'Capitaliser vers le futur':'Actualiser vers T0';this.$('[data-fm=case]').textContent=this.alt?'Reprendre l’exercice':'Comparer avec 1 000 € à 5 % sur 3 ans';}
   if(t==='seuil'){this.$('[data-fm=volume]').value=o.volumes[this.i];this.$('output').textContent=num(o.volumes[this.i])+' vélos';}
   if(this.$('[data-fm=zero]'))this.$('[data-fm=zero]').textContent=t==='bridge'?(o.zero?'Revenir au stock final de 1 200 sacs':'Viser un stock final de 800 sacs'):o.zero?'Rétablir '+(t==='perp'?'la croissance de 3 %':'le taux de 5 %'):(t==='perp'?'Tester une croissance de 0 %':'Tester un taux de 0 %');
